@@ -592,6 +592,21 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-01T04:41:23.029Z"
+    },
+    "agy-aurora-dock": {
+      "entrySlug": "cxyy5688__agy-aurora-dock",
+      "canonicalName": "agy-aurora-dock",
+      "repositoryId": 1478788813,
+      "ownerId": 327295056,
+      "repoFullName": "CXYY5688/agy-aurora-dock",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "aurora-dock"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-01T04:41:35.883Z"
     }
   }
 }
