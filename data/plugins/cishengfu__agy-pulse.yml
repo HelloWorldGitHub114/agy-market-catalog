@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-pulse
+pluginRoot: .
+category: automation
+releaseAsset: agy-pulse.tar.gz
+description:
+  zh: 哈基信使（AGY Pulse）：零 Token 多源主动情报巡检（GitHub/RSS/本地 Git/Gmail 受控入箱）、永久侧边栏消息流与双模对话插件，支持一键转存或 AI 归纳分流至随笔与记忆。
+  en: Zero-token multi-source intelligence poller (GitHub, RSS, local Git, Gmail ingest) and persistent sidebar feed for Antigravity with dual-mode chat and one-click triage into Scratchpad or Memory.

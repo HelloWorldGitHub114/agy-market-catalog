@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-memory
+pluginRoot: .
+category: writing-knowledge
+releaseAsset: agy-memory.tar.gz
+description:
+  zh: 哈基秘书（AGY Memory）：KV-Cache 友好的跨工作区轻量长期记忆插件，支持极薄路标注入、压缩防失忆重注、跨区主题 [[双链]]、1 跳联想召回、零 LLM 清醒梦体检与原生可视化记忆面板。
+  en: KV-Cache-friendly cross-workspace long-term memory for Antigravity with ultra-thin roadmap injection, compact recovery, [[wiki-linked]] topic pages, zero-LLM audit, and an interactive MCP App dashboard.

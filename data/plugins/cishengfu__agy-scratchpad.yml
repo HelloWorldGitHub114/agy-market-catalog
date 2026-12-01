@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-scratchpad
+pluginRoot: .
+category: writing-knowledge
+releaseAsset: agy-scratchpad.tar.gz
+description:
+  zh: 哈基随笔（AGY Scratchpad）：零 Hook 侧边栏双栏 Markdown 灵感与延后待办暂存本，支持影子置顶常驻折叠小抄（不计待办、对 AI 隐身）及与 agy-memory 的可选零耦合联动。
+  en: Zero-hook dual-pane Markdown scratchpad sidebar for Antigravity to park ideas and deferred tasks, featuring hidden shadow-pinned cheat sheets and optional decoupled sync with agy-memory.
