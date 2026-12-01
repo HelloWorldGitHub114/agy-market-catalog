@@ -624,6 +624,23 @@
         "agy-archive-manager_agy_archive_manager"
       ],
       "registeredAt": "2026-12-01T05:57:03.919Z"
+    },
+    "slash-translator": {
+      "entrySlug": "xiaolan152__slash-translator",
+      "canonicalName": "slash-translator",
+      "repositoryId": 1478021479,
+      "ownerId": 178008908,
+      "repoFullName": "xiaolan152/slash-translator",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "slash-translator"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "slash-translator_st"
+      ],
+      "registeredAt": "2026-12-01T06:02:05.278Z"
     }
   }
 }
