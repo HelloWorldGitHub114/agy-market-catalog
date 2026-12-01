@@ -607,6 +607,23 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-01T04:41:35.883Z"
+    },
+    "agy-archive-manager": {
+      "entrySlug": "alwayslikehaimeng__agy-archive-manager",
+      "canonicalName": "agy-archive-manager",
+      "repositoryId": 1478108565,
+      "ownerId": 250569620,
+      "repoFullName": "Alwayslikehaimeng/agy-archive-manager",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agy-archive-manager"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-archive-manager_agy_archive_manager"
+      ],
+      "registeredAt": "2026-12-01T05:57:03.919Z"
     }
   }
 }
