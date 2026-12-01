@@ -549,6 +549,49 @@
         "agy-scratchpad_agy-scratchpad"
       ],
       "registeredAt": "2026-12-01T04:41:07.633Z"
+    },
+    "agy-ctx-guard": {
+      "entrySlug": "cishengfu__agy-ctx-guard",
+      "canonicalName": "agy-ctx-guard",
+      "repositoryId": 1475361862,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-ctx-guard",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-01T04:41:21.336Z"
+    },
+    "agy-pocket": {
+      "entrySlug": "cishengfu__agy-pocket",
+      "canonicalName": "agy-pocket",
+      "repositoryId": 1475789692,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-pocket",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agy-pocket"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-pocket_agy-pocket"
+      ],
+      "registeredAt": "2026-12-01T04:41:22.155Z"
+    },
+    "farsight": {
+      "entrySlug": "cishengfu__farsight",
+      "canonicalName": "farsight",
+      "repositoryId": 1474428538,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/farsight",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-01T04:41:23.029Z"
     }
   }
 }

@@ -10066,6 +10066,235 @@
           "iconExt": ".png"
         }
       }
+    },
+    "cishengfu__agy-ctx-guard": {
+      "latest": "0.2.0",
+      "versions": {
+        "0.2.0": {
+          "gitTag": "v0.2.0",
+          "commitSha": "bbcfd93d58500502763fb644bee8b6c915313b20",
+          "tarballUrl": "https://github.com/cishengfu/agy-ctx-guard/releases/download/v0.2.0/agy-ctx-guard.tar.gz",
+          "sha256": "c0b4e4c0ae9ecb13269967e39f4f6e9c08295bb21ae435a0ee2c4953dbfcfad0",
+          "sizeBytes": 134396,
+          "publishedAt": "2026-12-01T04:05:34Z",
+          "manifest": {
+            "name": "agy-ctx-guard",
+            "displayName": "哈基的上下文哨兵 · AGY Context Guard",
+            "version": "0.2.0",
+            "logo": "assets/logo.png",
+            "author": {
+              "name": "cishengfu",
+              "url": "https://github.com/cishengfu"
+            },
+            "homepage": "https://github.com/cishengfu/agy-ctx-guard",
+            "repository": "https://github.com/cishengfu/agy-ctx-guard",
+            "license": "MIT",
+            "keywords": [
+              "antigravity",
+              "context-window",
+              "kv-cache",
+              "token-budget",
+              "audit"
+            ],
+            "description": "哈基的上下文哨兵（AGY Context Guard）：零依赖、零常驻进程的 Antigravity 上下文水位预警与插件开销审计插件。按黄金舒适区双标尺精确读取真实 Token 与缓存命中率，高水位引导 3 要素交接开新窗，支持一键审计常驻规则 Token、MCP 数量与 4 倍扣额风险。",
+            "suggestedPrompts": [
+              "检查我当前对话的上下文水位与缓存命中率",
+              "运行插件开销审计，检查本机常驻规则 Token、MCP 数量与自定义 Agent 风险",
+              "我现在需要写交接单开新会话还是压缩上下文？"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "context-cache",
+              "monitoring-quota"
+            ],
+            "tags": [
+              "antigravity",
+              "context-guard",
+              "kv-cache",
+              "token-budget",
+              "audit"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "agy-ctx-guard.tar.gz"
+          },
+          "capabilities": {
+            "badges": [
+              "lifecycle-hooks"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PreInvocation",
+              "Stop"
+            ],
+            "hostEnhancementKind": []
+          },
+          "stars": 0,
+          "readmeMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"哈基的上下文哨兵 · AGY Context Guard\" />\n  <h1>哈基的上下文哨兵 · AGY Context Guard</h1>\n  <p>零依赖、零常驻进程的 <strong>Google Antigravity</strong> 上下文水位自动提醒插件</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.2.0-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square\" alt=\"node\" />\n    <img src=\"https://img.shields.io/badge/deps-zero-purple?style=flat-square\" alt=\"zero-deps\" />\n  </p>\n</div>\n\n在长对话开始变慢、高倍消耗额度与稀释注意力之前，自动读出真实 Token 水位并在对话框里分档预警，优先引导 **3 要素交接单开新会话**（保护 Prompt Cache、不丢行级细节），并将 `/compact` 或 `billion-context` 作为留在当前窗口的最后兜底；同时内置零依赖插件常驻开销体检工具。\n\n> 📖 延伸阅读：[详细原理、装与没装对照与大白话指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心特性\n\n1. **黄金舒适区双标尺**：\n   - 取 `min(模型物理窗口, 黄金舒适上限)` 作为有效预算（默认 `comfortCap = 400,000` tokens）；\n   - 大窗模型（如 512K / 1M）默认按 **400K** 性价比甜点区划分三档红线（🟡 60% = 240K / 🟠 75% = 300K / 🔴 90% = 360K）；小窗模型（如 128K / 200K）自动按实际物理窗口比例计算。\n2. **100% 宿主兼容的分档提醒（绿静默 + 黄/橙/红精确附注，单轮防刷屏）**：\n   - 默认采用 `deliveryMode: \"ai\"`（经实机验证 100% 兼容 Antigravity `PreInvocation` 协议）：仅在跨入黄/橙/红档的必要节点注入约 60 字精确指标通知 AI 在回答末尾附带醒目引用条，绿灯期与工具循环零注入；同时保留 `\"hybrid\"` 模式可按需尝试 `metadata.user_markdown` 内联条；\n   - **绿灯（<60%）**：静默零打扰；\n   - **黄灯（≥60%）**：首次进区或再涨 10% 时温和提醒；\n   - **橙灯（≥75%）**：进区、再涨 8% 或每隔 3 轮提醒写好 **3 要素交接（目标 / 已确认决定 / 准确文件路径）** 后新开会话，避免过早压缩打断缓存，`/compact` 降为兜底；\n   - **红灯（≥90%）**：**每轮新用户输入**必提醒立即开新窗交接，且每隔 2 轮催促 AI 顺手附上 3 要素简明现状交接，仅无法换窗时再执行 `/compact` 兜底。\n3. **精准实测读数 + 单轮防刷屏**：\n   - 只读读取会话 `transcript` 尾部最新 `PLANNER_RESPONSE` 的真实 `input_tokens + cache_read_tokens` 与缓存命中率；\n   - 同一次用户输入触发多步工具调用时不会连环刷屏，仅跨档升级才补充提示；\n   - 检测到上下文被 `/compact` 或 `billion-context` 释放回落（降至高位 65% 以下）时自动重置档位并提示回落。\n4. **插件常驻开销与风险审计（`v0.2.0` 新增）**：\n   - 零依赖、只读扫描 `~/.gemini/config/plugins/`，统计各插件 `rules/*.md` 估算 Token、MCP Server 名称数量（绝不读取或打印 env/密钥）、Hook 事件、Skills 与 `agents/` 自定义 Agent（及时拦截 4 倍扣额风险）；\n   - 支持 `--json`、`--plugins-dir <path>` 与 `--budget <num>` 方便脚本集成。\n5. **生态联动与未来扩展预留**：\n   - 自动检测本机是否安装 `agy-memory`（哈基秘书）或开启 `billion-context`，按环境生成贴合的行动建议；\n   - 每次对话预调用与结束时原子写入 `~/.agy-ctx-guard/latest-status.json`（含准确 Token、缓存命中率、双百分比与档位），预留给未来桌面/侧栏挂件直接读取。\n\n## 快速安装与体检\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `agy-ctx-guard`（哈基的上下文哨兵）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/agy-ctx-guard\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆、验测并装好：\n> ```text\n> 请阅读 https://github.com/cishengfu/agy-ctx-guard 的 INSTALL_AGENT.md，帮我克隆到本地跑完测试、完成安装并运行一次插件开销审计。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行安装与体检**：\n```bash\n# 运行全量单元测试（纯临时目录隔离）\nnode --test test/all.test.mjs\n\n# 安装到 ~/.gemini/config/plugins/agy-ctx-guard 并幂等初始化 ~/.agy-ctx-guard/config.json\nnode scripts/install.mjs\n\n# 运行零依赖插件常驻开销与 4 倍扣额风险审计（支持 --json）\nnode scripts/audit.mjs\n```\n\n安装后可在 Antigravity 的 **Customizations / Plugins** 中看到 **`哈基的上下文哨兵 · AGY Context Guard`**，新开会话自动生效。\n\n## 配置说明（`~/.agy-ctx-guard/config.json`）\n\n所有参数均可随时编辑 `~/.agy-ctx-guard/config.json` 自定义（升级插件绝不覆盖）：\n- `deliveryMode`：投递模式，默认 `\"ai\"`（100% 兼容纯 `systemMessage` 让 AI 在回复末尾附精确水位条）；可选 `\"hybrid\"`（尝试附加 `metadata.user_markdown` 通道）；\n- `comfortCap`：黄金舒适上限（默认 `400000`）；\n- `thresholds`：`{ \"yellow\": 0.6, \"orange\": 0.75, \"red\": 0.9 }`；\n- `redAiIntervalTurns`：红灯期通知 AI 提醒的轮次间隔（默认 `2`）；\n- `enableUserBanner` / `enableAiNotice` / `enableCompactReliefBanner`：各提醒通道独立开关；\n- `modelWindows`：各模型前缀对应的物理窗口大小映射；\n- `integrations`：`{ \"agyMemory\": \"auto\", \"billionContext\": \"auto\" }`。\n\n## 卸载方式\n\n1. 删除 `~/.gemini/config/plugins/agy-ctx-guard/`（或在 Antigravity Customizations 中禁用/卸载）。\n2. 如需清理配置与状态快照，删除 `~/.agy-ctx-guard/`。\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵（当前项目）** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeZhMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"哈基的上下文哨兵 · AGY Context Guard\" />\n  <h1>哈基的上下文哨兵 · AGY Context Guard</h1>\n  <p>零依赖、零常驻进程的 <strong>Google Antigravity</strong> 上下文水位自动提醒插件</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.2.0-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square\" alt=\"node\" />\n    <img src=\"https://img.shields.io/badge/deps-zero-purple?style=flat-square\" alt=\"zero-deps\" />\n  </p>\n</div>\n\n在长对话开始变慢、高倍消耗额度与稀释注意力之前，自动读出真实 Token 水位并在对话框里分档预警，优先引导 **3 要素交接单开新会话**（保护 Prompt Cache、不丢行级细节），并将 `/compact` 或 `billion-context` 作为留在当前窗口的最后兜底；同时内置零依赖插件常驻开销体检工具。\n\n> 📖 延伸阅读：[详细原理、装与没装对照与大白话指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心特性\n\n1. **黄金舒适区双标尺**：\n   - 取 `min(模型物理窗口, 黄金舒适上限)` 作为有效预算（默认 `comfortCap = 400,000` tokens）；\n   - 大窗模型（如 512K / 1M）默认按 **400K** 性价比甜点区划分三档红线（🟡 60% = 240K / 🟠 75% = 300K / 🔴 90% = 360K）；小窗模型（如 128K / 200K）自动按实际物理窗口比例计算。\n2. **100% 宿主兼容的分档提醒（绿静默 + 黄/橙/红精确附注，单轮防刷屏）**：\n   - 默认采用 `deliveryMode: \"ai\"`（经实机验证 100% 兼容 Antigravity `PreInvocation` 协议）：仅在跨入黄/橙/红档的必要节点注入约 60 字精确指标通知 AI 在回答末尾附带醒目引用条，绿灯期与工具循环零注入；同时保留 `\"hybrid\"` 模式可按需尝试 `metadata.user_markdown` 内联条；\n   - **绿灯（<60%）**：静默零打扰；\n   - **黄灯（≥60%）**：首次进区或再涨 10% 时温和提醒；\n   - **橙灯（≥75%）**：进区、再涨 8% 或每隔 3 轮提醒写好 **3 要素交接（目标 / 已确认决定 / 准确文件路径）** 后新开会话，避免过早压缩打断缓存，`/compact` 降为兜底；\n   - **红灯（≥90%）**：**每轮新用户输入**必提醒立即开新窗交接，且每隔 2 轮催促 AI 顺手附上 3 要素简明现状交接，仅无法换窗时再执行 `/compact` 兜底。\n3. **精准实测读数 + 单轮防刷屏**：\n   - 只读读取会话 `transcript` 尾部最新 `PLANNER_RESPONSE` 的真实 `input_tokens + cache_read_tokens` 与缓存命中率；\n   - 同一次用户输入触发多步工具调用时不会连环刷屏，仅跨档升级才补充提示；\n   - 检测到上下文被 `/compact` 或 `billion-context` 释放回落（降至高位 65% 以下）时自动重置档位并提示回落。\n4. **插件常驻开销与风险审计（`v0.2.0` 新增）**：\n   - 零依赖、只读扫描 `~/.gemini/config/plugins/`，统计各插件 `rules/*.md` 估算 Token、MCP Server 名称数量（绝不读取或打印 env/密钥）、Hook 事件、Skills 与 `agents/` 自定义 Agent（及时拦截 4 倍扣额风险）；\n   - 支持 `--json`、`--plugins-dir <path>` 与 `--budget <num>` 方便脚本集成。\n5. **生态联动与未来扩展预留**：\n   - 自动检测本机是否安装 `agy-memory`（哈基秘书）或开启 `billion-context`，按环境生成贴合的行动建议；\n   - 每次对话预调用与结束时原子写入 `~/.agy-ctx-guard/latest-status.json`（含准确 Token、缓存命中率、双百分比与档位），预留给未来桌面/侧栏挂件直接读取。\n\n## 快速安装与体检\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `agy-ctx-guard`（哈基的上下文哨兵）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/agy-ctx-guard\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆、验测并装好：\n> ```text\n> 请阅读 https://github.com/cishengfu/agy-ctx-guard 的 INSTALL_AGENT.md，帮我克隆到本地跑完测试、完成安装并运行一次插件开销审计。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行安装与体检**：\n```bash\n# 运行全量单元测试（纯临时目录隔离）\nnode --test test/all.test.mjs\n\n# 安装到 ~/.gemini/config/plugins/agy-ctx-guard 并幂等初始化 ~/.agy-ctx-guard/config.json\nnode scripts/install.mjs\n\n# 运行零依赖插件常驻开销与 4 倍扣额风险审计（支持 --json）\nnode scripts/audit.mjs\n```\n\n安装后可在 Antigravity 的 **Customizations / Plugins** 中看到 **`哈基的上下文哨兵 · AGY Context Guard`**，新开会话自动生效。\n\n## 配置说明（`~/.agy-ctx-guard/config.json`）\n\n所有参数均可随时编辑 `~/.agy-ctx-guard/config.json` 自定义（升级插件绝不覆盖）：\n- `deliveryMode`：投递模式，默认 `\"ai\"`（100% 兼容纯 `systemMessage` 让 AI 在回复末尾附精确水位条）；可选 `\"hybrid\"`（尝试附加 `metadata.user_markdown` 通道）；\n- `comfortCap`：黄金舒适上限（默认 `400000`）；\n- `thresholds`：`{ \"yellow\": 0.6, \"orange\": 0.75, \"red\": 0.9 }`；\n- `redAiIntervalTurns`：红灯期通知 AI 提醒的轮次间隔（默认 `2`）；\n- `enableUserBanner` / `enableAiNotice` / `enableCompactReliefBanner`：各提醒通道独立开关；\n- `modelWindows`：各模型前缀对应的物理窗口大小映射；\n- `integrations`：`{ \"agyMemory\": \"auto\", \"billionContext\": \"auto\" }`。\n\n## 卸载方式\n\n1. 删除 `~/.gemini/config/plugins/agy-ctx-guard/`（或在 Antigravity Customizations 中禁用/卸载）。\n2. 如需清理配置与状态快照，删除 `~/.agy-ctx-guard/`。\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵（当前项目）** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeEnMarkdown": "",
+          "iconExt": ".png"
+        }
+      }
+    },
+    "cishengfu__agy-pocket": {
+      "latest": "0.3.2",
+      "versions": {
+        "0.3.2": {
+          "gitTag": "v0.3.2",
+          "commitSha": "4a67e58766a144b82bae1ce7a63bf73b476834fe",
+          "tarballUrl": "https://github.com/cishengfu/agy-pocket/releases/download/v0.3.2/agy-pocket.tar.gz",
+          "sha256": "5c322abf341c5a18e22973d4a30422cec725ebf6255bbdbb1dfe28b7fb7831be",
+          "sizeBytes": 358552,
+          "publishedAt": "2026-12-01T04:05:43Z",
+          "manifest": {
+            "name": "agy-pocket",
+            "displayName": "随身哈基米 · AGY Pocket",
+            "version": "0.3.2",
+            "logo": "assets/logo.png",
+            "author": {
+              "name": "cishengfu",
+              "url": "https://github.com/cishengfu"
+            },
+            "homepage": "https://github.com/cishengfu/agy-pocket",
+            "repository": "https://github.com/cishengfu/agy-pocket",
+            "license": "MIT",
+            "keywords": [
+              "antigravity",
+              "portable",
+              "backup",
+              "aes-256-gcm",
+              "mcp-app"
+            ],
+            "description": "随身哈基米（AGY Pocket）：Google Antigravity 零依赖 U 盘随身转生与沙箱清痕套件。内置可视化侧边栏控制中心，支持单口令 AES-256-GCM 加密保险箱、Windows DPAPI 安全记口令、出门验包、借机增量归巢合并与借机零残留清痕还原。",
+            "suggestedPrompts": [
+              "打开随身哈基米侧边栏控制面板，检测 U 盘状态",
+              "查看当前 U 盘随身包与借机锁定状态（pocket_status）",
+              "帮我初始化 ~/.agy-pocket/manifest.json 并盘点当前可打包的插件与设置"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "productivity",
+              "security"
+            ],
+            "tags": [
+              "antigravity",
+              "portable",
+              "backup",
+              "aes-256-gcm",
+              "mcp-app"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "agy-pocket.tar.gz"
+          },
+          "capabilities": {
+            "badges": [
+              "mcp-stdio"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [
+              "agy-pocket_agy-pocket"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [],
+            "hostEnhancementKind": []
+          },
+          "stars": 0,
+          "readmeMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"随身哈基米 · AGY Pocket\" />\n  <h1>随身哈基米 · AGY Pocket</h1>\n  <p>零第三方依赖、安全加密的 <strong>Google Antigravity</strong> U 盘随身转生与借机清痕还原套件</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.3.2-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/crypto-AES--256--GCM-orange?style=flat-square\" alt=\"crypto\" />\n    <img src=\"https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square\" alt=\"node\" />\n  </p>\n</div>\n\n把你的长期记忆账本（`agy-memory`）、全套插件生态、客户端偏好、MCP 配置、云备规则与汉化套件打包进 U 盘；换新电脑或临时借用朋友电脑时，双击批处理输入一次主口令即可完整降临，借机用完离开时再一键零残留清痕还原宿主。\n\n> 📖 延伸阅读：[详细原理、U 盘目录结构与双档清痕指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心特性\n\n1. **纯开源引擎 + 个人清单物理隔离**：\n   - 开源仓库仅包含通用打包/加解密/清痕引擎与 `manifest.example.json` 模板，**零硬编码个人用户名、仓库或令牌**；\n   - 你的私人清单保存在本机 `~/.agy-pocket/manifest.json`，密钥与快照则使用单口令加密存放在 U 盘 `vault/` 中。\n2. **单口令 AES-256-GCM 加密保险箱 + 离线兜底快照**：\n   - 使用 `scrypt (N=16384, r=8, p=1)` + `AES-256-GCM` 对 GitHub PAT、`rclone.conf`、私有清单与全量压缩快照 `.agyp` 加密；\n   - 打包结束自动执行**零明文泄露扫描**；断网时自动降级从加密离线快照恢复，有网络时通过一次性 `http.extraHeader` 拉取最新 Git 记忆仓（绝不将令牌写入 `.git/config`）。\n3. **双档智能边界 + 防覆盖双锁**：\n   - **临时借机模式（`guest`，推荐在他人电脑使用）**：\n     - 降临前先对宿主原有的 `~/.gemini/config/` 与 `~/.agy-memory/` 做原子快照（`host-backup/`），并在宿主与 U 盘同步落双锁，严禁二次覆盖宿主原备；\n     - 默认跳过写入 `rclone.conf`、跳过注册 Windows 计划任务、跳过汉化改包目录，且内存解密凭证**绝不落盘**；\n     - 借机结束双击清痕：先把新产生的记忆加密存回 U 盘（或同步云端），再彻底抹除个人文件并 100% 原子还原宿主原有配置。\n   - **永久换机模式（`permanent`）**：\n     - 恢复全量记忆、插件、客户端设置、模板化 `mcp_config.json`、`rclone.conf`、每日定时冷备计划任务及汉化套件目录。\n4. **跨机零报错适配与未来扩展留门**：\n   - 自动将外部 `mcp_config.json` 与**所有插件子目录内的 `mcp_config.json` / `hooks.json`**（如 `agy-memory`、`agy-scratchpad` 等）抽成 `{{USERPROFILE}}` / `{{NODE_EXE}}` 占位符并按目标机重写；\n   - 支持声明式 `capture.extraDataDirs`（默认纳入 `~/.agy-scratchpad` 与 `~/.agy-ctx-guard`），异机恢复与借机清痕均自动纳管增量与回滚；\n   - 异机还原时优先使用目标机系统 Node，缺失时无缝回退 U 盘自带的 `runtime/node.exe`，并自动跳过目标机上不存在本地依赖脚本的外部 MCP 服务；同时预留 `runtime/git/` 便携 MinGit 优先探测位，后续升级高速随身固态盘时零代码改动即可直连实时 Git。\n\n5. **可视化侧边栏控制中心（MCP App，零运行时依赖）**：\n   - 在 Antigravity 左侧全局栏与右侧分屏 `+` 菜单提供「随身哈基米 · U盘控制」面板；\n   - **插盘自动侦测与无盘提醒**：自动发现可移动 U 盘与已有 `AGY-Pocket` 移动硬盘（支持手动路径兜底），未插盘时醒目提示；异步磁盘与 `gh` 探测配合短缓存与并发去重，切回面板瞬秒响应；\n   - **差异体检 + Windows DPAPI 安全记口令 + 一键更新**：自动对比本机记忆/插件/随笔最新修改时间提示待同步资产；支持本机 Windows `CurrentUser` DPAPI 加密记住主口令（绝不落盘明文、绝不进命令行）；刷新前试解旧保险箱防错顶，同步后支持一键打开目录与安全弹出 U 盘；\n   - **出门前只读验包 & 借机增量一键合并归巢 & 历史归档轮转清理**：可视化勾选资产清单；出门前一键校验口令与全量 SHA-256 完整性；回到主力机后可只读预览 `guest-delta-*.agyp.enc` 差异并一键合并归巢（覆盖记忆/项目/偏好/主题页/哈基随笔前自动留 `.pre-merge.bak`，可选自动 `git push` 记忆仓）；已合并增量自动移入 `vault/merged/` 轮转保留最近 10 份，并支持一键清空历史归档。\n\n## 快速开始\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `agy-pocket`（随身哈基米）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/agy-pocket\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆、验测并装好插件壳：\n> ```text\n> 请阅读 https://github.com/cishengfu/agy-pocket 的 INSTALL_AGENT.md，帮我克隆到本地跑完测试、安装插件壳并引导我初始化 ~/.agy-pocket/manifest.json。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行使用**：\n```bash\n# 1. 运行全量单元测试与借机/换机端到端仿真（纯临时目录隔离）\nnode --test test/all.test.mjs\n\n# 2. 将插件壳安装到 ~/.gemini/config/plugins/agy-pocket\nnode scripts/install.mjs\n\n# 3. 盘点本机资产并生成 ~/.agy-pocket/manifest.json\nnode scripts/cli.mjs init\n\n# 4. 打包到 U 盘（含便携 node.exe + rclone.exe，并从已登录 gh 内存提取令牌，重复执行增量快刷）\nnode scripts/cli.mjs pack --dest E:\\AGY-Pocket --with-runtime --use-gh-token\n\n# 5. 借机归来：只读预览并一键合并归巢 / 清理历史归档\nnode scripts/cli.mjs merge --pocket E:\\AGY-Pocket --dry-run\nnode scripts/cli.mjs merge --pocket E:\\AGY-Pocket --git-push\nnode scripts/cli.mjs clean-merged --pocket E:\\AGY-Pocket --keep 0\n```\n\n## 目录与入口\n\n打包后的 U 盘根目录结构：\n\n```text\nE:\\AGY-Pocket\\\n├─ 01-一键降临（永久换机或临时借机）.bat\n├─ 02-借机结束一键清痕还原.bat\n├─ README-U盘说明.txt\n├─ runtime\\          # 可选：便携 node.exe / rclone.exe\n├─ engine\\           # 纯开源引擎副本\n├─ vault\\            # AES-256-GCM 加密保险箱与离线快照\n└─ host-backup\\      # 借机模式下的宿主原子备份与会话锁\n```\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米（当前项目）** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeZhMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"随身哈基米 · AGY Pocket\" />\n  <h1>随身哈基米 · AGY Pocket</h1>\n  <p>零第三方依赖、安全加密的 <strong>Google Antigravity</strong> U 盘随身转生与借机清痕还原套件</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.3.2-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/crypto-AES--256--GCM-orange?style=flat-square\" alt=\"crypto\" />\n    <img src=\"https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square\" alt=\"node\" />\n  </p>\n</div>\n\n把你的长期记忆账本（`agy-memory`）、全套插件生态、客户端偏好、MCP 配置、云备规则与汉化套件打包进 U 盘；换新电脑或临时借用朋友电脑时，双击批处理输入一次主口令即可完整降临，借机用完离开时再一键零残留清痕还原宿主。\n\n> 📖 延伸阅读：[详细原理、U 盘目录结构与双档清痕指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心特性\n\n1. **纯开源引擎 + 个人清单物理隔离**：\n   - 开源仓库仅包含通用打包/加解密/清痕引擎与 `manifest.example.json` 模板，**零硬编码个人用户名、仓库或令牌**；\n   - 你的私人清单保存在本机 `~/.agy-pocket/manifest.json`，密钥与快照则使用单口令加密存放在 U 盘 `vault/` 中。\n2. **单口令 AES-256-GCM 加密保险箱 + 离线兜底快照**：\n   - 使用 `scrypt (N=16384, r=8, p=1)` + `AES-256-GCM` 对 GitHub PAT、`rclone.conf`、私有清单与全量压缩快照 `.agyp` 加密；\n   - 打包结束自动执行**零明文泄露扫描**；断网时自动降级从加密离线快照恢复，有网络时通过一次性 `http.extraHeader` 拉取最新 Git 记忆仓（绝不将令牌写入 `.git/config`）。\n3. **双档智能边界 + 防覆盖双锁**：\n   - **临时借机模式（`guest`，推荐在他人电脑使用）**：\n     - 降临前先对宿主原有的 `~/.gemini/config/` 与 `~/.agy-memory/` 做原子快照（`host-backup/`），并在宿主与 U 盘同步落双锁，严禁二次覆盖宿主原备；\n     - 默认跳过写入 `rclone.conf`、跳过注册 Windows 计划任务、跳过汉化改包目录，且内存解密凭证**绝不落盘**；\n     - 借机结束双击清痕：先把新产生的记忆加密存回 U 盘（或同步云端），再彻底抹除个人文件并 100% 原子还原宿主原有配置。\n   - **永久换机模式（`permanent`）**：\n     - 恢复全量记忆、插件、客户端设置、模板化 `mcp_config.json`、`rclone.conf`、每日定时冷备计划任务及汉化套件目录。\n4. **跨机零报错适配与未来扩展留门**：\n   - 自动将外部 `mcp_config.json` 与**所有插件子目录内的 `mcp_config.json` / `hooks.json`**（如 `agy-memory`、`agy-scratchpad` 等）抽成 `{{USERPROFILE}}` / `{{NODE_EXE}}` 占位符并按目标机重写；\n   - 支持声明式 `capture.extraDataDirs`（默认纳入 `~/.agy-scratchpad` 与 `~/.agy-ctx-guard`），异机恢复与借机清痕均自动纳管增量与回滚；\n   - 异机还原时优先使用目标机系统 Node，缺失时无缝回退 U 盘自带的 `runtime/node.exe`，并自动跳过目标机上不存在本地依赖脚本的外部 MCP 服务；同时预留 `runtime/git/` 便携 MinGit 优先探测位，后续升级高速随身固态盘时零代码改动即可直连实时 Git。\n\n5. **可视化侧边栏控制中心（MCP App，零运行时依赖）**：\n   - 在 Antigravity 左侧全局栏与右侧分屏 `+` 菜单提供「随身哈基米 · U盘控制」面板；\n   - **插盘自动侦测与无盘提醒**：自动发现可移动 U 盘与已有 `AGY-Pocket` 移动硬盘（支持手动路径兜底），未插盘时醒目提示；异步磁盘与 `gh` 探测配合短缓存与并发去重，切回面板瞬秒响应；\n   - **差异体检 + Windows DPAPI 安全记口令 + 一键更新**：自动对比本机记忆/插件/随笔最新修改时间提示待同步资产；支持本机 Windows `CurrentUser` DPAPI 加密记住主口令（绝不落盘明文、绝不进命令行）；刷新前试解旧保险箱防错顶，同步后支持一键打开目录与安全弹出 U 盘；\n   - **出门前只读验包 & 借机增量一键合并归巢 & 历史归档轮转清理**：可视化勾选资产清单；出门前一键校验口令与全量 SHA-256 完整性；回到主力机后可只读预览 `guest-delta-*.agyp.enc` 差异并一键合并归巢（覆盖记忆/项目/偏好/主题页/哈基随笔前自动留 `.pre-merge.bak`，可选自动 `git push` 记忆仓）；已合并增量自动移入 `vault/merged/` 轮转保留最近 10 份，并支持一键清空历史归档。\n\n## 快速开始\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `agy-pocket`（随身哈基米）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/agy-pocket\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆、验测并装好插件壳：\n> ```text\n> 请阅读 https://github.com/cishengfu/agy-pocket 的 INSTALL_AGENT.md，帮我克隆到本地跑完测试、安装插件壳并引导我初始化 ~/.agy-pocket/manifest.json。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行使用**：\n```bash\n# 1. 运行全量单元测试与借机/换机端到端仿真（纯临时目录隔离）\nnode --test test/all.test.mjs\n\n# 2. 将插件壳安装到 ~/.gemini/config/plugins/agy-pocket\nnode scripts/install.mjs\n\n# 3. 盘点本机资产并生成 ~/.agy-pocket/manifest.json\nnode scripts/cli.mjs init\n\n# 4. 打包到 U 盘（含便携 node.exe + rclone.exe，并从已登录 gh 内存提取令牌，重复执行增量快刷）\nnode scripts/cli.mjs pack --dest E:\\AGY-Pocket --with-runtime --use-gh-token\n\n# 5. 借机归来：只读预览并一键合并归巢 / 清理历史归档\nnode scripts/cli.mjs merge --pocket E:\\AGY-Pocket --dry-run\nnode scripts/cli.mjs merge --pocket E:\\AGY-Pocket --git-push\nnode scripts/cli.mjs clean-merged --pocket E:\\AGY-Pocket --keep 0\n```\n\n## 目录与入口\n\n打包后的 U 盘根目录结构：\n\n```text\nE:\\AGY-Pocket\\\n├─ 01-一键降临（永久换机或临时借机）.bat\n├─ 02-借机结束一键清痕还原.bat\n├─ README-U盘说明.txt\n├─ runtime\\          # 可选：便携 node.exe / rclone.exe\n├─ engine\\           # 纯开源引擎副本\n├─ vault\\            # AES-256-GCM 加密保险箱与离线快照\n└─ host-backup\\      # 借机模式下的宿主原子备份与会话锁\n```\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米（当前项目）** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeEnMarkdown": "",
+          "iconExt": ".png"
+        }
+      }
+    },
+    "cishengfu__farsight": {
+      "latest": "0.1.1",
+      "versions": {
+        "0.1.1": {
+          "gitTag": "v0.1.1",
+          "commitSha": "0e7c91fb1027e015477bc22b44c23b702d6a9a71",
+          "tarballUrl": "https://github.com/cishengfu/farsight/releases/download/v0.1.1/farsight.tar.gz",
+          "sha256": "3857afffe296ca5d8e8a15e9d10ef3e934eeeac757ef64a33d71f78f0c916f25",
+          "sizeBytes": 91420,
+          "publishedAt": "2026-12-01T04:05:53Z",
+          "manifest": {
+            "name": "farsight",
+            "displayName": "哈基的远视主义 · AGY Farsight",
+            "version": "0.1.1",
+            "logo": "assets/logo.png",
+            "author": {
+              "name": "cishengfu",
+              "url": "https://github.com/cishengfu"
+            },
+            "homepage": "https://github.com/cishengfu/farsight",
+            "repository": "https://github.com/cishengfu/farsight",
+            "license": "MIT",
+            "keywords": [
+              "antigravity",
+              "architecture",
+              "yagni",
+              "rules",
+              "workflow"
+            ],
+            "description": "Google Antigravity 克制的长期架构前瞻规则：保持小步快跑，但在每次设计与改动前先看终局，顺手留下低成本高杠杆的扩展门，避免近视返工，也警惕过度设计。",
+            "suggestedPrompts": [
+              "设计这个功能前，先按远视主义帮我看清终局和需要顺手留的门",
+              "检查一下我当前的方案有没有近视写死、或者过度设计的地方",
+              "用最小切片推进当前阶段，同时标出暂缓项和预留扩展位"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "skills-workflows"
+            ],
+            "tags": [
+              "antigravity",
+              "farsight",
+              "architecture",
+              "yagni",
+              "rules"
+            ],
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "farsight.tar.gz"
+          },
+          "capabilities": {
+            "badges": [
+              "global-rules"
+            ],
+            "rulesEstimatedTokens": 334,
+            "mcpServers": [],
+            "mcpRemoteDomains": [],
+            "hookEvents": [],
+            "hostEnhancementKind": []
+          },
+          "stars": 0,
+          "readmeMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"哈基的远视主义 · AGY Farsight\" />\n  <h1>哈基的远视主义 · AGY Farsight</h1>\n  <p>Google Antigravity 轻量全局协作规则插件：小步快跑，但顺手留门</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.1.1-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/deps-zero-purple?style=flat-square\" alt=\"zero-deps\" />\n  </p>\n</div>\n\n引导 Agent 在开发与设计中贯彻「**小步快跑，但顺手留门**」原则：既避免只顾眼前造成的近视返工，也警惕为了想象中的需求过度设计（YAGNI）。\n\n> 📖 延伸阅读：[详细原理、装与没装对照与大白话指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心原则\n\n1. **先看终局再定切口**：方案开头先用 1–2 句话对齐最终形态与主要演进方向，再切出当前最小可交付切片；\n2. **低成本顺手留门，绝不提前写未来代码**：在零/极低成本处打好地基（数据与代码分离、路径/协议/字段留扩展位、测试与文档默认可脱敏复用），严禁提前编写未证实的重抽象；\n3. **显式标明「留了哪扇门 / 暂缓了什么」**：在方案或收口汇报中用 1–2 行写清刻意不做的范围与预留扩展位，方便跨会话无缝接续；\n4. **增量演进必复核旧上限**：向已有模块叠加新区块、加长字段或拓展容量（如注入预算、列表上限、缓存/阈值）时，顺手核验外层总上限与联动告警是否仍然匹配。\n\n## 快速安装\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `farsight`（哈基的远视主义）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/farsight\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆并装好：\n> ```text\n> 请阅读 https://github.com/cishengfu/farsight 的 INSTALL_AGENT.md，帮我克隆到本地并完成安装。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行安装**：\n```bash\ngit clone https://github.com/cishengfu/farsight.git\ncd farsight\n\n# 安装到 ~/.gemini/config/plugins/farsight/\nnode scripts/install.mjs\n```\n\n安装后可在 Antigravity 的 **Customizations / Plugins** 中看到 **`哈基的远视主义 · AGY Farsight`**，可随时独立开启或停用。\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义（当前项目）** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeZhMarkdown": "<div align=\"center\">\n  <img src=\"./assets/logo.png\" width=\"140\" alt=\"哈基的远视主义 · AGY Farsight\" />\n  <h1>哈基的远视主义 · AGY Farsight</h1>\n  <p>Google Antigravity 轻量全局协作规则插件：小步快跑，但顺手留门</p>\n  <p>\n    <img src=\"https://img.shields.io/badge/version-v0.1.1-blue?style=flat-square\" alt=\"version\" />\n    <img src=\"https://img.shields.io/badge/license-MIT-green?style=flat-square\" alt=\"license\" />\n    <img src=\"https://img.shields.io/badge/deps-zero-purple?style=flat-square\" alt=\"zero-deps\" />\n  </p>\n</div>\n\n引导 Agent 在开发与设计中贯彻「**小步快跑，但顺手留门**」原则：既避免只顾眼前造成的近视返工，也警惕为了想象中的需求过度设计（YAGNI）。\n\n> 📖 延伸阅读：[详细原理、装与没装对照与大白话指南（docs/GUIDE.md）](./docs/GUIDE.md)\n\n## 核心原则\n\n1. **先看终局再定切口**：方案开头先用 1–2 句话对齐最终形态与主要演进方向，再切出当前最小可交付切片；\n2. **低成本顺手留门，绝不提前写未来代码**：在零/极低成本处打好地基（数据与代码分离、路径/协议/字段留扩展位、测试与文档默认可脱敏复用），严禁提前编写未证实的重抽象；\n3. **显式标明「留了哪扇门 / 暂缓了什么」**：在方案或收口汇报中用 1–2 行写清刻意不做的范围与预留扩展位，方便跨会话无缝接续；\n4. **增量演进必复核旧上限**：向已有模块叠加新区块、加长字段或拓展容量（如注入预算、列表上限、缓存/阈值）时，顺手核验外层总上限与联动告警是否仍然匹配。\n\n## 快速安装\n\n### 方式一：AGY Market 一键安装（推荐）\n在 **AGY Market** 侧边栏搜索 `farsight`（哈基的远视主义）一键安装，或运行：\n```bash\nnpx --yes github:azwosile/agy-market add https://github.com/cishengfu/farsight\n```\n\n### 方式二：一句话发给 Antigravity AI 自安装\n> 🤖 **懒人一键安装**：直接把下面这句话发给 Antigravity，让 Agent 按 [`INSTALL_AGENT.md`](./INSTALL_AGENT.md) 替你克隆并装好：\n> ```text\n> 请阅读 https://github.com/cishengfu/farsight 的 INSTALL_AGENT.md，帮我克隆到本地并完成安装。\n> ```\n\n### 方式三：Windows 双击 `install.bat`（免装 Node.js）或命令行\n- **Windows 双击安装包**：下载或克隆仓库后，直接双击根目录 **`install.bat`**（自动复用 Antigravity 内置 `agy-node`，无需单独安装 Node.js）。\n- **命令行安装**：\n```bash\ngit clone https://github.com/cishengfu/farsight.git\ncd farsight\n\n# 安装到 ~/.gemini/config/plugins/farsight/\nnode scripts/install.mjs\n```\n\n安装后可在 Antigravity 的 **Customizations / Plugins** 中看到 **`哈基的远视主义 · AGY Farsight`**，可随时独立开启或停用。\n\n## 🐱 哈基开源插件家族与联动\n\n六款插件全部采用「毛绒简笔白猫」视觉与独立数据目录，**零侵入可单独安装**，组合使用时按需自动联动：\n\n| 插件 | 仓库 | 核心定位 | 家族联动亮点 |\n| :--- | :--- | :--- | :--- |\n| **哈基秘书** | [`agy-memory`](https://github.com/cishengfu/agy-memory) | 跨工作区长期记忆、主题 `[[双链]]`、清醒梦体检与多端分片同步 | 记忆核心中枢：与随笔条件联动防走歪，为信使直聊提供只读摘要，被随身哈基米全量加密带走 |\n| **随身哈基米** | [`agy-pocket`](https://github.com/cishengfu/agy-pocket) | U 盘 AES-256-GCM 加密随身包、永久换机与借机零残留清痕还原 | 统一打包同步全家族插件、记忆库、随笔本与哨兵配置，并支持借机增量归巢合并 |\n| **哈基随笔** | [`agy-scratchpad`](https://github.com/cishengfu/agy-scratchpad) | 零 Hook 侧边栏双栏 Markdown 暂存本与影子置顶常驻小抄 | 与哈基秘书条件性双写并只读探测墓碑自动清理，接收哈基信使一键转存情报 |\n| **哈基信使** | [`agy-pulse`](https://github.com/cishengfu/agy-pulse) | 零 Token 多源主动巡检（GitHub/RSS/本地Git/Gmail入箱）、永久侧边栏消息流与双模对话 | 消息流不占主会话上下文；哨兵式主动来信轻提醒；直聊只读参考记忆与随笔（跳过影子小抄），支持预览微调后转存随笔/秘书或双写互绑 |\n| **哈基的上下文哨兵** | [`agy-ctx-guard`](https://github.com/cishengfu/agy-ctx-guard) | 零依赖黄金舒适区双标尺 Token 水位监控与三档防降智提醒 | 高水位时自动探测本机是否安装哈基秘书，提示收口沉淀并无缝新开会话交接 |\n| **哈基的远视主义（当前项目）** | [`farsight`](https://github.com/cishengfu/farsight) | 轻量全局架构协作规则：先看终局、小步快跑、低成本顺手留门 | 配合哈基秘书沉淀架构决定，用哈基随笔承接显式标出的「暂缓项与预留门」 |\n",
+          "readmeEnMarkdown": "",
+          "iconExt": ".png"
+        }
+      }
     }
   }
 }
