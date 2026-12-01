@@ -48580,6 +48580,161 @@
       "updatedAt": "2026-11-24T20:43:26Z"
     },
     {
+      "id": "yuhaojie217__antigravity-community-kit--plugins-gemini-pulse",
+      "canonicalName": "gemini-pulse",
+      "scopedName": "yuhaojie217--gemini-pulse",
+      "forceScopedInstall": true,
+      "displayName": "Gemini Pulse · 额度与上下文",
+      "description": {
+        "zh": "实时查看 Gemini 各模型配额池余量、重置倒计时、当前会话上下文窗口构成及 7 日用量趋势。",
+        "en": "实时查看 Gemini 各模型配额池余量、重置倒计时、当前会话上下文窗口构成及 7 日用量趋势。"
+      },
+      "version": "1.0.0",
+      "gitTag": "v2.1.1",
+      "commitSha": "d4d27003e1f8a48d9a8735e20e5c6008d8920980",
+      "repository": {
+        "url": "https://github.com/yuhaojie217/antigravity-community-kit",
+        "repositoryId": 1471365914,
+        "ownerId": 359001444,
+        "stars": 49,
+        "pluginRoot": "plugins/gemini-pulse",
+        "pushedAt": "2026-12-01T04:00:59Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yuhaojie217/antigravity-community-kit/archive/d4d27003e1f8a48d9a8735e20e5c6008d8920980.tar.gz",
+        "sha256": "901fd29e7f2bc51e0308bcbf87455583875ec3096b35e753626cd37c42e40088",
+        "sizeBytes": 7323021,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yuhaojie217__antigravity-community-kit--plugins-gemini-pulse.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "quota",
+          "monitor",
+          "theme",
+          "chinese"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": false
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-01T04:01:46Z"
+    },
+    {
+      "id": "yuhaojie217__antigravity-community-kit--plugins-theme-canvas",
+      "canonicalName": "theme-canvas",
+      "scopedName": "yuhaojie217--theme-canvas",
+      "forceScopedInstall": true,
+      "displayName": "Theme Canvas · 主题与汉化管理",
+      "description": {
+        "zh": "Antigravity 三主题隔离皮肤（Google 晨曦 / Claude 暖纸 / Default 极简）与增量汉化维护技能，支持一键检查、防升级重注与无损还原。",
+        "en": "Antigravity 三主题隔离皮肤（Google 晨曦 / Claude 暖纸 / Default 极简）与增量汉化维护技能，支持一键检查、防升级重注与无损还原。"
+      },
+      "version": "2.0.0",
+      "gitTag": "v2.1.1",
+      "commitSha": "d4d27003e1f8a48d9a8735e20e5c6008d8920980",
+      "repository": {
+        "url": "https://github.com/yuhaojie217/antigravity-community-kit",
+        "repositoryId": 1471365914,
+        "ownerId": 359001444,
+        "stars": 49,
+        "pluginRoot": "plugins/theme-canvas",
+        "pushedAt": "2026-12-01T04:00:59Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yuhaojie217/antigravity-community-kit/archive/d4d27003e1f8a48d9a8735e20e5c6008d8920980.tar.gz",
+        "sha256": "901fd29e7f2bc51e0308bcbf87455583875ec3096b35e753626cd37c42e40088",
+        "sizeBytes": 7323021,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": null,
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "ui-themes",
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "quota",
+          "monitor",
+          "wallpaper",
+          "i18n"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "declarative-only"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 0.9837,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": false,
+        "hasCompanion": false,
+        "hasCiTests": false
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-01T04:01:46Z"
+    },
+    {
       "id": "yukki555__codex-orchestrator",
       "canonicalName": "codex-orchestrator",
       "scopedName": "yukki555--codex-orchestrator",
@@ -56409,6 +56564,18 @@
     "yuanyeye0210-debug__universal-pc-pilot": {
       "defaultBytes": 5422,
       "zhBytes": 5422,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "yuhaojie217__antigravity-community-kit--plugins-gemini-pulse": {
+      "defaultBytes": 18370,
+      "zhBytes": 18370,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "yuhaojie217__antigravity-community-kit--plugins-theme-canvas": {
+      "defaultBytes": 18370,
+      "zhBytes": 18370,
       "enBytes": 0,
       "isBilingual": false
     },
