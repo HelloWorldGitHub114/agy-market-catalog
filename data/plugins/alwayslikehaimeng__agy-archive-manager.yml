@@ -1,0 +1,7 @@
+url: https://github.com/Alwayslikehaimeng/agy-archive-manager
+pluginRoot: .
+category: productivity
+releaseAsset: agy-archive-manager.tar.gz
+description:
+  zh: 在 Antigravity 系统设置「本地扩展」中原生集成归档对话管理，查看已归档天数与磁盘占用，支持多选回档、彻底删除本地文件及定期自动清理。
+  en: Native archive manager embedded in Antigravity Settings (Local Extensions) with archived-day tracking, disk usage, batch unarchive/delete, and scheduled auto-cleanup.
