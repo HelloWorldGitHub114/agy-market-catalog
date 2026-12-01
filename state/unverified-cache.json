@@ -47306,6 +47306,87 @@
       "updatedAt": "2026-11-21T09:21:37Z"
     },
     {
+      "id": "wycocoyu__agy-context-dashboard",
+      "canonicalName": "antigravity-pulse",
+      "scopedName": "wycocoyu--antigravity-pulse",
+      "forceScopedInstall": true,
+      "displayName": "antigravity-pulse",
+      "description": {
+        "zh": "有问题可以联系：weiyu9484@gmail.com",
+        "en": "Token throughput, cache hit, context window and quotas on Windows, Linux and macOS. English / Chinese switching."
+      },
+      "version": "1.0.11",
+      "gitTag": "v1.0.11",
+      "commitSha": "4eaca1ad0bd4d145b080d67d95e223598e32ed0c",
+      "repository": {
+        "url": "https://github.com/wycocoyu/agy-context-dashboard",
+        "repositoryId": 1457495977,
+        "ownerId": 180249289,
+        "stars": 340,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-01T09:38:25Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/wycocoyu/agy-context-dashboard/archive/4eaca1ad0bd4d145b080d67d95e223598e32ed0c.tar.gz",
+        "sha256": "6d33570c2f71bd16c3b9b1d0fdf529610a84806be8df980d828d44f666ea3ac4",
+        "sizeBytes": 7674581,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/wycocoyu__agy-context-dashboard.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "quota",
+          "monitor",
+          "context-guard",
+          "productivity"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 0.9998,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": false,
+        "hasLicense": true,
+        "hasSuggestedPrompts": false,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-01T06:27:58Z"
+    },
+    {
       "id": "xieduuu__antigravity-quota-monitor",
       "canonicalName": "antigravity-quota-monitor",
       "scopedName": "xieduuu--antigravity-quota-monitor",
@@ -56538,6 +56619,12 @@
       "zhBytes": 3002,
       "enBytes": 0,
       "isBilingual": false
+    },
+    "wycocoyu__agy-context-dashboard": {
+      "defaultBytes": 29371,
+      "zhBytes": 29371,
+      "enBytes": 32247,
+      "isBilingual": true
     },
     "xieduuu__antigravity-quota-monitor": {
       "defaultBytes": 10295,
