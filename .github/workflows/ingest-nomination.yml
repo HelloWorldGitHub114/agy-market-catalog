@@ -110,7 +110,8 @@ jobs:
           ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
         run: |
           set +e
-          ISSUE_BODY="$(cat .tmp-issue-body.txt)" PARSED=$(node scripts/parse-nomination.mjs)
+          export ISSUE_BODY="$(cat .tmp-issue-body.txt)"
+          PARSED=$(node scripts/parse-nomination.mjs)
           CODE=$?
           set -e
           echo "$PARSED"
