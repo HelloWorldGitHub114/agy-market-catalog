@@ -504,6 +504,51 @@
         "agy-vcp-cards_vcp"
       ],
       "registeredAt": "2026-12-01T03:33:58.018Z"
+    },
+    "agy-memory": {
+      "entrySlug": "cishengfu__agy-memory",
+      "canonicalName": "agy-memory",
+      "repositoryId": 1474428368,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-memory",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-memory_agy-memory"
+      ],
+      "registeredAt": "2026-12-01T04:41:05.966Z"
+    },
+    "agy-pulse": {
+      "entrySlug": "cishengfu__agy-pulse",
+      "canonicalName": "agy-pulse",
+      "repositoryId": 1476244490,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-pulse",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-pulse_agy-pulse"
+      ],
+      "registeredAt": "2026-12-01T04:41:06.875Z"
+    },
+    "agy-scratchpad": {
+      "entrySlug": "cishengfu__agy-scratchpad",
+      "canonicalName": "agy-scratchpad",
+      "repositoryId": 1476174558,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-scratchpad",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-scratchpad_agy-scratchpad"
+      ],
+      "registeredAt": "2026-12-01T04:41:07.633Z"
     }
   }
 }
