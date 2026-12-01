@@ -36,7 +36,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.CATALOG_CRAWLER_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
-          node scripts/crawl-topics.mjs --seed-readmes-dir=.tmp/gh-pages-seed/readmes --out-readmes-dir=dist/readmes
+          node scripts/crawl-topics.mjs --time-budget-min=18 --seed-readmes-dir=.tmp/gh-pages-seed/readmes --out-readmes-dir=dist/readmes
           node scripts/build-catalog.mjs --seed-readmes-dir=.tmp/gh-pages-seed/readmes --gc-icons
 
       - name: Commit updated Track-2 state & sanitized icons to main (with rebase retry)

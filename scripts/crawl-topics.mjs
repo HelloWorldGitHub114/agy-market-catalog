@@ -527,6 +527,7 @@ export function parseCrawlerCliArgs(argv = process.argv.slice(2)) {
     backfill: false,
     outReadmesDir: '',
     seedReadmesDir: '',
+    timeBudgetMs: 0,
   };
 
   for (let i = 0; i < argv.length; i++) {
@@ -577,6 +578,14 @@ export function parseCrawlerCliArgs(argv = process.argv.slice(2)) {
       opts.noGraphql = true;
     } else if (arg === '--backfill') {
       opts.backfill = true;
+    } else if (arg === '--time-budget-ms' && i + 1 < argv.length) {
+      opts.timeBudgetMs = Math.max(0, parseInt(argv[++i], 10) || 0);
+    } else if (arg.startsWith('--time-budget-ms=')) {
+      opts.timeBudgetMs = Math.max(0, parseInt(arg.slice('--time-budget-ms='.length), 10) || 0);
+    } else if (arg === '--time-budget-min' && i + 1 < argv.length) {
+      opts.timeBudgetMs = Math.max(0, Math.round((parseFloat(argv[++i]) || 0) * 60_000));
+    } else if (arg.startsWith('--time-budget-min=')) {
+      opts.timeBudgetMs = Math.max(0, Math.round((parseFloat(arg.slice('--time-budget-min='.length)) || 0) * 60_000));
     }
   }
 
@@ -595,6 +604,7 @@ export function parseCrawlerCliArgs(argv = process.argv.slice(2)) {
     backfill: opts.backfill,
     outReadmesDir: opts.outReadmesDir,
     seedReadmesDir: opts.seedReadmesDir,
+    timeBudgetMs: opts.timeBudgetMs,
   };
 }
 
@@ -624,6 +634,7 @@ export async function crawlExperimentalTopics({
   codeSearchPoolBudget = 25,
   outReadmesDir = '',
   seedReadmesDir = '',
+  timeBudgetMs = 0,
   token = process.env.GITHUB_TOKEN || '',
   fetchImpl = fetch,
   nowMs = Date.now(),
@@ -631,6 +642,12 @@ export async function crawlExperimentalTopics({
   codeSearchDelayMs = CODE_SEARCH_DELAY_MS,
   catalogBaseUrl = process.env.AGY_MARKET_CATALOG_BASE_URL || DEFAULT_CATALOG_BASE_URL,
 } = {}) {
+  const runStartedAtMs = Date.now();
+  const effectiveTimeBudgetMs = Number(timeBudgetMs) > 0 ? Number(timeBudgetMs) : 0;
+  const searchDeadlineMs = effectiveTimeBudgetMs > 0 ? runStartedAtMs + Math.floor(effectiveTimeBudgetMs * 0.4) : 0;
+  const runDeadlineMs = effectiveTimeBudgetMs > 0 ? runStartedAtMs + effectiveTimeBudgetMs : 0;
+  const isSearchBudgetExceeded = () => searchDeadlineMs > 0 && Date.now() >= searchDeadlineMs;
+  const isTimeBudgetExceeded = () => runDeadlineMs > 0 && Date.now() >= runDeadlineMs;
   const ledgerPath = join(repoRoot, 'state', 'ledger.json');
   const cachePath = join(repoRoot, 'state', 'unverified-cache.json');
   const negCachePath = join(repoRoot, 'state', 'crawl-negative-cache.json');
@@ -1028,8 +1045,8 @@ export async function crawlExperimentalTopics({
           backfill,
           isNovelItem: (repo) => !knownValidRepoKeys.has(String(repo?.full_name || '').toLowerCase()),
           fetchPageFn: async (queryString, page, perPage) => {
-            if (restState.rateLimited) {
-              return { ok: false, rateLimited: true, totalCount: 0, items: [] };
+            if (restState.rateLimited || isSearchBudgetExceeded()) {
+              return { ok: false, rateLimited: restState.rateLimited, totalCount: 0, items: [] };
             }
             const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(queryString)}&sort=updated&per_page=${perPage}&page=${page}`;
             const res = await githubApiGetJson(url);
@@ -1091,7 +1108,7 @@ export async function crawlExperimentalTopics({
         let pagesUsed = 0;
 
         for (let page = 1; page <= pageBudget; page++) {
-          if (pacer.disabled) break;
+          if (pacer.disabled || isSearchBudgetExceeded()) break;
           const url = `https://api.github.com/search/code?q=${encodeURIComponent(effectiveQuery)}&per_page=100&page=${page}`;
           const res = await pacer.fetchPage(url, { headers: apiHeaders, fetchImpl });
           if (res.skipped) break;
@@ -1934,17 +1951,33 @@ export async function crawlExperimentalTopics({
     }
   }
 
-  // Gentle bounded concurrency worker pool
+  // Gentle bounded concurrency worker pool (respects soft time budget so CI always persists partial progress)
   let cursor = 0;
+  let budgetDeferredCount = 0;
+  let budgetReachedLogged = false;
   const workerCount = Math.min(Math.max(1, concurrency), Math.max(1, effectiveCandidates.length));
   await Promise.all(
     Array.from({ length: workerCount }, async () => {
       while (cursor < effectiveCandidates.length) {
+        if (isTimeBudgetExceeded()) {
+          if (!budgetReachedLogged) {
+            budgetReachedLogged = true;
+            budgetDeferredCount = Math.max(0, effectiveCandidates.length - cursor);
+            cursor = effectiveCandidates.length;
+            console.log(
+              `[crawl-topics] Soft time budget reached (${Math.round((Date.now() - runStartedAtMs) / 1000)}s); gracefully persisting progress (deferred ${budgetDeferredCount} remaining candidates).`,
+            );
+          }
+          break;
+        }
         const idx = cursor++;
         await processCandidate(effectiveCandidates[idx]);
       }
     }),
   );
+  if (budgetDeferredCount > 0) {
+    skipStats.TIME_BUDGET_DEFERRED = (skipStats.TIME_BUDGET_DEFERRED || 0) + budgetDeferredCount;
+  }
 
   // DECOUPLED RETENTION (Fixes Silent Eviction Bug!):
   // ALWAYS retain previously valid cached Track-2 entries unless explicitly confirmed evicted

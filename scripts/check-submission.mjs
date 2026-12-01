@@ -70,11 +70,14 @@ export function evaluateSubmission({
     throw new Error('ERR_FIRST_PARTY_FORK: Direct forks of official Google / Antigravity repos are not eligible');
   }
 
-  // Anti-empty-commit spam check (>= 3 commits with distinct root Git tree SHA)
+  // Anti-empty-commit spam check:
+  // - Source-only tag submissions require >= MIN_NON_EMPTY_COMMITS (3) distinct Git tree hashes.
+  // - Submissions backed by a prebuilt GitHub Release tarball asset relax this to >= 1 non-empty commit.
+  const requiredDistinctTrees = releaseInfo?.hasPrebuiltReleaseAsset ? 1 : MIN_NON_EMPTY_COMMITS;
   const distinctTrees = countDistinctCommitTrees(commits);
-  if (distinctTrees < MIN_NON_EMPTY_COMMITS) {
+  if (distinctTrees < requiredDistinctTrees) {
     throw new Error(
-      `ERR_INSUFFICIENT_COMMITS: Repository requires >= ${MIN_NON_EMPTY_COMMITS} commits with distinct Git tree hashes (found ${distinctTrees})`,
+      `ERR_INSUFFICIENT_COMMITS: Repository requires >= ${requiredDistinctTrees} commits with distinct Git tree hashes (found ${distinctTrees})`,
     );
   }
 
@@ -296,6 +299,7 @@ async function resolveLiveReleaseCandidate(repoFullName, releaseAsset, token = '
         : buildSourceArchiveUrl(repoFullName, tagRef.sha, release.tag_name),
       publishedAt: release.published_at,
       requireSelfContained: !chosenAsset,
+      hasPrebuiltReleaseAsset: Boolean(chosenAsset),
     };
   } catch (err) {
     if (releaseAsset || !/GitHub API 404/i.test(String(err?.message))) {

@@ -104,7 +104,7 @@ Runs on PRs touching `data/plugins/**`, `scripts/**`, `schemas/**`, or `test/**`
 2. Computes `git merge-base` diff (`admit-pr-helper.mjs parse-diff`) and extracts **only** `data/plugins/*.yml` via `git archive "$PR_HEAD_SHA"`, verifying `[ -L ... ] || [ ! -f ... ]` (`ERR_PR_SYMLINK_FORBIDDEN` blocks symlinks/non-regular entries) before `cp -P`.
 3. Runs `validate-entries.mjs`, `node --test test/*.test.mjs`, and `node scripts/check-submission.mjs --json-summary ...` (read-only evaluation):
    - **Repository Liveness & Origin**: Exists (`200 OK`), `archived === false`, `disabled === false`, and not a direct fork of `FIRST_PARTY_REPO_OWNERS`.
-   - **Cold-Start Anti-Spam Gate (`MIN_AGE_DAYS = 1` + `MIN_NON_EMPTY_COMMITS = 3`)**: Requires `>= 3` commits with distinct root `commit.tree.sha` hashes and `created_at` age `>= 86_400_000 ms`. If all checks pass except `MIN_AGE_DAYS`, applies `pending: repo-age`, posts bilingual UTC unlock comment (`admit-pr-helper.mjs format-comment --mode pending-age`), and exits `0`.
+   - **Cold-Start Anti-Spam Gate (`MIN_AGE_DAYS = 1` + Commit Threshold)**: Requires `>= 3` commits with distinct root `commit.tree.sha` hashes for source-only tags (relaxed to `>= 1` distinct commit tree when backed by a prebuilt GitHub Release `.tar.gz`/`.tgz` asset) and `created_at` age `>= 86_400_000 ms`. If all checks pass except `MIN_AGE_DAYS`, applies `pending: repo-age`, posts bilingual UTC unlock comment (`admit-pr-helper.mjs format-comment --mode pending-age`), and exits `0`.
    - **Manifest & Tarball Streaming Check**: Supports both `<pluginRoot>/plugin.json` and `<pluginRoot>/.antigravity-plugin/plugin.json` (official v1 15-field allowlist incl. `$schema`, `skills`, `license`, `keywords`, `extensions`; `logo` relative path `<= 2 MB`), optional `agy-market.json`, zero artificial archive size cap (`MAX_TARBALL_BYTES = 0`, `> 4 MB` non-text binary assets omitted from RAM in `inspectTarGzStream`, `60s` stall timeout `TARBALL_FETCH_TIMEOUT_MS = 60_000`).
 4. **Conflict-Safe Lock & Publish Ordering**: Never snapshots `state/` before merging! Runs `gh pr merge "$PR_NUM" --squash --match-head-commit "$PR_HEAD_SHA"`, then in a 3-attempt `git fetch origin main && git reset --hard origin/main` loop runs `check-submission.mjs --write-state` + `sync-readme-tables.mjs --write`, commits `state/` + `README.md` + `README.en.md`, pushes `main`, posts bilingual admission comment (`--mode approved`), and deploys `dist/*` directly to `gh-pages` in-job (bypassing `GITHUB_TOKEN` push-trigger suppression).
 
@@ -118,9 +118,9 @@ Designed specifically to unblock first-time fork PRs without ever running untrus
 ### 3.4 Scheduled Re-Gate — `regate.yml` (`15 */6 * * *` + `workflow_dispatch`)
 Lists open PRs labeled `pending: repo-age` (`mapfile -t PR_NUMS`, no pipe subshell), re-evaluates each PR safely via `git archive` + `check-submission.mjs --json-summary`, squash-merges matured PRs with `--match-head-commit`, atomically writes state + README tables, removes `pending: repo-age`, posts bilingual outcome comments, and deploys `gh-pages`.
 
-### 3.5 Tier-0 Community Nomination — `ingest-nomination.yml` (`issues: [opened, labeled]`)
-- Triggered when an open issue carries the `community-discovery` label (via `.github/ISSUE_TEMPLATE/nominate-plugin.yml` or manual labeling).
-- Enforces a 5 nominations / 24h per-author rate limit.
+### 3.5 Tier-0 Community Nomination — `ingest-nomination.yml` (`issues: [opened, labeled]` + `workflow_dispatch`)
+- Triggered when an open issue carries the `community-discovery` label, or on `opened` when its title starts with `[Nominate]`/`[Discovery]` or body contains `### Repository` (plus `workflow_dispatch` with `issue_number` for manual re-runs). Automatically ensures the `community-discovery` label exists and applies it to the issue.
+- Enforces a 5 nominations / 24h per-author rate limit (bypassed for maintainer `workflow_dispatch`).
 - Runs `scripts/parse-nomination.mjs` (`parseSafeGitHubCandidateUrl` + optional `plugin_root`), executes `node scripts/crawl-topics.mjs --repos="$TARGET_ARG" --no-neg-cache --seed-readmes-dir=... --out-readmes-dir=dist/readmes` + `build-catalog.mjs`, commits `state/`, deploys `gh-pages`, comments outcome, and closes the issue.
 
 ---

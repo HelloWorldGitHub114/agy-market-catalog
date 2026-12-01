@@ -39,7 +39,7 @@
 
 ```text
 my-agy-plugin/
-├── plugin.json                        # 【必填】Antigravity 严格 10 字段原生清单（亦支持 .antigravity-plugin/plugin.json）
+├── plugin.json                        # 【必填】Antigravity 官方 v1 15 字段原生清单（亦支持 .antigravity-plugin/plugin.json）
 ├── assets/
 │   └── logo.svg                       # 【推荐】插件图标（须为包内相对路径，<= 2 MB）
 ├── README.md                          # 【推荐】主说明文档
@@ -53,7 +53,7 @@ my-agy-plugin/
 └── hooks.json                         # 【按需】生命周期钩子
 ```
 
-#### 1.1 编写 `plugin.json`（严格 10 字段白名单）
+#### 1.1 编写 `plugin.json`（官方 v1 15 字段白名单）
 
 Antigravity 宿主会静默剥离白名单之外的顶层字段，目录门禁也会严格校验 **`plugin.json`（或 `.antigravity-plugin/plugin.json`）只能包含官方 v1 Schema 规定的以下 15 个顶层键（含 `$schema`、`skills`、`license`、`keywords`、`extensions`）**（出现任何额外字段都会触发 `ERR_PLUGIN_JSON_UNKNOWN_KEY`）：
 
@@ -69,6 +69,11 @@ Antigravity 宿主会静默剥离白名单之外的顶层字段，目录门禁�
 | `repository` | 可选 | `https://...` 或 `{ "type": "git", "url": "https://..." }` | 源码仓库地址 |
 | `suggestedPrompts` | 可选 | 字符串数组（**最多 3 条**非空字符串） | Antigravity 展示的快捷对话提示词 |
 | `disabled` | 可选 | 布尔值（通常省略或 `false`） | Antigravity 原生开关字段 |
+| `$schema` | 可选 | 字符串 | 官方 JSON Schema 地址（如 `https://antigravity.google/schemas/v1/plugin.json`） |
+| `skills` | 可选 | 字符串或非空字符串数组 | 声明技能路径 |
+| `license` | 可选 | 字符串 | 开源许可证标识（如 `MIT`） |
+| `keywords` | 可选 | 字符串数组 | 插件检索关键词 |
+| `extensions` | 可选 | 对象（键值为对象） | 官方 v1 扩展声明对象 |
 
 **可直接复制的 `plugin.json` 模板：**
 
@@ -103,7 +108,7 @@ Antigravity 宿主会静默剥离白名单之外的顶层字段，目录门禁�
 
 #### 1.3 可选扩展配置：`agy-market.json`
 
-因为 `plugin.json` 有严格 10 字段限制，如需声明**多分类、搜索标签、更新保留路径（`preservePaths`）、支持平台或指定 Release 资产名**，可以在插件根目录（或仓库根目录）放一个可选的 `agy-market.json`。该文件**不会被 Antigravity 宿主读取**，仅由目录索引器与 AGY Market 安装器使用：
+因为 `plugin.json` 遵循官方 15 字段白名单，如需声明**多分类、搜索标签、更新保留路径（`preservePaths`）、支持平台或指定 Release 资产名**，可以在插件根目录（或仓库根目录）放一个可选的 `agy-market.json`。该文件**不会被 Antigravity 宿主读取**，仅由目录索引器与 AGY Market 安装器使用：
 
 ```json
 {

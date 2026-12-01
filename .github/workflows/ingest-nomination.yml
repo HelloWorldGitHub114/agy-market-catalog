@@ -3,6 +3,12 @@ name: Tier 0 — Community Plugin Nomination Ingestion
 on:
   issues:
     types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: 'Open nomination issue number to re-process (e.g. 22)'
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -15,9 +21,15 @@ concurrency:
 jobs:
   ingest-nomination:
     if: >-
-      github.event.issue.state == 'open' &&
-      contains(github.event.issue.labels.*.name, 'community-discovery') &&
-      (github.event.action == 'opened' || github.event.label.name == 'community-discovery')
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.state == 'open' && (
+        (contains(github.event.issue.labels.*.name, 'community-discovery') && (github.event.action == 'opened' || github.event.label.name == 'community-discovery')) ||
+        (github.event.action == 'opened' && (
+          startsWith(github.event.issue.title, '[Nominate]') ||
+          startsWith(github.event.issue.title, '[Discovery]') ||
+          contains(github.event.issue.body, '### Repository')
+        ))
+      ))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -30,15 +42,54 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Enforce per-author daily nomination rate limit (max 5/day)
-        id: ratelimit
+      - name: Resolve nomination issue metadata and ensure label exists
+        id: meta
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_ISSUE_NUMBER: ${{ github.event.inputs.issue_number }}
+          EVENT_ISSUE_NUMBER: ${{ github.event.issue.number }}
+          EVENT_ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
         run: |
           set -euo pipefail
+          gh label create "community-discovery" --repo "$REPO" --color "0e8a16" --description "Track 2 community plugin nomination" --force >/dev/null 2>&1 || true
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            NUM="${INPUT_ISSUE_NUMBER#\#}"
+            ISSUE_JSON=$(gh issue view "$NUM" --repo "$REPO" --json number,state,author,body)
+            STATE=$(echo "$ISSUE_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).state||''))")
+            if [ "$STATE" != "OPEN" ]; then
+              echo "Issue #$NUM is not open (state=$STATE); skipping."
+              echo "proceed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            AUTHOR=$(echo "$ISSUE_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>console.log(JSON.parse(s).author?.login||''))")
+            echo "$ISSUE_JSON" | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>require('node:fs').writeFileSync('.tmp-issue-body.txt', JSON.parse(s).body||'', 'utf8'))"
+          else
+            NUM="$EVENT_ISSUE_NUMBER"
+            AUTHOR="$EVENT_ISSUE_AUTHOR"
+            gh issue view "$NUM" --repo "$REPO" --json body --jq '.body // ""' > .tmp-issue-body.txt
+          fi
+          gh issue edit "$NUM" --repo "$REPO" --add-label "community-discovery" >/dev/null 2>&1 || true
+          echo "proceed=true" >> "$GITHUB_OUTPUT"
+          echo "issue_number=${NUM}" >> "$GITHUB_OUTPUT"
+          echo "issue_author=${AUTHOR}" >> "$GITHUB_OUTPUT"
+
+      - name: Enforce per-author daily nomination rate limit (max 5/day)
+        id: ratelimit
+        if: ${{ steps.meta.outputs.proceed == 'true' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
+          ISSUE_AUTHOR: ${{ steps.meta.outputs.issue_author }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            echo "allowed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           SINCE=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
           COUNT=$(gh issue list --repo "$REPO" --author "$ISSUE_AUTHOR" --label "community-discovery" --state all --search "created:>=$SINCE" --json number --jq 'length')
           echo "Recent nominations by $ISSUE_AUTHOR in last 24h: $COUNT"
@@ -56,11 +107,10 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
-          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
         run: |
           set +e
-          PARSED=$(node scripts/parse-nomination.mjs)
+          ISSUE_BODY="$(cat .tmp-issue-body.txt)" PARSED=$(node scripts/parse-nomination.mjs)
           CODE=$?
           set -e
           echo "$PARSED"
@@ -91,7 +141,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CRAWLER_TOKEN: ${{ secrets.CATALOG_CRAWLER_TOKEN || secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
-          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_NUMBER: ${{ steps.meta.outputs.issue_number }}
           TARGET_ARG: ${{ steps.parse.outputs.target_arg }}
           FULL_NAME: ${{ steps.parse.outputs.full_name }}
         run: |

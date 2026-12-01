@@ -190,7 +190,7 @@ test('Submission gate enforces MIN_AGE_DAYS=1, 3 distinct commit trees, ledger u
   const tarBuf = makeSampleTarball();
   const nowMs = Date.parse('2026-11-23T12:00:00Z');
 
-  // Empty-commit spam (< 3 distinct trees) -> rejected immediately
+  // Empty-commit spam (< 3 distinct trees without prebuilt release asset) -> rejected immediately
   assert.throws(
     () =>
       evaluateSubmission({
@@ -198,6 +198,45 @@ test('Submission gate enforces MIN_AGE_DAYS=1, 3 distinct commit trees, ledger u
         repoMeta: { id: 101, owner: { id: 11, login: 'alice' }, full_name: 'alice/prism-helper', created_at: '2026-11-20T00:00:00Z' },
         commits: makeCommits(2),
         releaseInfo: { tagName: 'v1.2.0', commitSha: COMMIT_A, tarballUrl: 'https://example.com/a.tar.gz' },
+        tarballBuffer: tarBuf,
+        ledger: { schemaVersion: 1, entries: {} },
+        versionsLock: { schemaVersion: 1, locks: {} },
+        nowMs,
+      }),
+    /ERR_INSUFFICIENT_COMMITS/,
+  );
+
+  // Repo with a prebuilt GitHub Release tarball asset relaxes commit threshold to >= 1 distinct tree
+  const prebuiltTwoCommitsRes = evaluateSubmission({
+    entry,
+    repoMeta: { id: 101, owner: { id: 11, login: 'alice' }, full_name: 'alice/prism-helper', created_at: '2026-11-20T00:00:00Z' },
+    commits: makeCommits(2),
+    releaseInfo: {
+      tagName: 'v1.2.0',
+      commitSha: COMMIT_A,
+      tarballUrl: 'https://github.com/alice/prism-helper/releases/download/v1.2.0/prism-helper.tar.gz',
+      hasPrebuiltReleaseAsset: true,
+    },
+    tarballBuffer: tarBuf,
+    ledger: { schemaVersion: 1, entries: {} },
+    versionsLock: { schemaVersion: 1, locks: {} },
+    nowMs,
+  });
+  assert.equal(prebuiltTwoCommitsRes.status, 'APPROVED');
+
+  // Even with a prebuilt Release asset, 0 distinct commit trees is still rejected
+  assert.throws(
+    () =>
+      evaluateSubmission({
+        entry,
+        repoMeta: { id: 101, owner: { id: 11, login: 'alice' }, full_name: 'alice/prism-helper', created_at: '2026-11-20T00:00:00Z' },
+        commits: [],
+        releaseInfo: {
+          tagName: 'v1.2.0',
+          commitSha: COMMIT_A,
+          tarballUrl: 'https://github.com/alice/prism-helper/releases/download/v1.2.0/prism-helper.tar.gz',
+          hasPrebuiltReleaseAsset: true,
+        },
         tarballBuffer: tarBuf,
         ledger: { schemaVersion: 1, entries: {} },
         versionsLock: { schemaVersion: 1, locks: {} },
