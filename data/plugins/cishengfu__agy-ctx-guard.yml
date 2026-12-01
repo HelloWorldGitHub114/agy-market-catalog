@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-ctx-guard
+pluginRoot: .
+category: context-cache
+releaseAsset: agy-ctx-guard.tar.gz
+description:
+  zh: 哈基的上下文哨兵（AGY Context Guard）：零依赖上下文水位预警与插件开销审计插件。按黄金舒适区双标尺精确监测真实 Token 与缓存命中率，高水位优先引导 3 要素交接开新窗，支持一键审计常驻规则 Token、MCP 与 4 倍扣额风险。
+  en: Zero-dependency context window watermark monitor and plugin overhead auditor for Antigravity, reading real token & cache hit rates, guiding 3-element handoffs before cache thrashing, and auditing rule tokens, MCPs, and 4x agent quota risks.

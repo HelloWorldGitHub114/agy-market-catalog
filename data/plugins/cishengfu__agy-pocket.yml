@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-pocket
+pluginRoot: .
+category: productivity
+releaseAsset: agy-pocket.tar.gz
+description:
+  zh: 随身哈基米（AGY Pocket）：零依赖 U 盘随身转生与借机清痕还原套件。内置可视化侧边栏控制中心，支持单口令 AES-256-GCM 加密保险箱、DPAPI 安全记口令、出门验包、借机增量归巢合并与借机零残留清痕还原。
+  en: Zero-dependency USB portable Antigravity migration and guest-mode trace-free cleanup suite with AES-256-GCM vault encryption, Windows DPAPI passphrase caching, delta merge-back, and an interactive sidebar control panel.
