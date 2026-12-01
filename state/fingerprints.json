@@ -1,6 +1,45 @@
 {
   "schemaVersion": 1,
   "fingerprints": {
+    "yuaotian__antigravity-proxy--resources-desktop-plugin": {
+      "contentHash": "c64a818231458bec35c410f35caaa1bf730c204afb2fdfe8be1576886f1be56c",
+      "minHash": [
+        91025230,
+        96863975,
+        264576533,
+        409071065,
+        47726863,
+        6430993,
+        116433056,
+        161728048,
+        285840794,
+        110842703,
+        193866097,
+        141663811,
+        204118652,
+        89127229,
+        31322104,
+        1491885,
+        65768367,
+        339196602,
+        77774723,
+        156753070,
+        677058546,
+        53126112,
+        51777745,
+        95767469,
+        92298280,
+        520889238,
+        268050423,
+        24591870,
+        116113455,
+        188369848,
+        151388645,
+        234582794
+      ],
+      "shingleCount": 25,
+      "normDescription": "read-only session token monitor, proxy status summary, and public quota reset announcements for antigravity desktop and ide."
+    },
     "yuhaojie217__antigravity-community-kit--plugins-gemini-pulse": {
       "contentHash": "7bb20a916e87c23c8e09dc7aed8ae203520316639185ca17b1e414479ebdb04c",
       "minHash": [

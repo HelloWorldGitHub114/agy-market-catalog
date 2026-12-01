@@ -3557,13 +3557,6 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
-    "yuaotian/antigravity-proxy": {
-      "repositoryId": 1130311831,
-      "headSha": "ff9d865cf668e7969fa6763d3e7a561977c2a6d0",
-      "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
-    },
     "yuchanns/mikutv": {
       "repositoryId": 1460780798,
       "headSha": "5778b39eee76031db556af5afb0f5055c43fee4e",

@@ -48580,6 +48580,86 @@
       "updatedAt": "2026-11-24T20:43:26Z"
     },
     {
+      "id": "yuaotian__antigravity-proxy--resources-desktop-plugin",
+      "canonicalName": "antigravity-proxy-monitor",
+      "scopedName": "yuaotian--antigravity-proxy-monitor",
+      "forceScopedInstall": true,
+      "displayName": "Antigravity Proxy Monitor",
+      "description": {
+        "zh": "Read-only session token monitor, proxy status summary, and public quota reset announcements for Antigravity Desktop and IDE.",
+        "en": "Read-only session token monitor, proxy status summary, and public quota reset announcements for Antigravity Desktop and IDE."
+      },
+      "version": "2.6.7",
+      "gitTag": "v2.6.8",
+      "commitSha": "7d92c5e5aa4afd61b001e7d65fe179d4da5d4e10",
+      "repository": {
+        "url": "https://github.com/yuaotian/antigravity-proxy",
+        "repositoryId": 1130311831,
+        "ownerId": 50616060,
+        "stars": 6309,
+        "pluginRoot": "resources/desktop-plugin",
+        "pushedAt": "2026-11-28T19:52:43Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/yuaotian/antigravity-proxy/archive/7d92c5e5aa4afd61b001e7d65fe179d4da5d4e10.tar.gz",
+        "sha256": "727b05451464b0ac4b54777b5f0522f9039b79193370b1cf43b3be7c95038f64",
+        "sizeBytes": 62827272,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yuaotian__antigravity-proxy--resources-desktop-plugin.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "quota",
+          "monitor",
+          "dll-injection",
+          "http-proxy",
+          "minhook"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "antigravity-proxy-monitor_antigravity_proxy_monitor"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-11-28T19:52:41Z"
+    },
+    {
       "id": "yuhaojie217__antigravity-community-kit--plugins-gemini-pulse",
       "canonicalName": "gemini-pulse",
       "scopedName": "yuhaojie217--gemini-pulse",
@@ -56566,6 +56646,12 @@
       "zhBytes": 5422,
       "enBytes": 0,
       "isBilingual": false
+    },
+    "yuaotian__antigravity-proxy--resources-desktop-plugin": {
+      "defaultBytes": 19031,
+      "zhBytes": 19031,
+      "enBytes": 19968,
+      "isBilingual": true
     },
     "yuhaojie217__antigravity-community-kit--plugins-gemini-pulse": {
       "defaultBytes": 18370,
