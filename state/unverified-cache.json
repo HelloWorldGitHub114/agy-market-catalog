@@ -6448,6 +6448,90 @@
       "updatedAt": "2026-11-14T15:49:37Z"
     },
     {
+      "id": "attack030130__antigrative-dashboard",
+      "canonicalName": "antigravity-pulse",
+      "scopedName": "attack030130--antigravity-pulse",
+      "forceScopedInstall": true,
+      "displayName": "antigravity-pulse",
+      "description": {
+        "zh": "模型选择旁只显示生成速率、缓存和上下文占用；悬停上下文，一并查看消耗预测、周期用量与 5 小时 / 周额度详情。 缩略信息常驻；鼠标悬停，才展开详细统计。",
+        "en": "Token throughput, cache hit, context window and quotas on Windows, Linux and macOS. English / Chinese switching."
+      },
+      "version": "0.9.20",
+      "gitTag": "v0.9.20",
+      "commitSha": "d2c858bb7185c0eebd51241b387f7f96998452bf",
+      "repository": {
+        "url": "https://github.com/ATtacK030130/antigrative-dashboard",
+        "repositoryId": 1461446085,
+        "ownerId": 356890064,
+        "stars": 265,
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-30T04:51:06Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ATtacK030130/antigrative-dashboard/archive/d2c858bb7185c0eebd51241b387f7f96998452bf.tar.gz",
+        "sha256": "b481fabb590753a2409e47f527f0843c4863c723a2c2a36eb4e79ae85f697481",
+        "sizeBytes": 3094930,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/attack030130__antigrative-dashboard.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "monitoring-quota"
+        ],
+        "tags": [
+          "usage-monitor",
+          "telemetry",
+          "monitor",
+          "context-guard",
+          "compact"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "sidecar-ui",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 0.9991,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": false,
+        "hasLicense": true,
+        "hasSuggestedPrompts": false,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-11-30T05:08:38Z",
+      "lineage": {
+        "collapsedMirrors": 1
+      }
+    },
+    {
       "id": "auto-ai-labs__phinite-antigravity-cli-plugin",
       "canonicalName": "phinite",
       "scopedName": "auto-ai-labs--phinite",
@@ -47222,72 +47306,6 @@
       "updatedAt": "2026-11-21T09:21:37Z"
     },
     {
-      "id": "wycocoyu__agy-context-dashboard",
-      "canonicalName": "antigravity-pulse",
-      "scopedName": "wycocoyu--antigravity-pulse",
-      "forceScopedInstall": true,
-      "displayName": "antigravity-pulse",
-      "description": {
-        "zh": "Token throughput, cache hit, context window and quotas on Windows, Linux and macOS. English / Chinese switching.",
-        "en": "Token throughput, cache hit, context window and quotas on Windows, Linux and macOS. English / Chinese switching."
-      },
-      "version": "1.0.0",
-      "gitTag": "v1.0.0",
-      "commitSha": "8ad91e614772514aea7bfe7255cfba66b3b436fa",
-      "repository": {
-        "url": "https://github.com/wycocoyu/agy-context-dashboard",
-        "repositoryId": 1457495977,
-        "ownerId": 180249289,
-        "stars": 126,
-        "pluginRoot": "."
-      },
-      "distribution": {
-        "tarballUrl": "https://github.com/wycocoyu/agy-context-dashboard/archive/8ad91e614772514aea7bfe7255cfba66b3b436fa.tar.gz",
-        "sha256": "41cb6fc1b3710097d63e069769afac07e013e506ebcc8161d0c32cbcb7ddfa9c",
-        "sizeBytes": 4632592,
-        "npmMirrorPkg": null,
-        "preservePaths": []
-      },
-      "media": {
-        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/wycocoyu__agy-context-dashboard.svg",
-        "screenshots": []
-      },
-      "taxonomy": {
-        "categories": [
-          "monitoring-quota"
-        ],
-        "tags": [
-          "usage-monitor",
-          "context-guard",
-          "sidebar"
-        ],
-        "platforms": [
-          "win32",
-          "darwin",
-          "linux"
-        ],
-        "taxonomyVersion": 2
-      },
-      "capabilities": {
-        "badges": [
-          "sidecar-ui",
-          "host-enhancement"
-        ],
-        "rulesEstimatedTokens": 0,
-        "mcpServers": [],
-        "mcpRemoteDomains": [],
-        "hookEvents": [],
-        "hostEnhancementKind": [
-          "app-asar",
-          "cdp"
-        ]
-      },
-      "updatedAt": "2026-11-24T08:05:17Z",
-      "lineage": {
-        "collapsedMirrors": 1
-      }
-    },
-    {
       "id": "xieduuu__antigravity-quota-monitor",
       "canonicalName": "antigravity-quota-monitor",
       "scopedName": "xieduuu--antigravity-quota-monitor",
@@ -52585,6 +52603,12 @@
       "enBytes": 0,
       "isBilingual": false
     },
+    "attack030130__antigrative-dashboard": {
+      "defaultBytes": 29818,
+      "zhBytes": 27234,
+      "enBytes": 29818,
+      "isBilingual": true
+    },
     "auto-ai-labs__phinite-antigravity-cli-plugin": {
       "defaultBytes": 4495,
       "zhBytes": 0,
@@ -56514,12 +56538,6 @@
       "zhBytes": 3002,
       "enBytes": 0,
       "isBilingual": false
-    },
-    "wycocoyu__agy-context-dashboard": {
-      "defaultBytes": 44947,
-      "zhBytes": 44947,
-      "enBytes": 46590,
-      "isBilingual": true
     },
     "xieduuu__antigravity-quota-monitor": {
       "defaultBytes": 10295,
