@@ -3353,11 +3353,11 @@
       "pushedAt": "2026-12-02T11:53:17Z",
       "reason": "ERR_FOREIGN_HOST_HOOKS",
       "policyClass": "default",
-      "failureCount": 1,
+      "failureCount": 2,
       "firstSeenAt": "2026-11-24T22:45:24.252Z",
-      "checkedAt": "2026-12-02T12:39:08.747Z",
-      "nextProbeAt": "2026-12-06T00:39:08.747Z",
-      "retryAfter": "2026-12-06T00:39:08.747Z",
+      "checkedAt": "2026-12-02T12:39:33.599Z",
+      "nextProbeAt": "2026-12-09T12:39:33.599Z",
+      "retryAfter": "2026-12-09T12:39:33.599Z",
       "validatorVersion": 3
     },
     "whitetowerai/ohmygame-plugins": {
