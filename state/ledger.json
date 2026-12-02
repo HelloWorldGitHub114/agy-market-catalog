@@ -666,6 +666,26 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-02T00:11:54.895Z"
+    },
+    "agy-claude-studio": {
+      "entrySlug": "eosglyph__agy-claude-studio",
+      "canonicalName": "agy-claude-studio",
+      "repositoryId": 1467620165,
+      "ownerId": 72841530,
+      "repoFullName": "eosglyph/agy-claude-studio",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "studio-doctor",
+        "studio-notify",
+        "studio-setup",
+        "studio-translation-protect"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-claude-studio_agy-claude-studio-host"
+      ],
+      "registeredAt": "2026-12-02T00:12:25.549Z"
     }
   }
 }
