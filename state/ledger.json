@@ -651,6 +651,21 @@
       ],
       "registeredAt": "2026-12-01T06:02:05.278Z",
       "nodeId": "R_kgDOWBjRZw"
+    },
+    "file-preview": {
+      "entrySlug": "rimesekai__antigravity-file-preview",
+      "canonicalName": "file-preview",
+      "repositoryId": 1456881930,
+      "ownerId": 353441533,
+      "repoFullName": "rimesekai/antigravity-file-preview",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "file-preview"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-02T00:11:54.895Z"
     }
   }
 }
