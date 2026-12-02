@@ -104,9 +104,9 @@
       ],
       "registeredAt": "2026-11-27T03:20:44.805Z",
       "nodeId": "R_kgDOV3KWeg",
-      "missCount": 4,
+      "missCount": 5,
       "firstMissedAt": "2026-11-29T22:49:36.047Z",
-      "lastCheckedAt": "2026-12-01T07:12:22.931Z"
+      "lastCheckedAt": "2026-12-02T04:54:09.504Z"
     },
     "lanxi-memory": {
       "entrySlug": "a16nights__antigravity-lanxi-memory",
@@ -313,14 +313,37 @@
       "ownerId": 299237637,
       "repoFullName": "YukiKaguraA/agy-archive-manager",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [
         "archive-manager"
       ],
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-11-27T03:22:19.143Z",
-      "nodeId": "R_kgDOV8u88Q"
+      "nodeId": "R_kgDOV8u88Q",
+      "lastEscalation": {
+        "fromVersion": "2.4.1",
+        "toVersion": "2.4.2",
+        "severity": "CRITICAL",
+        "reasons": [
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+        ],
+        "escalation": {
+          "addedBadges": [
+            "lifecycle-hooks"
+          ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "PreInvocation",
+            "Stop"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-02T04:54:09.504Z"
+      }
     },
     "answer-card": {
       "entrySlug": "asthestarsfalll__answer-card",
@@ -665,7 +688,8 @@
       ],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-02T00:11:54.895Z"
+      "registeredAt": "2026-12-02T00:11:54.895Z",
+      "nodeId": "R_kgDOVtZBCg"
     },
     "agy-claude-studio": {
       "entrySlug": "eosglyph__agy-claude-studio",
@@ -685,7 +709,8 @@
       "claimedMcpServers": [
         "agy-claude-studio_agy-claude-studio-host"
       ],
-      "registeredAt": "2026-12-02T00:12:25.549Z"
+      "registeredAt": "2026-12-02T00:12:25.549Z",
+      "nodeId": "R_kgDOV3obRQ"
     },
     "agy-soul": {
       "entrySlug": "sparkbubble__agy-soul",
@@ -700,7 +725,8 @@
       ],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-02T00:14:23.886Z"
+      "registeredAt": "2026-12-02T00:14:23.886Z",
+      "nodeId": "R_kgDOV__8xw"
     }
   }
 }
