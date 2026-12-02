@@ -1,0 +1,7 @@
+url: https://github.com/rimesekai/antigravity-file-preview
+pluginRoot: .
+category: productivity
+releaseAsset: file-preview.tar.gz
+description:
+  zh: Antigravity 侧边栏高保真本地文件预览器，支持 PPTX、Word、Excel/CSV、>20MB 流式 PDF 与音视频（MP4/WebM/MP3/FLAC）、全格式图片及 HTML 沙箱预览。
+  en: High-fidelity Antigravity sidebar preview for PPTX, Word, Excel/CSV, >20MB HTTP Range streaming PDF & audio/video (MP4/WebM/MP3/FLAC), all image formats, and HTML.
