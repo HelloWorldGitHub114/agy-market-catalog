@@ -13170,74 +13170,6 @@
       "updatedAt": "2026-10-20T13:47:14Z"
     },
     {
-      "id": "eosglyph__agy-claude-studio",
-      "canonicalName": "agy-claude-studio",
-      "scopedName": "eosglyph--agy-claude-studio",
-      "forceScopedInstall": true,
-      "displayName": "Claude Studio",
-      "description": {
-        "zh": "面向 Google Antigravity 的原生界面美学插件：Claude 暖灰与黑曜石纯色配色、独立毛玻璃质感、Gemini 4 元素周期表模型选择器、像素螃蟹 Clawd、Swarm 5 语言本地化，以及与 antigravity-usage-monitor 的右侧栏协同联动。",
-        "en": "面向 Google Antigravity 的原生界面美学插件：Claude 暖灰与黑曜石纯色配色、独立毛玻璃质感、Gemini 4 元素周期表模型选择器、像素螃蟹 Clawd、Swarm 5 语言本地化，以及与 antigravity-usage-monitor 的右侧栏协同联动。"
-      },
-      "version": "2.1.0",
-      "gitTag": "v2.1.0",
-      "commitSha": "4c06173305f282daffb43e7130877f53ec90b2be",
-      "repository": {
-        "url": "https://github.com/eosglyph/agy-claude-studio",
-        "repositoryId": 1467620165,
-        "ownerId": 72841530,
-        "stars": 0,
-        "pluginRoot": "."
-      },
-      "distribution": {
-        "tarballUrl": "https://github.com/eosglyph/agy-claude-studio/archive/4c06173305f282daffb43e7130877f53ec90b2be.tar.gz",
-        "sha256": "ecad7b8c7c82d7a3731a435b82b2d7e4e3a60e32141724859246885033145175",
-        "sizeBytes": 2518139,
-        "npmMirrorPkg": null,
-        "preservePaths": []
-      },
-      "media": {
-        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/eosglyph__agy-claude-studio.svg",
-        "screenshots": []
-      },
-      "taxonomy": {
-        "categories": [
-          "monitoring-quota",
-          "ui-themes"
-        ],
-        "tags": [
-          "usage-monitor",
-          "monitor",
-          "wallpaper",
-          "swarm",
-          "sidebar"
-        ],
-        "platforms": [
-          "win32",
-          "darwin",
-          "linux"
-        ],
-        "taxonomyVersion": 2
-      },
-      "capabilities": {
-        "badges": [
-          "sidecar-ui",
-          "mcp-stdio",
-          "host-enhancement"
-        ],
-        "rulesEstimatedTokens": 0,
-        "mcpServers": [
-          "agy-claude-studio_agy-claude-studio-host"
-        ],
-        "mcpRemoteDomains": [],
-        "hookEvents": [],
-        "hostEnhancementKind": [
-          "cdp"
-        ]
-      },
-      "updatedAt": "2026-11-22T16:05:46Z"
-    },
-    {
       "id": "eric-sabe__engsys--core",
       "canonicalName": "engsys",
       "scopedName": "eric-sabe--engsys",
@@ -53325,12 +53257,6 @@
       "zhBytes": 128290,
       "enBytes": 15181,
       "isBilingual": true
-    },
-    "eosglyph__agy-claude-studio": {
-      "defaultBytes": 15781,
-      "zhBytes": 15781,
-      "enBytes": 0,
-      "isBilingual": false
     },
     "eric-sabe__engsys--core": {
       "defaultBytes": 31421,

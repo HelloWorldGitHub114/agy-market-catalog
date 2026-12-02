@@ -3349,10 +3349,16 @@
     },
     "whitebr1ck/agy-powertools": {
       "repositoryId": 1460598165,
-      "headSha": "56db74c50a0f8183cd4f78ccb48504e20f4d7542",
-      "reason": "ERR_UNBUNDLED_NPM_DEPS",
-      "checkedAt": "2026-11-24T22:45:24.252Z",
-      "retryAfter": "2026-12-01T22:45:24.252Z"
+      "headSha": "8f5310eb863a21bf75809f2904a00a94e00807ed",
+      "pushedAt": "2026-12-02T11:53:17Z",
+      "reason": "ERR_FOREIGN_HOST_HOOKS",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-11-24T22:45:24.252Z",
+      "checkedAt": "2026-12-02T12:39:08.747Z",
+      "nextProbeAt": "2026-12-06T00:39:08.747Z",
+      "retryAfter": "2026-12-06T00:39:08.747Z",
+      "validatorVersion": 3
     },
     "whitetowerai/ohmygame-plugins": {
       "repositoryId": 1441557799,
