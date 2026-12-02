@@ -686,6 +686,21 @@
         "agy-claude-studio_agy-claude-studio-host"
       ],
       "registeredAt": "2026-12-02T00:12:25.549Z"
+    },
+    "agy-soul": {
+      "entrySlug": "sparkbubble__agy-soul",
+      "canonicalName": "agy-soul",
+      "repositoryId": 1476394183,
+      "ownerId": 166036780,
+      "repoFullName": "SparkBubble/agy-soul",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "soul"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-02T00:14:23.886Z"
     }
   }
 }
