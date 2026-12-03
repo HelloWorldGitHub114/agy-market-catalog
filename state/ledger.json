@@ -96,7 +96,7 @@
       "ownerId": 104626775,
       "repoFullName": "A16Nights/antigravity-azure-prism",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "DEPRECATED_GONE",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [
@@ -104,9 +104,9 @@
       ],
       "registeredAt": "2026-11-27T03:20:44.805Z",
       "nodeId": "R_kgDOV3KWeg",
-      "missCount": 5,
+      "missCount": 6,
       "firstMissedAt": "2026-11-29T22:49:36.047Z",
-      "lastCheckedAt": "2026-12-02T04:54:09.504Z"
+      "lastCheckedAt": "2026-12-03T04:46:36.578Z"
     },
     "lanxi-memory": {
       "entrySlug": "a16nights__antigravity-lanxi-memory",
