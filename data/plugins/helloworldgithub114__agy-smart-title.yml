@@ -1,0 +1,7 @@
+url: https://github.com/HelloWorldGitHub114/agy-smart-title
+pluginRoot: .
+category: productivity
+releaseAsset: agy-smart-title.tar.gz
+description:
+  zh: 为 Antigravity 提供自动、多语言友好的会话标题生成与跟随更新，支持随主模型 MCP 零 Key 更新、Gemini API 与 OpenAI 兼容 API。
+  en: Automatic, multilingual conversation title generation and follow-up updates for Antigravity via Main-Model MCP, Gemini API, or OpenAI-compatible APIs.
