@@ -274,7 +274,27 @@
         "azure-wand_azure-wand-nav"
       ],
       "registeredAt": "2026-11-27T03:21:36.674Z",
-      "nodeId": "R_kgDOV66e7A"
+      "nodeId": "R_kgDOV66e7A",
+      "lastEscalation": {
+        "fromVersion": "1.4.1",
+        "toVersion": "1.5.1",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_MCP:azure-wand_azure-wand-sense"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [
+            "azure-wand_azure-wand-sense"
+          ],
+          "rulesTokenDelta": 138,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-04T22:25:13.509Z"
+      }
     },
     "agy-anchor-wheel": {
       "entrySlug": "curelove__agy-anchor-wheel",
