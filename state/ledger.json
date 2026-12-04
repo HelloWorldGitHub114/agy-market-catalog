@@ -742,6 +742,21 @@
         "antigravity-dashboard_antigravity-dashboard"
       ],
       "registeredAt": "2026-12-04T02:24:19.032Z"
+    },
+    "auto-continue": {
+      "entrySlug": "clearloveuzi7__antigravity-auto-continue",
+      "canonicalName": "auto-continue",
+      "repositoryId": 1482433095,
+      "ownerId": 197564374,
+      "repoFullName": "ClearloveUzi7/antigravity-auto-continue",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "auto-continue_auto-continue"
+      ],
+      "registeredAt": "2026-12-04T02:24:31.315Z"
     }
   }
 }
