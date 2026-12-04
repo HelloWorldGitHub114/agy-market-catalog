@@ -1,0 +1,8 @@
+url: https://github.com/HelloWorldGitHub114/agy-cdp-keeper
+pluginRoot: .
+category: developer-tools
+preservePaths:
+  - data
+description:
+  zh: 自动保持 Antigravity 本机 CDP 调试端口常开（写入 app.asar 主进程入口，任意启动方式通用），并可选自动同步注入开源中文汉化；带活跃对话避让、单版本防循环保护与一键还原原版。
+  en: "Automatically keeps Antigravity's local CDP debugging port enabled across updates via app.asar main-entry injection (works with any launcher), with optional upstream Chinese localization sync, active-conversation deferral, single-version fuse, and one-click restore."
