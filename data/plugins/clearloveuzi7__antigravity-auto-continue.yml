@@ -1,0 +1,6 @@
+url: https://github.com/ClearloveUzi7/antigravity-auto-continue
+pluginRoot: .
+category: automation
+description:
+  zh: 会话因临时错误、输出截断或光想不答而中断时，自动替你发送“继续”续跑；带控制台面板、自主循环、退避与防死循环护栏，中英文界面。
+  en: Auto-resumes stalled Antigravity sessions after transient errors, truncated output, or thought-only turns. Dashboard, autonomous loop, backoff and loop guards, bilingual UI.
