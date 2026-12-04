@@ -727,6 +727,21 @@
       "claimedMcpServers": [],
       "registeredAt": "2026-12-02T00:14:23.886Z",
       "nodeId": "R_kgDOV__8xw"
+    },
+    "antigravity-dashboard": {
+      "entrySlug": "helloworldgithub114__antigravity-dashboard",
+      "canonicalName": "antigravity-dashboard",
+      "repositoryId": 1466465493,
+      "ownerId": 132419494,
+      "repoFullName": "HelloWorldGitHub114/antigravity-dashboard",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "antigravity-dashboard_antigravity-dashboard"
+      ],
+      "registeredAt": "2026-12-04T02:24:19.032Z"
     }
   }
 }
