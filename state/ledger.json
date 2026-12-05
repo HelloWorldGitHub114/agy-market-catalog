@@ -840,6 +840,23 @@
         "agy-computer-use_desktop"
       ],
       "registeredAt": "2026-12-05T15:04:47.632Z"
+    },
+    "agy-smart-title": {
+      "entrySlug": "helloworldgithub114__agy-smart-title",
+      "canonicalName": "agy-smart-title",
+      "repositoryId": 1483772569,
+      "ownerId": 132419494,
+      "repoFullName": "HelloWorldGitHub114/agy-smart-title",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agy-smart-title"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-smart-title_smart-title"
+      ],
+      "registeredAt": "2026-12-05T15:05:04.551Z"
     }
   }
 }
