@@ -1,6 +1,45 @@
 {
   "schemaVersion": 1,
   "fingerprints": {
+    "aembers__gemineko-hive": {
+      "contentHash": "fc18fcbca301dae4f98efd35881c84f87c89e7709878d35f29bb21f7e1b2e671",
+      "minHash": [
+        414336,
+        389474,
+        2089880,
+        3331109,
+        1682772,
+        760305,
+        258514,
+        2995628,
+        5139626,
+        2267059,
+        45952,
+        1348971,
+        1081109,
+        439326,
+        98248,
+        1247502,
+        1255111,
+        6249567,
+        671591,
+        30809,
+        1973856,
+        441301,
+        88324,
+        2984758,
+        4397536,
+        438693,
+        2055197,
+        518908,
+        253724,
+        544051,
+        86466,
+        220876
+      ],
+      "shingleCount": 3585,
+      "normDescription": "《gemineko hive · 基米窝》开源 google antigravity 主题引擎 × 14 槽位控件商店（widget store）× 无框全息数据观测台 × theme studio mcp（11 工具对话式实时定制）× 5 角色动态立绘 × 伴侣台自由拖拽与隐私脱敏 × 插件内一键自动更新。"
+    },
     "attack030130__antigrative-dashboard": {
       "contentHash": "98beba2181f3944543eb4969c4c8bf0ac5d44c8d42cb4bb175651efca24df934",
       "minHash": [

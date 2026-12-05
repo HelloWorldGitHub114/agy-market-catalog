@@ -755,6 +755,94 @@
       "updatedAt": "2026-11-24T12:25:21Z"
     },
     {
+      "id": "aembers__gemineko-hive",
+      "canonicalName": "gemineko-hive",
+      "scopedName": "aembers--gemineko-hive",
+      "forceScopedInstall": true,
+      "displayName": "Gemineko Hive · 基米窝",
+      "description": {
+        "zh": "《Gemineko Hive · 基米窝》开源 Google Antigravity 主题引擎 × 14 槽位控件商店（Widget Store）× 无框全息数据观测台 × Theme Studio MCP（11 工具对话式实时定制）× 5 角色动态立绘 × 伴侣台自由拖拽与隐私脱敏 × 插件内一键自动更新。",
+        "en": "《Gemineko Hive · 基米窝》开源 Google Antigravity 主题引擎 × 14 槽位控件商店（Widget Store）× 无框全息数据观测台 × Theme Studio MCP（11 工具对话式实时定制）× 5 角色动态立绘 × 伴侣台自由拖拽与隐私脱敏 × 插件内一键自动更新。"
+      },
+      "version": "1.1.4",
+      "gitTag": "v1.1.4",
+      "commitSha": "82672c59e7c621da9df36d60a7d1024a8cbdcfd8",
+      "repository": {
+        "url": "https://github.com/AEmbers/gemineko-hive",
+        "repositoryId": 1473882378,
+        "ownerId": 57751706,
+        "stars": 50,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-04T22:26:15Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/AEmbers/gemineko-hive/archive/82672c59e7c621da9df36d60a7d1024a8cbdcfd8.tar.gz",
+        "sha256": "17c97c4f7bfdc36a2b07fcefb75a786d0f8f45591b1abc2ce6293b35d4b8f26f",
+        "sizeBytes": 109077697,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/aembers__gemineko-hive.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "developer-tools"
+        ],
+        "tags": [
+          "swarm",
+          "gemineko",
+          "hachimi",
+          "gemini-neko",
+          "ai-girls",
+          "theme",
+          "widget-store",
+          "theme-studio-mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 584,
+        "mcpServers": [
+          "gemineko-hive_gemineko-theme-studio"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": false,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": true,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-03T09:14:29Z"
+    },
+    {
       "id": "agi-ceo__antigravity-game-dev--agents-plugins-unreal-studio",
       "canonicalName": "unreal-studio",
       "scopedName": "agi-ceo--unreal-studio",
@@ -52067,6 +52155,12 @@
     "aegithalosss__antigravity-context-monitor": {
       "defaultBytes": 17549,
       "zhBytes": 17549,
+      "enBytes": 0,
+      "isBilingual": false
+    },
+    "aembers__gemineko-hive": {
+      "defaultBytes": 15780,
+      "zhBytes": 15780,
       "enBytes": 0,
       "isBilingual": false
     },
