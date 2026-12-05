@@ -1,0 +1,7 @@
+url: https://github.com/Apollyonin/astra-theme-antigravity
+pluginRoot: .
+category: ui-themes
+releaseAsset: ad-astra-studio.tar.gz
+description:
+  zh: Ad Astra // LONE TRAIL（孤星）NASA-Punk 航电主题与飞控控制台 MCP App：支持四阶段视觉与昼夜日程切换、布局密度调节、自定义启动词及一键无损 app.asar 宿主界面增强。
+  en: Ad Astra // LONE TRAIL NASA-Punk avionics theme & Flight Control Studio MCP App for Antigravity: four orbital phases, circadian schedules, density controls, custom epigraphs, and reversible app.asar host UI enhancement.
