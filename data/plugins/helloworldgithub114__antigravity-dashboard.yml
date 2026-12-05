@@ -2,5 +2,5 @@ url: https://github.com/HelloWorldGitHub114/antigravity-dashboard
 pluginRoot: .
 category: monitoring-quota
 description:
-  zh: Antigravity 全栈实时用量与配额看板：支持 5h/周配额进度与消耗预测、TPS/TTFT/缓存命中率、上下文窗口与多模型占比、逐请求日志与 API 美元估算、客户端来源分布、只读本地安全审查与 MCP 交互页；覆盖桌面端、IDE、CLI 与中英切换。
-  en: "Full-stack Antigravity usage & quota dashboard: 5h/weekly quota forecast, live TPS/TTFT/cache hit rate, context window & model mix, per-request logs & API USD estimates, client source breakdown, read-only local safety audit, and MCP UI across Desktop, IDE, and CLI (EN/ZH)."
+  zh: 零主动轮询的 Antigravity 增强版全栈用量与配额看板：支持 5h/周配额进度、本地缓存剩余额度折线与耗尽预测、TPS/TTFT/缓存命中率、上下文窗口与多模型占比、子代理树与轮次时间线、逐请求日志与 API 美元估算、客户端来源分布、只读本地安全审查与 MCP 交互页；覆盖桌面端、IDE、CLI 与中英切换。
+  en: "Zero-polling enhanced full-stack Antigravity usage & quota dashboard: 5h/weekly quota tracking with local-cache trend chart & exhaustion forecast, live TPS/TTFT/cache hit rate, context window & model mix, subagent tree & timeline, per-request logs & API USD estimates, client source breakdown, read-only local safety audit, and MCP UI across Desktop, IDE, and CLI (EN/ZH)."
