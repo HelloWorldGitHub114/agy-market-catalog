@@ -857,6 +857,23 @@
         "agy-smart-title_smart-title"
       ],
       "registeredAt": "2026-12-05T15:05:04.551Z"
+    },
+    "ad-astra-studio": {
+      "entrySlug": "apollyonin__astra-theme-antigravity",
+      "canonicalName": "ad-astra-studio",
+      "repositoryId": 1483204876,
+      "ownerId": 359833271,
+      "repoFullName": "Apollyonin/astra-theme-antigravity",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "ad-astra"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "ad-astra-studio_ad-astra"
+      ],
+      "registeredAt": "2026-12-05T15:05:20.504Z"
     }
   }
 }
