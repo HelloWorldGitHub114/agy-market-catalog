@@ -810,6 +810,19 @@
       ],
       "registeredAt": "2026-12-04T02:24:31.315Z",
       "nodeId": "R_kgDOWFwiRw"
+    },
+    "agy-cdp-keeper": {
+      "entrySlug": "helloworldgithub114__agy-cdp-keeper",
+      "canonicalName": "agy-cdp-keeper",
+      "repositoryId": 1483346292,
+      "ownerId": 132419494,
+      "repoFullName": "HelloWorldGitHub114/agy-cdp-keeper",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-05T15:04:32.050Z"
     }
   }
 }
