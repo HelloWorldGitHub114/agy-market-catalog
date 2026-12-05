@@ -822,7 +822,8 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-05T15:04:32.050Z"
+      "registeredAt": "2026-12-05T15:04:32.050Z",
+      "nodeId": "R_kgDOWGoRdA"
     },
     "agy-computer-use": {
       "entrySlug": "luistheabysswalker__agy-computer-use",
@@ -831,7 +832,7 @@
       "ownerId": 10058234,
       "repoFullName": "LuisTheAbysswalker/agy-computer-use",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [
         "agy-computer-use"
       ],
@@ -839,7 +840,31 @@
       "claimedMcpServers": [
         "agy-computer-use_desktop"
       ],
-      "registeredAt": "2026-12-05T15:04:47.632Z"
+      "registeredAt": "2026-12-05T15:04:47.632Z",
+      "nodeId": "R_kgDOWFedZw",
+      "lastEscalation": {
+        "fromVersion": "0.3.27",
+        "toVersion": "0.3.26",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:powershell_encoded_or_iex"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "src/mcp/proxy.mjs",
+              "pattern": "powershell_encoded_or_iex"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-05T21:26:18.984Z"
+      }
     },
     "agy-smart-title": {
       "entrySlug": "helloworldgithub114__agy-smart-title",
@@ -856,7 +881,8 @@
       "claimedMcpServers": [
         "agy-smart-title_smart-title"
       ],
-      "registeredAt": "2026-12-05T15:05:04.551Z"
+      "registeredAt": "2026-12-05T15:05:04.551Z",
+      "nodeId": "R_kgDOWHCSmQ"
     },
     "ad-astra-studio": {
       "entrySlug": "apollyonin__astra-theme-antigravity",
@@ -873,7 +899,8 @@
       "claimedMcpServers": [
         "ad-astra-studio_ad-astra"
       ],
-      "registeredAt": "2026-12-05T15:05:20.504Z"
+      "registeredAt": "2026-12-05T15:05:20.504Z",
+      "nodeId": "R_kgDOWGfpDA"
     }
   }
 }
