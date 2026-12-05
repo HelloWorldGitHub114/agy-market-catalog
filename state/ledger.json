@@ -823,6 +823,23 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-05T15:04:32.050Z"
+    },
+    "agy-computer-use": {
+      "entrySlug": "luistheabysswalker__agy-computer-use",
+      "canonicalName": "agy-computer-use",
+      "repositoryId": 1482136935,
+      "ownerId": 10058234,
+      "repoFullName": "LuisTheAbysswalker/agy-computer-use",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agy-computer-use"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-computer-use_desktop"
+      ],
+      "registeredAt": "2026-12-05T15:04:47.632Z"
     }
   }
 }
