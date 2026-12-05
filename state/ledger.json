@@ -755,13 +755,45 @@
       "ownerId": 132419494,
       "repoFullName": "HelloWorldGitHub114/antigravity-dashboard",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [
         "antigravity-dashboard_antigravity-dashboard"
       ],
-      "registeredAt": "2026-12-04T02:24:19.032Z"
+      "registeredAt": "2026-12-04T02:24:19.032Z",
+      "nodeId": "R_kgDOV2h81Q",
+      "lastEscalation": {
+        "fromVersion": "1.0.2",
+        "toVersion": "1.0.0",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:powershell_encoded_or_iex,powershell_encoded_or_iex,powershell_encoded_or_iex"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "cli/lifecycle.py",
+              "pattern": "powershell_encoded_or_iex"
+            },
+            {
+              "file": "manage.mjs",
+              "pattern": "powershell_encoded_or_iex"
+            },
+            {
+              "file": "src/lifecycle/cli-installer.ts",
+              "pattern": "powershell_encoded_or_iex"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-05T13:08:42.440Z"
+      }
     },
     "auto-continue": {
       "entrySlug": "clearloveuzi7__antigravity-auto-continue",
