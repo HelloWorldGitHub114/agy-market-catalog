@@ -1,0 +1,6 @@
+url: https://github.com/LuisTheAbysswalker/agy-computer-use
+pluginRoot: .
+category: automation
+description:
+  zh: 基于 cua-driver 的桌面操控旗舰插件：内置仿 Codex 60fps 原生悬浮 PiP（不抢焦点、自动弹出、智能捞回、静息半透明、1080p MP4 录屏、虚拟光标）、虚拟屏与 X-Ray 控件拾取，及可省 38%–71% Token 的精简 MCP 代理。
+  en: Desktop Computer Use plugin built on cua-driver: Codex-style 60fps native Floating PiP (auto-pop, zero focus hijack, Smart Rescue, ghost opacity, 1080p MP4 recording, virtual cursor), virtual displays, X-Ray AX Picker, host-themed Settings & lean MCP proxy (-38%–71% tokens).
