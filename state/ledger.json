@@ -8,7 +8,7 @@
       "ownerId": 295114258,
       "repoFullName": "zou172866/Antigravity-agy-dart",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [
         "agy-dart"
       ],
@@ -21,7 +21,34 @@
       "previousRepoFullNames": [
         "zou172866/agy-dart"
       ],
-      "nodeId": "R_kgDOV1h23g"
+      "nodeId": "R_kgDOV1h23g",
+      "lastEscalation": {
+        "fromVersion": "1.20.2",
+        "toVersion": "1.20.3",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:curl_pipe_shell,powershell_encoded_or_iex"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "scripts/gen-review-brief.mjs",
+              "pattern": "curl_pipe_shell"
+            },
+            {
+              "file": "scripts/gen-review-brief.mjs",
+              "pattern": "powershell_encoded_or_iex"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-06T11:38:21.735Z"
+      }
     },
     "agy-market": {
       "entrySlug": "azwosile__agy-market",
