@@ -20631,6 +20631,86 @@
       "updatedAt": "2026-11-24T22:21:33Z"
     },
     {
+      "id": "ivvan3016__gemini-tokenstar-plugin--plugin",
+      "canonicalName": "tokenstar",
+      "scopedName": "ivvan3016--tokenstar",
+      "forceScopedInstall": true,
+      "displayName": "TokenStar",
+      "description": {
+        "zh": "面向 Antigravity 的 WebGL 1.0 实时星空可视化与 Token 统计分析插件",
+        "en": "Interactive starry-sky observatory and token usage analytics for local Antigravity conversation logs."
+      },
+      "version": "0.1.4",
+      "gitTag": "v0.1.4",
+      "commitSha": "83bc3bf76361a1a732559d93a31eb1585f164f2e",
+      "repository": {
+        "url": "https://github.com/ivvan3016/gemini-tokenstar-plugin",
+        "repositoryId": 1472046698,
+        "ownerId": 318950097,
+        "stars": 1,
+        "pluginRoot": "plugin",
+        "pushedAt": "2026-11-29T03:32:27Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/ivvan3016/gemini-tokenstar-plugin/archive/83bc3bf76361a1a732559d93a31eb1585f164f2e.tar.gz",
+        "sha256": "2c9067594193fb617321e83d0832098744fd4d8be9b3539f10ff9a80a1cf84ff",
+        "sizeBytes": 2999482,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/ivvan3016__gemini-tokenstar-plugin--plugin.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "data-science",
+          "mcp-integrations"
+        ],
+        "tags": [
+          "usage-monitor",
+          "data-science",
+          "connector",
+          "ai-coding",
+          "astronomy"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "tokenstar_tokenstar"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 0.997,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-11-29T03:32:27Z"
+    },
+    {
       "id": "jack-zihan__antigravity-session-vault",
       "canonicalName": "antigravity-session-vault",
       "scopedName": "jack-zihan--antigravity-session-vault",
@@ -54059,6 +54139,12 @@
       "zhBytes": 0,
       "enBytes": 8209,
       "isBilingual": false
+    },
+    "ivvan3016__gemini-tokenstar-plugin--plugin": {
+      "defaultBytes": 16288,
+      "zhBytes": 15868,
+      "enBytes": 16288,
+      "isBilingual": true
     },
     "jack-zihan__antigravity-session-vault": {
       "defaultBytes": 12210,
