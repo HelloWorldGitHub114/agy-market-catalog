@@ -12955,32 +12955,31 @@
       "canonicalName": "context-meter",
       "scopedName": "elviscjn-cjn--context-meter",
       "forceScopedInstall": true,
-      "displayName": "上下文查看器与 Token 看板",
+      "displayName": "AGY-Context",
       "description": {
-        "zh": "查看对话上下文、生成速度与 Token 用量.",
-        "en": "See how much context your conversation uses, how fast the model responds, and how many tokens you have used across the desktop app and CLI, right from the Google Antigravity 2.x toolbar."
+        "zh": "Real-time context window usage, quota forecast, and multi-account switcher for Antigravity.",
+        "en": "Real-time context window usage, quota forecast, and multi-account switcher for Antigravity."
       },
-      "version": "0.9.3",
-      "gitTag": "v0.9.3",
-      "commitSha": "c057717d1fc2cbe15ae0ce59287877d054eed4c2",
+      "version": "1.0.12",
+      "gitTag": "v1.0.12",
+      "commitSha": "098093bb36a1ccbede9c0313fc2bf7dad1acd162",
       "repository": {
         "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
         "repositoryId": 1079825753,
         "ownerId": 222974762,
-        "stars": 1623,
+        "stars": 2702,
         "pluginRoot": ".",
-        "pushedAt": "2026-11-25T04:19:56Z",
-        "createdAt": "2025-10-20T12:53:36Z"
+        "pushedAt": "2026-12-07T10:44:40Z"
       },
       "distribution": {
-        "tarballUrl": "https://github.com/elviscjn-cjn/antigravity-context-viewer/archive/c057717d1fc2cbe15ae0ce59287877d054eed4c2.tar.gz",
-        "sha256": "e62438f2d2d1cd1b07a9f7f6ee521d1dc7a26ed8e9ce1e8bab895c38936f6935",
-        "sizeBytes": 44197431,
+        "tarballUrl": "https://github.com/elviscjn-cjn/antigravity-context-viewer/archive/098093bb36a1ccbede9c0313fc2bf7dad1acd162.tar.gz",
+        "sha256": "3afbdcdbfea960ab91652f09859deacb1a0b0529902ae7ba46e9368e60150ca7",
+        "sizeBytes": 56528317,
         "npmMirrorPkg": null,
         "preservePaths": []
       },
       "media": {
-        "iconUrl": null,
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/elviscjn-cjn__antigravity-context-viewer.png",
         "screenshots": []
       },
       "taxonomy": {
@@ -12989,8 +12988,10 @@
         ],
         "tags": [
           "usage-monitor",
-          "telemetry",
-          "monitor"
+          "quota",
+          "theme",
+          "marketplace",
+          "antigravity-cli"
         ],
         "platforms": [
           "win32",
@@ -13001,10 +13002,14 @@
       },
       "capabilities": {
         "badges": [
+          "sidecar-ui",
+          "mcp-stdio",
           "host-enhancement"
         ],
         "rulesEstimatedTokens": 0,
-        "mcpServers": [],
+        "mcpServers": [
+          "context-meter_host"
+        ],
         "mcpRemoteDomains": [],
         "hookEvents": [],
         "hostEnhancementKind": [
@@ -13013,21 +13018,21 @@
         ]
       },
       "authenticity": {
-        "score": 0.9759,
+        "score": 1,
         "compatTier": "native",
         "scorerVersion": 1
       },
       "structuralMeta": {
         "strictManifest": true,
         "hasLicense": true,
-        "hasSuggestedPrompts": false,
+        "hasSuggestedPrompts": true,
         "hasCompanion": false,
         "hasCiTests": true
       },
       "discoverySources": [
         "cli-repo"
       ],
-      "updatedAt": "2026-11-25T04:20:20Z"
+      "updatedAt": "2026-12-07T10:45:07Z"
     },
     {
       "id": "emily2040__gravitas--locales-ja",
@@ -53403,9 +53408,9 @@
       "isBilingual": false
     },
     "elviscjn-cjn__antigravity-context-viewer": {
-      "defaultBytes": 19347,
-      "zhBytes": 19347,
-      "enBytes": 15131,
+      "defaultBytes": 46621,
+      "zhBytes": 46621,
+      "enBytes": 46712,
       "isBilingual": true
     },
     "emily2040__gravitas--locales-ja": {
