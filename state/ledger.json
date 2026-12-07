@@ -584,13 +584,14 @@
       "repoFullName": "cishengfu/agy-memory",
       "pluginRoot": ".",
       "status": "active",
-      "claimedSkills": [],
+      "claimedSkills": [
+        "haji-family-guide"
+      ],
       "claimedAgents": [],
       "claimedMcpServers": [
         "agy-memory_agy-memory"
       ],
-      "registeredAt": "2026-12-01T04:41:05.966Z",
-      "nodeId": "R_kgDOV-H90A"
+      "registeredAt": "2026-12-01T04:41:05.966Z"
     },
     "agy-pulse": {
       "entrySlug": "cishengfu__agy-pulse",
@@ -605,8 +606,7 @@
       "claimedMcpServers": [
         "agy-pulse_agy-pulse"
       ],
-      "registeredAt": "2026-12-01T04:41:06.875Z",
-      "nodeId": "R_kgDOV_20Cg"
+      "registeredAt": "2026-12-01T04:41:06.875Z"
     },
     "agy-scratchpad": {
       "entrySlug": "cishengfu__agy-scratchpad",
@@ -634,9 +634,10 @@
       "status": "active",
       "claimedSkills": [],
       "claimedAgents": [],
-      "claimedMcpServers": [],
-      "registeredAt": "2026-12-01T04:41:21.336Z",
-      "nodeId": "R_kgDOV_A8Rg"
+      "claimedMcpServers": [
+        "agy-ctx-guard_agy-ctx-guard"
+      ],
+      "registeredAt": "2026-12-01T04:41:21.336Z"
     },
     "agy-pocket": {
       "entrySlug": "cishengfu__agy-pocket",
