@@ -3,5 +3,5 @@ pluginRoot: .
 category: skills-workflows
 releaseAsset: farsight.tar.gz
 description:
-  zh: 哈基的远视主义（AGY Farsight）：克制的 Google Antigravity 长期架构前瞻规则插件。引导 Agent 先看终局再切最小切片，低成本顺手留好扩展门，显式标明暂缓项并警惕过度设计（YAGNI）。
-  en: Restrained architectural foresight rules for Google Antigravity—align on end-state before slicing the smallest deliverable, leave zero-cost extension doors, state explicit deferrals, and guard against YAGNI over-engineering.
+  zh: "哈基的远视主义（AGY Farsight）：克制的 Google Antigravity 长期架构前瞻规则插件。引导 Agent 先看终局再切最小切片，低成本顺手留好扩展门，显式标明暂缓项、复核旧上限，排查异常或改动既有约束时沿生效链路溯源至因果闭合并警惕过度设计（YAGNI）。"
+  en: "Restrained architectural foresight rules for Google Antigravity—align on end-state before slicing the smallest deliverable, leave zero-cost extension doors, state explicit deferrals, re-verify legacy limits, trace full causal chains when debugging or altering existing constraints, and guard against YAGNI over-engineering."
