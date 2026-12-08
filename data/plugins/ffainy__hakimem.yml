@@ -1,0 +1,6 @@
+url: https://github.com/ffainy/Hakimem
+pluginRoot: .
+category: writing-knowledge
+description:
+  zh: Hakimem：基于 Node.js 25 内置 node:sqlite 的零依赖跨工作区长期记忆插件，支持全局/工作区双层隔离、七层记忆模型、首轮快照与关键词召回、自动反思提醒、长静默时间感知及 /dream 三轮整理。
+  en: Zero-dependency cross-workspace long-term memory plugin for Antigravity built on Node.js 25 native node:sqlite, featuring global/workspace dual-DB isolation, 7-layer memory, keyword recall, deferred reflection, idle time sense, and /dream consolidation.
