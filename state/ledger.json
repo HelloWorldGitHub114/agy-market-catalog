@@ -932,6 +932,23 @@
       ],
       "registeredAt": "2026-12-05T15:05:20.504Z",
       "nodeId": "R_kgDOWGfpDA"
+    },
+    "agy-agency-agents": {
+      "entrySlug": "clearloveuzi7__agy-agency-agents",
+      "canonicalName": "agy-agency-agents",
+      "repositoryId": 1485998574,
+      "ownerId": 197564374,
+      "repoFullName": "ClearloveUzi7/agy-agency-agents",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agency-agents"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-agency-agents_agy-agency-agents"
+      ],
+      "registeredAt": "2026-12-08T02:04:01.942Z"
     }
   }
 }
