@@ -1,0 +1,7 @@
+url: https://github.com/nizhiai2003/antigravity-gtasks
+pluginRoot: .
+category: productivity
+releaseAsset: gtasks.tar.gz
+description:
+  zh: "零依赖 Google Tasks 插件（纯 Python 标准库 MCP + CLI + Skill）：1–2 秒一键并发批量创建、去重导入、批量修改与打勾原生 Google Tasks，直接同步显示为 Google 日历可勾选任务。"
+  en: "Zero-dependency Google Tasks plugin (pure Python stdlib MCP + CLI + Skill) for Antigravity — batch-create, deduplicate, bulk-update, and check off native Google Tasks synced directly into Google Calendar in seconds."
