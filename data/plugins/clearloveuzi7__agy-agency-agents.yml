@@ -1,0 +1,6 @@
+url: https://github.com/ClearloveUzi7/agy-agency-agents
+pluginRoot: .
+category: agents-reasoning
+description:
+  zh: 给 Antigravity 装一个由 367 位中英双语领域专家组成的工作台，分 22 个部门、7 支内置专家团；说一句话就推荐该找哪位，提示词按 Antigravity 真实执行方式重写，带快选与后台双面板，可接入自有模型渠道，零第三方依赖。
+  en: A workbench of 367 bilingual domain experts for Antigravity in 22 departments and 7 built-in teams. Say what you need and get a local expert recommendation; prompts are rewritten for how Antigravity really runs. Sidecar panels, own model channels, zero dependencies.
