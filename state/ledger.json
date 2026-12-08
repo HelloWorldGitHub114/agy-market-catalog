@@ -986,6 +986,23 @@
         "codex-hub_codex_hub"
       ],
       "registeredAt": "2026-12-08T13:15:46.906Z"
+    },
+    "gtasks": {
+      "entrySlug": "nizhiai2003__antigravity-gtasks",
+      "canonicalName": "gtasks",
+      "repositoryId": 1487889278,
+      "ownerId": 287991183,
+      "repoFullName": "nizhiai2003/antigravity-gtasks",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "gtasks"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "gtasks_gtasks"
+      ],
+      "registeredAt": "2026-12-08T13:16:03.513Z"
     }
   }
 }
