@@ -950,6 +950,25 @@
       ],
       "registeredAt": "2026-12-08T02:04:01.942Z",
       "nodeId": "R_kgDOWJKJ7g"
+    },
+    "hakimem": {
+      "entrySlug": "ffainy__hakimem",
+      "canonicalName": "hakimem",
+      "repositoryId": 1484773552,
+      "ownerId": 146551891,
+      "repoFullName": "ffainy/Hakimem",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "dream",
+        "hakimem-migrate",
+        "hakimem-trust"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "hakimem_memory"
+      ],
+      "registeredAt": "2026-12-08T13:15:29.719Z"
     }
   }
 }
