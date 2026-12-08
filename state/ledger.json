@@ -1003,6 +1003,21 @@
         "gtasks_gtasks"
       ],
       "registeredAt": "2026-12-08T13:16:03.513Z"
+    },
+    "agy-file-menu": {
+      "entrySlug": "julietpersia-lmo__antigravity-file-menu",
+      "canonicalName": "agy-file-menu",
+      "repositoryId": 1488212519,
+      "ownerId": 366417830,
+      "repoFullName": "julietpersia-lmo/antigravity-file-menu",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-file-menu_agy-file-menu-daemon"
+      ],
+      "registeredAt": "2026-12-08T13:16:19.948Z"
     }
   }
 }
