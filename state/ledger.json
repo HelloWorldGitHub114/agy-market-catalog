@@ -969,6 +969,23 @@
         "hakimem_memory"
       ],
       "registeredAt": "2026-12-08T13:15:29.719Z"
+    },
+    "codex-hub": {
+      "entrySlug": "scourgestorm1__codex-hub",
+      "canonicalName": "codex-hub",
+      "repositoryId": 1485900511,
+      "ownerId": 244206125,
+      "repoFullName": "ScourgeStorm1/codex-hub",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "codex-hub"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "codex-hub_codex_hub"
+      ],
+      "registeredAt": "2026-12-08T13:15:46.906Z"
     }
   }
 }
