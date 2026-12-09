@@ -1022,6 +1022,23 @@
       ],
       "registeredAt": "2026-12-08T13:16:19.948Z",
       "nodeId": "R_kgDOWLRSJw"
+    },
+    "agy-gemini-companion": {
+      "entrySlug": "koikoyuki__agy-gemini-companion",
+      "canonicalName": "agy-gemini-companion",
+      "repositoryId": 1486830656,
+      "ownerId": 358771205,
+      "repoFullName": "Koikoyuki/agy-gemini-companion",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "gemini-companion"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-gemini-companion_agy-gemini-companion-host"
+      ],
+      "registeredAt": "2026-12-09T00:15:56.193Z"
     }
   }
 }
