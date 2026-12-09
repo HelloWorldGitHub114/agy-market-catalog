@@ -1,0 +1,6 @@
+url: https://github.com/Koikoyuki/agy-gemini-companion
+pluginRoot: .
+category: ui-themes
+description:
+  zh: 给 Claude Studio 插件加上了超有仪式感的入场动画，还带来了一只可爱的 Gemini 猫猫陪你！鼠标移到右上角会弹出「跳过动画」，移右下角还能让猫猫帮你切回 Antigravity 默认界面~
+  en: Brings a charming startup intro animation to Claude Studio, plus an adorable Gemini Cat to keep you company! Hover top-right to skip, or slide to bottom-right to play a cute animation and hop back to the default Antigravity UI~
