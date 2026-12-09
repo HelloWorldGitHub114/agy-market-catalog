@@ -156,7 +156,10 @@ export function evaluateRepoSyncUpdate({
 
   // Process any new SemVer releases in chronological/semver order
   const candidateReleases = releases
-    .filter((r) => parseSemver(r.tagName) && !r.draft && !r.prerelease)
+    .filter((r) => {
+      const sem = parseSemver(r?.tagName);
+      return Boolean(sem && sem.prerelease.length === 0 && !r.draft && !r.prerelease && !r.isDraft && !r.isPrerelease);
+    })
     .sort((a, b) => compareSemver(a.tagName, b.tagName));
 
   for (const rel of candidateReleases) {
@@ -188,6 +191,12 @@ export function evaluateRepoSyncUpdate({
           return { ledgerRecord: updatedLedger, lockRecord: updatedLock, events };
         }
       }
+      continue;
+    }
+
+    // Never backfill unlocked historical tags at or below the currently locked latest version;
+    // diffing older tags against a newer `latest` produces invalid downgrade capability diffs.
+    if (updatedLock.latest && compareSemver(sem.version, updatedLock.latest) <= 0) {
       continue;
     }
 
@@ -386,7 +395,11 @@ export async function syncAllRegisteredReleases({
       ? asset.browser_download_url || asset.downloadUrl
       : buildSourceArchiveUrl(repoByNumericId.full_name, commitSha, tagName);
 
-    const alreadyLocked = versionsLock.locks[rec.entrySlug]?.versions?.[sem.version];
+    const lockEntry = versionsLock.locks[rec.entrySlug];
+    const alreadyLocked = lockEntry?.versions?.[sem.version];
+    if (!alreadyLocked && lockEntry?.latest && compareSemver(sem.version, lockEntry.latest) <= 0) {
+      return null;
+    }
     let npmMirrorPkg = alreadyLocked?.npmMirrorPkg || null;
     let tarballBuf = null;
     let tarInfo = null;
@@ -461,26 +474,44 @@ export async function syncAllRegisteredReleases({
 
       if (repoByNumericId && !repoByNumericId.archived && !repoByNumericId.disabled) {
         const seenTagNames = new Set();
+        const suppressedTagNames = new Set();
         const candidateTags = [];
 
         for (const r of gqlEntry.releases || []) {
-          const sem = parseSemver(r.tagName);
-          if (!sem || sem.prerelease.length > 0 || r.isDraft || r.isPrerelease || !r.commitSha) continue;
-          seenTagNames.add(r.tagName);
+          const tagName = typeof r?.tagName === 'string' ? r.tagName.trim() : '';
+          if (r?.isDraft || r?.isPrerelease) {
+            if (tagName) {
+              suppressedTagNames.add(tagName);
+              const lockedSem = parseSemver(tagName);
+              if (lockedSem && versionsLock.locks[rec.entrySlug]?.versions?.[lockedSem.version] && r.commitSha) {
+                releases.push({
+                  tagName,
+                  commitSha: r.commitSha,
+                  draft: Boolean(r.isDraft),
+                  prerelease: Boolean(r.isPrerelease),
+                });
+              }
+            }
+            continue;
+          }
+          const sem = parseSemver(tagName);
+          if (!sem || sem.prerelease.length > 0 || !r.commitSha || seenTagNames.has(tagName)) continue;
+          seenTagNames.add(tagName);
           candidateTags.push({
-            tagName: r.tagName,
+            tagName,
             commitSha: r.commitSha,
             assets: r.assets || [],
             publishedAt: r.publishedAt || null,
           });
         }
         for (const t of gqlEntry.tags || []) {
-          if (!t?.name || seenTagNames.has(t.name) || !t.commitSha) continue;
-          const sem = parseSemver(t.name);
+          const tagName = typeof t?.name === 'string' ? t.name.trim() : '';
+          if (!tagName || seenTagNames.has(tagName) || suppressedTagNames.has(tagName) || !t.commitSha) continue;
+          const sem = parseSemver(tagName);
           if (!sem || sem.prerelease.length > 0) continue;
-          seenTagNames.add(t.name);
+          seenTagNames.add(tagName);
           candidateTags.push({
-            tagName: t.name,
+            tagName,
             commitSha: t.commitSha,
             assets: [],
             publishedAt: t.committedDate || null,
@@ -535,14 +566,20 @@ export async function syncAllRegisteredReleases({
         });
         const rawRels = relRes.ok ? await relRes.json() : [];
         const seenTagNames = new Set();
+        const suppressedTagNames = new Set();
         const candidateTags = [];
 
         for (const r of Array.isArray(rawRels) ? rawRels : []) {
-          const sem = parseSemver(r.tag_name);
-          if (!sem || sem.prerelease.length > 0 || r.draft || r.prerelease) continue;
-          seenTagNames.add(r.tag_name);
+          const tagName = typeof r?.tag_name === 'string' ? r.tag_name.trim() : '';
+          if (r?.draft || r?.prerelease) {
+            if (tagName) suppressedTagNames.add(tagName);
+            continue;
+          }
+          const sem = parseSemver(tagName);
+          if (!sem || sem.prerelease.length > 0 || seenTagNames.has(tagName)) continue;
+          seenTagNames.add(tagName);
           candidateTags.push({
-            tagName: r.tag_name,
+            tagName,
             assets: r.assets || [],
             publishedAt: r.published_at || null,
           });
@@ -553,19 +590,43 @@ export async function syncAllRegisteredReleases({
           signal: AbortSignal.timeout(15_000),
         });
         const rawTags = tagsRes.ok ? await tagsRes.json() : [];
+        const lockEntry = versionsLock.locks[rec.entrySlug];
         for (const t of Array.isArray(rawTags) ? rawTags : []) {
-          if (!t?.name || seenTagNames.has(t.name)) continue;
-          const sem = parseSemver(t.name);
+          const tagName = typeof t?.name === 'string' ? t.name.trim() : '';
+          if (!tagName || seenTagNames.has(tagName)) continue;
+          if (suppressedTagNames.has(tagName)) {
+            const lockedSem = parseSemver(tagName);
+            const tagSha = typeof t?.commit?.sha === 'string' ? t.commit.sha.trim() : '';
+            if (lockedSem && lockEntry?.versions?.[lockedSem.version] && tagSha) {
+              releases.push({
+                tagName,
+                commitSha: tagSha,
+                draft: false,
+                prerelease: true,
+              });
+            }
+            continue;
+          }
+          const sem = parseSemver(tagName);
           if (!sem || sem.prerelease.length > 0) continue;
-          seenTagNames.add(t.name);
+          seenTagNames.add(tagName);
           candidateTags.push({
-            tagName: t.name,
+            tagName,
             assets: [],
             publishedAt: null,
           });
         }
 
         for (const r of candidateTags) {
+          const sem = parseSemver(r.tagName);
+          if (
+            sem &&
+            !lockEntry?.versions?.[sem.version] &&
+            lockEntry?.latest &&
+            compareSemver(sem.version, lockEntry.latest) <= 0
+          ) {
+            continue;
+          }
           const refRes = await fetchImpl(
             `https://api.github.com/repositories/${rec.repositoryId}/commits/${encodeURIComponent(r.tagName)}`,
             { headers, signal: AbortSignal.timeout(15_000) },

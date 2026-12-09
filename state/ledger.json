@@ -360,12 +360,14 @@
       "ownerId": 299237637,
       "repoFullName": "YukiKaguraA/agy-archive-manager",
       "pluginRoot": ".",
-      "status": "PRIVILEGE_REVIEW",
+      "status": "active",
       "claimedSkills": [
         "archive-manager"
       ],
       "claimedAgents": [],
-      "claimedMcpServers": [],
+      "claimedMcpServers": [
+        "archive-manager_history"
+      ],
       "registeredAt": "2026-11-27T03:22:19.143Z",
       "nodeId": "R_kgDOV8u88Q",
       "lastEscalation": {
