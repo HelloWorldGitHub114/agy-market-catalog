@@ -968,7 +968,8 @@
       "claimedMcpServers": [
         "hakimem_memory"
       ],
-      "registeredAt": "2026-12-08T13:15:29.719Z"
+      "registeredAt": "2026-12-08T13:15:29.719Z",
+      "nodeId": "R_kgDOWH_YsA"
     },
     "codex-hub": {
       "entrySlug": "scourgestorm1__codex-hub",
@@ -985,7 +986,8 @@
       "claimedMcpServers": [
         "codex-hub_codex_hub"
       ],
-      "registeredAt": "2026-12-08T13:15:46.906Z"
+      "registeredAt": "2026-12-08T13:15:46.906Z",
+      "nodeId": "R_kgDOWJEK3w"
     },
     "gtasks": {
       "entrySlug": "nizhiai2003__antigravity-gtasks",
@@ -1002,7 +1004,8 @@
       "claimedMcpServers": [
         "gtasks_gtasks"
       ],
-      "registeredAt": "2026-12-08T13:16:03.513Z"
+      "registeredAt": "2026-12-08T13:16:03.513Z",
+      "nodeId": "R_kgDOWK9jfg"
     },
     "agy-file-menu": {
       "entrySlug": "julietpersia-lmo__antigravity-file-menu",
@@ -1017,7 +1020,8 @@
       "claimedMcpServers": [
         "agy-file-menu_agy-file-menu-daemon"
       ],
-      "registeredAt": "2026-12-08T13:16:19.948Z"
+      "registeredAt": "2026-12-08T13:16:19.948Z",
+      "nodeId": "R_kgDOWLRSJw"
     }
   }
 }
