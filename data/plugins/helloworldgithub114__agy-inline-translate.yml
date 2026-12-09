@@ -1,0 +1,7 @@
+url: https://github.com/HelloWorldGitHub114/agy-inline-translate
+pluginRoot: .
+category: ui-themes
+releaseAsset: agy-inline-translate.tar.gz
+description:
+  zh: 在桌面端原地实时翻译 AI 思考过程、步骤计划、实时状态、新对话标题与蜂群看板；零上下文 Token 占用，支持思考折叠后台预翻译、1:1 原生字号同步，以及免 Key 翻译接口与大模型全五模块独立分流。
+  en: "Inline real-time translator for Google Antigravity Desktop thinking traces, step plans, live focus status, new conversation titles, and Swarm boards — zero context tokens, zero app.asar patching, background thinking pre-translation, and per-module routing across keyless Bing/Google, DeepL/DeepLX, LibreTranslate, OpenAI-compatible, Gemini, and Anthropic APIs."
