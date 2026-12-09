@@ -372,14 +372,17 @@
       "nodeId": "R_kgDOV8u88Q",
       "lastEscalation": {
         "fromVersion": "2.4.1",
-        "toVersion": "2.4.2",
-        "severity": "CRITICAL",
+        "toVersion": "2.5.0",
+        "severity": "MODERATE",
         "reasons": [
-          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+          "ADDED_BADGES:mcp-stdio,lifecycle-hooks",
+          "ADDED_HOOKS:PreInvocation,Stop",
+          "ADDED_MCP:archive-manager_history"
         ],
         "escalation": {
           "addedBadges": [
-            "lifecycle-hooks"
+            "lifecycle-hooks",
+            "mcp-stdio"
           ],
           "addedRemoteDomains": [],
           "addedHookEvents": [
@@ -387,11 +390,13 @@
             "Stop"
           ],
           "addedHostEnhancementKinds": [],
-          "addedMcpServers": [],
+          "addedMcpServers": [
+            "archive-manager_history"
+          ],
           "rulesTokenDelta": 0,
           "suspiciousShellFindings": []
         },
-        "detectedAt": "2026-12-02T04:54:09.504Z"
+        "detectedAt": "2026-12-09T01:18:02.437Z"
       }
     },
     "answer-card": {
@@ -1040,7 +1045,8 @@
       "claimedMcpServers": [
         "agy-gemini-companion_agy-gemini-companion-host"
       ],
-      "registeredAt": "2026-12-09T00:15:56.193Z"
+      "registeredAt": "2026-12-09T00:15:56.193Z",
+      "nodeId": "R_kgDOWJ88QA"
     }
   }
 }
