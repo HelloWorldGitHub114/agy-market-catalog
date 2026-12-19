@@ -23328,7 +23328,7 @@
       }
     },
     "alwayslikehaimeng__agy-archive-manager": {
-      "latest": "1.0.2",
+      "latest": "1.0.3",
       "versions": {
         "1.0.1": {
           "gitTag": "v1.0.1",
@@ -23407,6 +23407,73 @@
             "name": "agy-archive-manager",
             "displayName": "归档对话管理",
             "version": "1.0.2",
+            "description": "在 Antigravity 系统设置「本地扩展」中原生集成归档对话管理页面：展示已归档天数与磁盘占用、预览对话摘要、支持多选批量回档或彻底删除本地文件，并支持定时自动清理过期归档。",
+            "author": {
+              "name": "Alwayslikehaimeng",
+              "url": "https://github.com/Alwayslikehaimeng"
+            },
+            "homepage": "https://github.com/Alwayslikehaimeng/agy-archive-manager",
+            "repository": "https://github.com/Alwayslikehaimeng/agy-archive-manager",
+            "logo": "assets/logo.svg",
+            "suggestedPrompts": [
+              "帮我看看目前有哪些已归档的对话以及占用空间",
+              "把归档超过 30 天且未星标的对话列出来给我预览",
+              "帮我配置定期自动清理过期归档对话的规则"
+            ]
+          },
+          "companion": {
+            "schemaVersion": 1,
+            "pluginRoot": ".",
+            "categories": [
+              "productivity",
+              "automation"
+            ],
+            "tags": [
+              "archive",
+              "cleanup",
+              "settings",
+              "conversation",
+              "storage"
+            ],
+            "minAntigravityVersion": "2.0.0",
+            "platforms": [
+              "win32",
+              "darwin",
+              "linux"
+            ],
+            "releaseAsset": "agy-archive-manager.tar.gz"
+          },
+          "capabilities": {
+            "badges": [
+              "sidecar-ui",
+              "mcp-stdio",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [
+              "agy-archive-manager_agy_archive_manager"
+            ],
+            "mcpRemoteDomains": [],
+            "hookEvents": [],
+            "hostEnhancementKind": [
+              "cdp"
+            ]
+          },
+          "stars": 0,
+          "iconExt": ".svg",
+          "npmMirrorPkg": null
+        },
+        "1.0.3": {
+          "gitTag": "v1.0.3",
+          "commitSha": "7b0cfa0678ce5f5513856bd57ef97bae53233352",
+          "tarballUrl": "https://github.com/Alwayslikehaimeng/agy-archive-manager/releases/download/v1.0.3/agy-archive-manager.tar.gz",
+          "sha256": "95ca31cddf48492273f10b3cb9ff76523080ad681c5a075ad0d8e9a215304c3f",
+          "sizeBytes": 34791,
+          "publishedAt": "2026-12-19T13:16:34Z",
+          "manifest": {
+            "name": "agy-archive-manager",
+            "displayName": "归档对话管理",
+            "version": "1.0.3",
             "description": "在 Antigravity 系统设置「本地扩展」中原生集成归档对话管理页面：展示已归档天数与磁盘占用、预览对话摘要、支持多选批量回档或彻底删除本地文件，并支持定时自动清理过期归档。",
             "author": {
               "name": "Alwayslikehaimeng",
