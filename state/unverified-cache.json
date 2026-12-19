@@ -63552,6 +63552,88 @@
       "updatedAt": "2026-12-17T08:37:35Z"
     },
     {
+      "id": "yjcw__agy-changelog-cn",
+      "canonicalName": "antigravity-changelog-cn",
+      "scopedName": "yjcw--antigravity-changelog-cn",
+      "forceScopedInstall": true,
+      "displayName": "Antigravity 中文更新日志",
+      "description": {
+        "zh": "双形态独立更新日志与守护插件：优先拉取 Google 官网简体中文词典，内置「官方锚点 + 领域加权」核心变化摘要引擎（醒目高亮、明细默认折叠），更新或新模型上线时自动弹出 60Hz+ 跟手无边框轻提示，集成代理补丁深度体检一键修复与原生侧边栏面板。",
+        "en": "双形态独立更新日志与守护插件：优先拉取 Google 官网简体中文词典，内置「官方锚点 + 领域加权」核心变化摘要引擎（醒目高亮、明细默认折叠），更新或新模型上线时自动弹出 60Hz+ 跟手无边框轻提示，集成代理补丁深度体检一键修复与原生侧边栏面板。"
+      },
+      "version": "1.5.0",
+      "gitTag": "v1.5.0",
+      "commitSha": "46982ae308082762e0568f06a0eaa7191163cd47",
+      "repository": {
+        "url": "https://github.com/Yjcw/agy-changelog-cn",
+        "repositoryId": 1503182410,
+        "ownerId": 196468634,
+        "stars": 0,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-19T11:41:29Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Yjcw/agy-changelog-cn/archive/46982ae308082762e0568f06a0eaa7191163cd47.tar.gz",
+        "sha256": "0143f28d00d01c90a3343a82e9e3d69eaca8ef634a67e34517f4502120a1f8ef",
+        "sizeBytes": 70940,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/yjcw__agy-changelog-cn.svg",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "mcp-integrations"
+        ],
+        "tags": [
+          "compact",
+          "code",
+          "connector",
+          "skills",
+          "antiantigravity"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "mcp-stdio",
+          "lifecycle-hooks"
+        ],
+        "rulesEstimatedTokens": 0,
+        "mcpServers": [
+          "antigravity-changelog-cn_changelog"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [
+          "SessionStart"
+        ],
+        "hostEnhancementKind": []
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": true,
+        "hasSuggestedPrompts": true,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-19T11:47:25Z"
+    },
+    {
       "id": "yoli-mi__agy-codex-bridge",
       "canonicalName": "agy-codex-bridge",
       "scopedName": "yoli-mi--agy-codex-bridge",
@@ -73178,6 +73260,12 @@
       "zhBytes": 15997,
       "enBytes": 17134,
       "isBilingual": true
+    },
+    "yjcw__agy-changelog-cn": {
+      "defaultBytes": 8189,
+      "zhBytes": 8189,
+      "enBytes": 0,
+      "isBilingual": false
     },
     "yoli-mi__agy-codex-bridge": {
       "defaultBytes": 5399,
