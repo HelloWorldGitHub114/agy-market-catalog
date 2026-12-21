@@ -1,0 +1,12 @@
+url: https://github.com/ClearloveUzi7/hagemi-crew
+pluginRoot: .
+category: agents-reasoning
+releaseAsset: hagemi-crew.tar.gz
+preservePaths:
+  - vendor/auto-continue/config.json
+  - vendor/external-orchestrator/data/**
+  - vendor/azure-orbit/data/**
+  - runtime.json
+description:
+  zh: 哈基米工程队：面向 Google Antigravity 的全链路多模型协作与省流工作台，集四档协作强度、442 位智囊、四生态 Skills 市场与项目插件池、宿主 5h 额度卡片、提示词优化、实况看板、预算硬熔断与断点续跑于一体。
+  en: HaGemi Crew — All-in-one multi-model orchestration & token-saving studio for Google Antigravity with 4-tier collaboration, 442 experts, 4-ecosystem Skills market & project skill pool, host 5h quota card, prompt optimizer, live board, budget guard, and auto-continue.
