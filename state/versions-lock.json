@@ -29812,7 +29812,7 @@
       }
     },
     "clearloveuzi7__hagemi-crew": {
-      "latest": "2.3.8",
+      "latest": "2.4.0",
       "versions": {
         "2.3.8": {
           "gitTag": "v2.3.8",
@@ -29877,10 +29877,97 @@
             ]
           },
           "stars": 1,
+          "iconExt": ".png"
+        },
+        "2.4.0": {
+          "gitTag": "v2.4.0",
+          "commitSha": "9e4fc59167673ed7084ab35d8136b3e50e07e702",
+          "tarballUrl": "https://github.com/ClearloveUzi7/hagemi-crew/releases/download/v2.4.0/hagemi-crew.tar.gz",
+          "sha256": "f4d27f559262b45f8f01376f3850a3525f0dfe3eb01b9e3852dee41693f9e622",
+          "sizeBytes": 19118421,
+          "publishedAt": "2026-12-21T16:58:35Z",
+          "manifest": {
+            "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+            "name": "hagemi-crew",
+            "displayName": "哈基米工程队 (HaGemi Crew)",
+            "description": "面向 Google Antigravity 的全链路多模型协作与省流工作台：四档协作强度、442 位哈基米智囊、四生态 Skills 市场、提示词优化、实况看板与断点续跑。",
+            "version": "2.4.0",
+            "logo": "assets/logo.png",
+            "author": {
+              "name": "ClearloveUzi7",
+              "url": "https://github.com/ClearloveUzi7"
+            },
+            "homepage": "https://github.com/ClearloveUzi7/hagemi-crew",
+            "repository": "https://github.com/ClearloveUzi7/hagemi-crew",
+            "license": "MIT",
+            "keywords": [
+              "multi-agent",
+              "orchestration",
+              "cost-saving",
+              "token-saver",
+              "skills-market",
+              "prompt-optimizer",
+              "auto-continue",
+              "auto-confirm",
+              "context-hud",
+              "live-board",
+              "budget-guard",
+              "antigravity"
+            ],
+            "suggestedPrompts": [
+              "打开哈基米工程队控制台",
+              "使用哈基米大队协同处理当前任务",
+              "查看省流账本与模型路由状态"
+            ]
+          },
+          "companion": null,
+          "capabilities": {
+            "badges": [
+              "lifecycle-hooks",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PostInvocation",
+              "PostToolUse",
+              "PreInvocation",
+              "PreToolUse",
+              "SessionStart",
+              "Stop"
+            ],
+            "hostEnhancementKind": [
+              "app-asar",
+              "cdp"
+            ]
+          },
+          "stars": 1,
           "readmeMarkdown": "",
           "readmeZhMarkdown": "",
           "readmeEnMarkdown": "",
-          "iconExt": ".png"
+          "iconExt": ".png",
+          "npmMirrorPkg": null,
+          "lastEscalation": {
+            "fromVersion": "2.3.8",
+            "toVersion": "2.4.0",
+            "severity": "MODERATE",
+            "reasons": [
+              "ADDED_HOOKS:PostToolUse"
+            ],
+            "escalation": {
+              "addedBadges": [],
+              "addedRemoteDomains": [],
+              "addedHookEvents": [
+                "PostToolUse"
+              ],
+              "addedHostEnhancementKinds": [],
+              "addedMcpServers": [],
+              "rulesTokenDelta": 0,
+              "suspiciousShellFindings": []
+            },
+            "detectedAt": "2026-12-21T22:57:27.096Z"
+          }
         }
       }
     }

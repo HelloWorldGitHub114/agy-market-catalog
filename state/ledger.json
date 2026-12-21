@@ -1107,7 +1107,28 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-21T16:57:24.397Z"
+      "registeredAt": "2026-12-21T16:57:24.397Z",
+      "nodeId": "R_kgDOWUjlQA",
+      "lastEscalation": {
+        "fromVersion": "2.3.8",
+        "toVersion": "2.4.0",
+        "severity": "MODERATE",
+        "reasons": [
+          "ADDED_HOOKS:PostToolUse"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [
+            "PostToolUse"
+          ],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-21T22:57:27.096Z"
+      }
     }
   }
 }
