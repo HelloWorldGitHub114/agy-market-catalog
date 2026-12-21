@@ -1095,6 +1095,19 @@
       "claimedMcpServers": [],
       "registeredAt": "2026-12-15T03:10:50.009Z",
       "nodeId": "R_kgDOWI383Q"
+    },
+    "hagemi-crew": {
+      "entrySlug": "clearloveuzi7__hagemi-crew",
+      "canonicalName": "hagemi-crew",
+      "repositoryId": 1497949504,
+      "ownerId": 197564374,
+      "repoFullName": "ClearloveUzi7/hagemi-crew",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-21T16:57:24.397Z"
     }
   }
 }

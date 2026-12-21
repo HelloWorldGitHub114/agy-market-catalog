@@ -29810,6 +29810,79 @@
           "npmMirrorPkg": null
         }
       }
+    },
+    "clearloveuzi7__hagemi-crew": {
+      "latest": "2.3.8",
+      "versions": {
+        "2.3.8": {
+          "gitTag": "v2.3.8",
+          "commitSha": "de2b2d4c967315f545167012b74320ff47fc7b16",
+          "tarballUrl": "https://github.com/ClearloveUzi7/hagemi-crew/releases/download/v2.3.8/hagemi-crew.tar.gz",
+          "sha256": "cabc7bab9149f1c332271b7379a6f3e7f87bf650e640b2d1af5523d361a9f2f3",
+          "sizeBytes": 19061352,
+          "publishedAt": "2026-12-20T14:55:30Z",
+          "manifest": {
+            "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+            "name": "hagemi-crew",
+            "displayName": "哈基米工程队 (HaGemi Crew)",
+            "description": "面向 Google Antigravity 的全链路多模型协作与省流工作台：四档协作强度、442 位哈基米智囊、四生态 Skills 市场、提示词优化、实况看板与断点续跑。",
+            "version": "2.3.8",
+            "logo": "assets/logo.png",
+            "author": {
+              "name": "ClearloveUzi7",
+              "url": "https://github.com/ClearloveUzi7"
+            },
+            "homepage": "https://github.com/ClearloveUzi7/hagemi-crew",
+            "repository": "https://github.com/ClearloveUzi7/hagemi-crew",
+            "license": "MIT",
+            "keywords": [
+              "multi-agent",
+              "orchestration",
+              "cost-saving",
+              "token-saver",
+              "skills-market",
+              "prompt-optimizer",
+              "auto-continue",
+              "auto-confirm",
+              "context-hud",
+              "live-board",
+              "budget-guard",
+              "antigravity"
+            ],
+            "suggestedPrompts": [
+              "打开哈基米工程队控制台",
+              "使用哈基米大队协同处理当前任务",
+              "查看省流账本与模型路由状态"
+            ]
+          },
+          "companion": null,
+          "capabilities": {
+            "badges": [
+              "lifecycle-hooks",
+              "host-enhancement"
+            ],
+            "rulesEstimatedTokens": 0,
+            "mcpServers": [],
+            "mcpRemoteDomains": [],
+            "hookEvents": [
+              "PostInvocation",
+              "PreInvocation",
+              "PreToolUse",
+              "SessionStart",
+              "Stop"
+            ],
+            "hostEnhancementKind": [
+              "app-asar",
+              "cdp"
+            ]
+          },
+          "stars": 1,
+          "readmeMarkdown": "",
+          "readmeZhMarkdown": "",
+          "readmeEnMarkdown": "",
+          "iconExt": ".png"
+        }
+      }
     }
   }
 }
