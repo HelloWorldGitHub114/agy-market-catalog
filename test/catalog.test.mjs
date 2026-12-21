@@ -1946,7 +1946,7 @@ test('15-category ALLOWED_CATEGORIES allowlist accepts new categories and reject
 });
 
 test('inferPluginTaxonomy classifies unknown community plugins via multi-signal rules and respects curated & upstream overrides', () => {
-  assert.equal(Object.keys(CURATED_TAXONOMY_OVERRIDES).length, 17);
+  assert.equal(Object.keys(CURATED_TAXONOMY_OVERRIDES).length, 16);
   for (const [id, spec] of Object.entries(CURATED_TAXONOMY_OVERRIDES)) {
     assert.ok(spec.categories.length >= 1, `${id} must have >=1 curated category`);
     for (const c of spec.categories) {
@@ -2149,7 +2149,7 @@ test('inferPluginTaxonomy classifies unknown community plugins via multi-signal 
   }
 });
 
-test('Real catalog compilation preserves all 17 core plugins accurately and classifies full cloud Track-2 catalog cleanly', async () => {
+test('Real catalog compilation preserves all 16 core plugins accurately and classifies full cloud Track-2 catalog cleanly', async () => {
   const entries = validateEntriesDirectory(join(CATALOG_REPO_ROOT, 'data', 'plugins'));
   const ledger = JSON.parse(readFileSync(join(CATALOG_REPO_ROOT, 'state', 'ledger.json'), 'utf8'));
   const versionsLock = JSON.parse(readFileSync(join(CATALOG_REPO_ROOT, 'state', 'versions-lock.json'), 'utf8'));
@@ -2273,7 +2273,7 @@ test('Real catalog compilation preserves all 17 core plugins accurately and clas
   const allPlugins = [...built.indexJson.plugins, ...built.unverifiedIndexJson.plugins];
   const byId = new Map(allPlugins.map((p) => [p.id, p]));
 
-  // 1. Verify all 17 original curated core plugins retain exact categories & 8-category distribution
+  // 1. Verify all 16 curated core plugins (wllzhang/awesome-antigravity-tools no longer ships plugin.json) retain exact categories & distribution
   const coreCounts = {};
   for (const [coreId, spec] of Object.entries(CURATED_TAXONOMY_OVERRIDES)) {
     const plugin = byId.get(coreId) || byId.get(`${coreId}--plugin`);
@@ -2294,8 +2294,8 @@ test('Real catalog compilation preserves all 17 core plugins accurately and clas
     'agents-reasoning': 3,
     'developer-tools': 3,
     'mcp-integrations': 2,
-    'skills-workflows': 2,
-    productivity: 2,
+    'skills-workflows': 1,
+    productivity: 1,
   });
 
   // 2. Verify full catalog taxonomy integrity across all 840+ plugins

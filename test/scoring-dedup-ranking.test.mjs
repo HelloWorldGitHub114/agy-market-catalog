@@ -735,7 +735,7 @@ test('computeCapabilityDiff classifies CRITICAL vs MODERATE vs NONE unconditiona
 
 test('taxonomy-classifier v2 fixes live misclassifications, supports README/SKILL fallback, and extracts bilingual summaries', () => {
   assert.equal(TAXONOMY_VERSION, 2);
-  assert.equal(Object.keys(CURATED_TAXONOMY_OVERRIDES).length, 17);
+  assert.equal(Object.keys(CURATED_TAXONOMY_OVERRIDES).length, 16);
   assert.equal(extractPluginSlugFromId('ziggkaizen__antigravity-plugin-directory--plugins-nestjs-11'), 'nestjs-11');
   assert.ok(!sanitizeDescriptionNoise('尽量只用桌面版安全审查白名单内的命令').includes('安全审查'));
 

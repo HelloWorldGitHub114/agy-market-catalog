@@ -37,7 +37,7 @@ export const CURATED_TAXONOMY_OVERRIDES = Object.freeze({
     categories: Object.freeze(['mcp-integrations']),
     tags: Object.freeze(['chrome', 'screencast', 'devtools', 'mcp']),
   }),
-  'eatingdream-antigravity-plugins__context-radar-mcp': Object.freeze({
+  'eatingdream-antigravity-plugins__context-radar': Object.freeze({
     categories: Object.freeze(['context-cache', 'monitoring-quota']),
     tags: Object.freeze(['context-radar', 'cache', 'compact', 'mcp']),
   }),
@@ -56,10 +56,6 @@ export const CURATED_TAXONOMY_OVERRIDES = Object.freeze({
   'souma-sumire__antigravity-zh-cn': Object.freeze({
     categories: Object.freeze(['ui-themes']),
     tags: Object.freeze(['zh-cn', 'i18n', 'localization', 'sidebar']),
-  }),
-  'wllzhang__awesome-antigravity-tools': Object.freeze({
-    categories: Object.freeze(['skills-workflows', 'productivity']),
-    tags: Object.freeze(['advisor', 'directory', 'skills']),
   }),
   'xmt-cn__agy-ctx-ring': Object.freeze({
     categories: Object.freeze(['monitoring-quota']),
