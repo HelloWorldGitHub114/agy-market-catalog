@@ -1103,31 +1103,34 @@
       "ownerId": 197564374,
       "repoFullName": "ClearloveUzi7/hagemi-crew",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-21T16:57:24.397Z",
       "nodeId": "R_kgDOWUjlQA",
       "lastEscalation": {
-        "fromVersion": "2.3.8",
-        "toVersion": "2.4.0",
-        "severity": "MODERATE",
+        "fromVersion": "2.4.1",
+        "toVersion": "2.4.2",
+        "severity": "CRITICAL",
         "reasons": [
-          "ADDED_HOOKS:PostToolUse"
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
         ],
         "escalation": {
-          "addedBadges": [],
-          "addedRemoteDomains": [],
-          "addedHookEvents": [
-            "PostToolUse"
+          "addedBadges": [
+            "mcp-stdio",
+            "sidecar-ui"
           ],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
           "addedHostEnhancementKinds": [],
-          "addedMcpServers": [],
+          "addedMcpServers": [
+            "hagemi-crew_hagemi-crew"
+          ],
           "rulesTokenDelta": 0,
           "suspiciousShellFindings": []
         },
-        "detectedAt": "2026-12-21T22:57:27.096Z"
+        "detectedAt": "2026-12-22T03:48:34.022Z"
       }
     }
   }
