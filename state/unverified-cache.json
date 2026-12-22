@@ -173,7 +173,7 @@
         "url": "https://github.com/12ziyad/universal-memory-engine",
         "repositoryId": 1281785536,
         "ownerId": 210475265,
-        "stars": 13,
+        "stars": 14,
         "pluginRoot": "packages/antigravity-itsuki/plugin",
         "pushedAt": "2026-10-24T21:02:42Z"
       },
@@ -575,6 +575,7 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:statusline",
         "snowball:author"
       ],
       "updatedAt": "2026-12-10T08:42:46Z"
@@ -1682,7 +1683,7 @@
         "ownerId": 362227106,
         "stars": 7,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-19T06:41:58Z"
+        "pushedAt": "2026-12-21T08:36:02Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/agy-plugins/APT/archive/2b0c366cd3814207788d5d621b4d2b8ba9a63706.tar.gz",
@@ -5895,9 +5896,9 @@
       },
       "updatedAt": "2026-11-24T14:06:41Z",
       "_liveness": {
-        "missCount": 1,
+        "missCount": 2,
         "firstMissedAt": "2026-12-16T08:49:15.384Z",
-        "lastCheckedAt": "2026-12-16T08:49:15.384Z"
+        "lastCheckedAt": "2026-12-22T14:36:22.737Z"
       }
     },
     {
@@ -9474,8 +9475,9 @@
         "url": "https://github.com/Baba01hacker666/gemini-redteam",
         "repositoryId": 1186880836,
         "ownerId": 117832562,
-        "stars": 3,
-        "pluginRoot": "."
+        "stars": 6,
+        "pluginRoot": ".",
+        "pushedAt": "2026-07-08T06:15:03Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/Baba01hacker666/gemini-redteam/archive/20587ceaf9aba9fc8902e53bb142399bd2a676f4.tar.gz",
@@ -10674,7 +10676,7 @@
         "url": "https://github.com/biTQ-m/agy-floating-hud",
         "repositoryId": 1468163930,
         "ownerId": 172019474,
-        "stars": 1,
+        "stars": 2,
         "pluginRoot": ".",
         "pushedAt": "2026-12-07T08:19:01Z",
         "createdAt": "2026-11-23T01:42:31Z"
@@ -11812,9 +11814,9 @@
       },
       "updatedAt": "2026-11-23T23:43:55Z",
       "_liveness": {
-        "missCount": 1,
+        "missCount": 2,
         "firstMissedAt": "2026-12-16T08:49:15.384Z",
-        "lastCheckedAt": "2026-12-16T08:49:15.384Z"
+        "lastCheckedAt": "2026-12-22T14:36:22.737Z"
       }
     },
     {
@@ -14252,9 +14254,9 @@
       },
       "updatedAt": "2026-11-13T17:17:05Z",
       "_liveness": {
-        "missCount": 1,
+        "missCount": 2,
         "firstMissedAt": "2026-12-16T08:49:15.384Z",
-        "lastCheckedAt": "2026-12-16T08:49:15.384Z"
+        "lastCheckedAt": "2026-12-22T14:36:22.737Z"
       }
     },
     {
@@ -14905,7 +14907,7 @@
         "url": "https://github.com/Dgkncn/antigravity-breakarmor",
         "repositoryId": 1493426783,
         "ownerId": 86799516,
-        "stars": 580,
+        "stars": 622,
         "pluginRoot": "materials/plugin",
         "pushedAt": "2026-12-12T02:53:03Z",
         "createdAt": "2026-12-12T02:50:44Z"
@@ -15136,7 +15138,7 @@
         "url": "https://github.com/dimitr-io/antigravity-desktop-context",
         "repositoryId": 1428726777,
         "ownerId": 128894951,
-        "stars": 54,
+        "stars": 55,
         "pluginRoot": ".",
         "pushedAt": "2026-10-21T19:30:13Z"
       },
@@ -15815,7 +15817,7 @@
         "url": "https://github.com/Domush/antigravity-plugin-context-mode",
         "repositoryId": 1458117406,
         "ownerId": 1557976,
-        "stars": 236,
+        "stars": 240,
         "pluginRoot": ".",
         "pushedAt": "2026-12-06T15:38:05Z",
         "createdAt": "2026-11-14T19:48:07Z"
@@ -16074,7 +16076,7 @@
         "url": "https://github.com/Domush/antigravity-plugin-video-creation-toolkit",
         "repositoryId": 1485918897,
         "ownerId": 1557976,
-        "stars": 2,
+        "stars": 3,
         "pluginRoot": ".",
         "pushedAt": "2026-12-14T21:10:21Z"
       },
@@ -20040,9 +20042,9 @@
       },
       "updatedAt": "2026-11-22T20:26:35Z",
       "_liveness": {
-        "missCount": 1,
+        "missCount": 2,
         "firstMissedAt": "2026-12-16T08:49:15.384Z",
-        "lastCheckedAt": "2026-12-16T08:49:15.384Z"
+        "lastCheckedAt": "2026-12-22T14:36:22.737Z"
       }
     },
     {
@@ -20180,7 +20182,7 @@
         "url": "https://github.com/firecrawl/firecrawl-antigravity-plugin",
         "repositoryId": 1447543241,
         "ownerId": 135057108,
-        "stars": 2,
+        "stars": 3,
         "pluginRoot": ".",
         "pushedAt": "2026-12-18T21:00:56Z"
       },
@@ -24409,6 +24411,7 @@
       },
       "discoverySources": [
         "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified",
         "snowball:author"
       ],
       "updatedAt": "2026-12-08T09:02:47Z"
@@ -24609,7 +24612,7 @@
         "url": "https://github.com/hooosberg/antigravity-ios-simulator",
         "repositoryId": 1485647142,
         "ownerId": 10342012,
-        "stars": 1,
+        "stars": 2,
         "pluginRoot": ".",
         "pushedAt": "2026-12-15T09:21:37Z",
         "createdAt": "2026-12-06T10:34:29Z"
@@ -27599,7 +27602,7 @@
         "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
         "repositoryId": 1477442113,
         "ownerId": 3236682,
-        "stars": 215,
+        "stars": 218,
         "pluginRoot": ".",
         "pushedAt": "2026-11-30T13:27:21Z",
         "createdAt": "2026-11-30T06:12:21Z"
@@ -30842,7 +30845,8 @@
       },
       "discoverySources": [
         "bridge:npm",
-        "search:Q1-topic-singular"
+        "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-12-08T03:09:51Z"
     },
@@ -39093,7 +39097,7 @@
         "url": "https://github.com/oil-oil/agy-fast-io",
         "repositoryId": 1456082346,
         "ownerId": 57465570,
-        "stars": 180,
+        "stars": 179,
         "pluginRoot": "plugin",
         "pushedAt": "2026-11-25T00:37:08Z",
         "createdAt": "2026-11-13T02:55:09Z"
@@ -45923,7 +45927,7 @@
         "ownerId": 48681578,
         "stars": 1,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-12T22:42:08Z",
+        "pushedAt": "2026-12-19T22:42:25Z",
         "createdAt": "2026-12-04T13:54:49Z"
       },
       "distribution": {
@@ -47569,7 +47573,8 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "bridge:npm",
-        "search:Q1-topic-singular"
+        "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-12-07T15:07:41Z"
     },
@@ -48362,7 +48367,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q-auto-topic:statusline"
       ],
       "updatedAt": "2026-12-12T04:53:15Z"
     },
@@ -60933,7 +60939,7 @@
         "url": "https://github.com/WeZZard/antigravity-flow",
         "repositoryId": 1466173423,
         "ownerId": 960509,
-        "stars": 325,
+        "stars": 329,
         "pluginRoot": ".",
         "pushedAt": "2026-11-21T04:44:28Z"
       },
@@ -62893,7 +62899,7 @@
         "url": "https://github.com/yangdw2024/gaussian-dsh-plugin",
         "repositoryId": 1432089558,
         "ownerId": 168268240,
-        "stars": 2,
+        "stars": 3,
         "pluginRoot": "antigravity-plugin/agy-quantchem-suite",
         "pushedAt": "2026-12-14T11:58:48Z"
       },
@@ -67168,7 +67174,7 @@
         "url": "https://github.com/zoho/zohobooks-antigravity-plugin",
         "repositoryId": 1430945128,
         "ownerId": 5611631,
-        "stars": 0,
+        "stars": 1,
         "pluginRoot": ".",
         "pushedAt": "2026-10-23T12:51:11Z"
       },
@@ -69279,12 +69285,6 @@
       "defaultBytes": 5955,
       "zhBytes": 5924,
       "enBytes": 5955,
-      "isBilingual": true
-    },
-    "eatingdream-antigravity-plugins__context-radar-mcp": {
-      "defaultBytes": 6323,
-      "zhBytes": 6448,
-      "enBytes": 6323,
       "isBilingual": true
     },
     "eatingdream-antigravity-plugins__mac-clamshell-mcp--plugin": {
