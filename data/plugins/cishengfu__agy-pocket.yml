@@ -3,5 +3,5 @@ pluginRoot: .
 category: productivity
 releaseAsset: agy-pocket.tar.gz
 description:
-  zh: "随身哈基米（AGY Pocket）：零依赖 U 盘离线自给随身转生与借机清痕套件（78KB 零依赖面板）。支持 AES-256-GCM 加密保险箱、永久换机脱盘运行、客户端偏好白名单、近期 L3 随行、借机零落盘云拉取、强排运行态噪音与一键清痕还原。"
-  en: "Zero-dependency USB offline-capable Antigravity migration and guest-mode cleanup suite (78KB zero-dep panel) with AES-256-GCM vault encryption, disk-free migration, client preference sync, recent L3 carry, diskless cloud pull, noise exclusions, and delta merge-back."
+  zh: "随身哈基米（AGY Pocket）：零依赖 U 盘离线自给随身转生与借机清痕套件（78KB 零依赖面板）。支持 AES-256-GCM 加密保险箱、永久换机脱盘运行、客户端偏好白名单、近期 L3 随行、借机零落盘云拉取、默认纳管哈基搬运工账本与一键清痕还原。"
+  en: "Zero-dependency USB offline-capable Antigravity migration and guest-mode cleanup suite (78KB zero-dep panel) with AES-256-GCM vault encryption, disk-free migration, client preference sync, recent L3 carry, diskless cloud pull, agy-porter ledger sync, and delta merge-back."

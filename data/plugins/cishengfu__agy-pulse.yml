@@ -3,5 +3,5 @@ pluginRoot: .
 category: automation
 releaseAsset: agy-pulse.tar.gz
 description:
-  zh: "哈基信使（AGY Pulse）：零 Token 多源主动情报巡检（GitHub/RSS/零 Cookie B 站收藏夹与合集/本地 Git/Gmail 受控入箱）、105KB 零依赖永久侧边栏消息流、未读缓存与按月冷归档，支持双模对话、一键送学与转存随笔/记忆。"
-  en: "Zero-token multi-source intelligence poller (GitHub, RSS, cookie-free Bilibili favorites/collections, local Git, Gmail ingest) with a 105KB zero-dep sidebar feed, unread caching, monthly cold archive, dual-mode chat, learning triage, and one-click sync."
+  zh: "哈基信使（AGY Pulse）：零 Token 多源主动情报巡检（GitHub/RSS/零 Cookie B 站收藏夹·合集·视频列表/本地 Git/Gmail 受控入箱）、109KB 零依赖永久侧边栏消息流与按月冷归档，支持双模对话、一键送学、转存随笔/记忆及与哈基搬运工双向联动。"
+  en: "Zero-token multi-source intelligence poller (GitHub, RSS, cookie-free Bilibili favorites/seasons/series, local Git, Gmail ingest) with a 109KB zero-dep sidebar feed, monthly cold archive, dual-mode chat, learning triage, and agy-porter two-way linkage."

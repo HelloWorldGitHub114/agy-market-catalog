@@ -1,0 +1,7 @@
+url: https://github.com/cishengfu/agy-porter
+pluginRoot: .
+category: automation
+releaseAsset: agy-porter.tar.gz
+description:
+  zh: "哈基搬运工（AGY Porter）：与哈基信使双层解耦的本地素材自动搬运、多盘只读存量认领防重下与个人图书馆规范入库中枢（45KB 零依赖面板 + 可脱壳无头 Worker），支持 B 站最高画质无硬上限拉取（BBDown/yt-dlp）与跨盘原子落盘。"
+  en: "Decoupled local media porter, multi-drive read-only archive adopter, and personal library ingest hub for Antigravity (45KB zero-dep panel + standalone headless worker) with uncapped max-quality Bilibili fetching (BBDown/yt-dlp) and atomic cross-drive archiving."
