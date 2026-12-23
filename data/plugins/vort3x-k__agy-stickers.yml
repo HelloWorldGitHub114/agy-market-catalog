@@ -5,5 +5,5 @@ releaseAsset: agy-stickers.tar.gz
 preservePaths:
   - sidecars
 description:
-  zh: 纯本地中英双向斗图与个人表情包 MCP App：AI 按语境 0 图片 Token/0 工具卡自动用你的表情回复，你用 Alt+E 弹窗或微信风打字语义联想发原速 GIF 回怼；拖入本地表情包文件夹自动四级去重 + 16 图合一 4×4 PNG 免 Key 识图，自带 4 张 CC0 示例、零改包 Sidecar+CDP / 可逆 ASAR 三档可选、doctor 自愈与 62 项 5 路 CI 测试。
-  en: Local bidirectional meme & GIF chat MCP App (EN/ZH): AI auto-replies with your memes (0 image tokens, 0 tool cards); you send full-speed GIFs via Alt+E or type-to-suggest. Folder drag-drop, 4-stage dedup, 16-in-1 4x4 PNG no-key tagging, 4 CC0 demos, zero-patch Sidecar+CDP / ASAR, doctor, 62 tests.
+  zh: 纯本地中英双向斗图与个人表情包 MCP App：AI 按语境 0 图片 Token/0 工具卡自动回复并防复读轮换，支持 Alt+E 弹窗与中英打字语义联想发原速 GIF；支持文件夹直拖、合集大图切图（鼠标拖切线）、四级像素去重、快速/精准双档 16 合 1 免 Key 识图、可选零改包 Sidecar+CDP / 可逆 ASAR、doctor 自愈与 127 项 5 路 CI 测试。
+  en: Local-first bilingual meme & GIF chat MCP App (EN/ZH): 0-token/0-tool-card AI replies with anti-repeat rotation and per-sticker frequency controls; full-speed GIFs via Alt+E or EN/ZH semantic type-to-suggest. Folder drag-drop, sticker-sheet splitter with draggable cuts, marquee multi-select, 4-stage dedup, Fast/Precision 16-in-1 no-key tagging, zero-patch Sidecar+CDP / reversible ASAR, doctor repair, 127 tests.
