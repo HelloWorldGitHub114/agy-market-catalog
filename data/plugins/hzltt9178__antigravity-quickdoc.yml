@@ -1,0 +1,7 @@
+url: https://github.com/hzltt9178/antigravity-quickdoc
+pluginRoot: .
+category: productivity
+releaseAsset: antigravity-quickdoc.tar.gz
+description:
+  zh: 面向 Antigravity 2.0 的纯离线、零补丁跨项目文档侧边栏：全面覆盖 Word、PPT、Excel、PDF、Markdown/KaTeX、代码与音视频预览，双击即可无损原位编辑并自动备份热刷新；内置隐藏大纲/缩略图抽屉、全格式 Ctrl+H 查找替换与 Ctrl+Click 智能跳转，划词叠加多段引用可一键直发当前对话，也支持一键唤起本机默认软件。
+  en: Offline, zero-patch cross-project document sidecar for Antigravity 2.0 (Word, PPT, Excel, PDF, Markdown/KaTeX, code & media). Double-click for lossless editing with auto-backup and live reload, plus outline drawers, Ctrl+H replace, Ctrl+Click jump, multi-quote chat send, and native open.
