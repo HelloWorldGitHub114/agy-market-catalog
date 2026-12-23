@@ -1158,6 +1158,23 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-23T05:19:11.491Z"
+    },
+    "antigravity-studio": {
+      "entrySlug": "weiplwei__ai-agent-studio",
+      "canonicalName": "antigravity-studio",
+      "repositoryId": 1499716193,
+      "ownerId": 41713858,
+      "repoFullName": "weiplwei/ai-agent-studio",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "ai-agent-studio"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "antigravity-studio_antigravity_studio"
+      ],
+      "registeredAt": "2026-12-23T05:19:26.395Z"
     }
   }
 }
