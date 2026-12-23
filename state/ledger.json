@@ -1195,6 +1195,23 @@
         "agent-team_task-board"
       ],
       "registeredAt": "2026-12-23T05:19:40.588Z"
+    },
+    "agy-stickers": {
+      "entrySlug": "vort3x-k__agy-stickers",
+      "canonicalName": "agy-stickers",
+      "repositoryId": 1499930626,
+      "ownerId": 268293924,
+      "repoFullName": "Vort3x-k/agy-stickers",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agy-stickers"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-stickers_agy_stickers"
+      ],
+      "registeredAt": "2026-12-23T05:19:53.767Z"
     }
   }
 }
