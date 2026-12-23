@@ -1227,6 +1227,23 @@
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-23T05:20:06.609Z"
+    },
+    "ssh-vault": {
+      "entrySlug": "iilloo__antigravity-ssh-vault",
+      "canonicalName": "ssh-vault",
+      "repositoryId": 1507197850,
+      "ownerId": 80674308,
+      "repoFullName": "iilloo/antigravity-ssh-vault",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "ssh-vault"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "ssh-vault_ssh-vault"
+      ],
+      "registeredAt": "2026-12-23T05:20:18.446Z"
     }
   }
 }
