@@ -634,7 +634,8 @@
       "claimedMcpServers": [
         "agy-pulse_agy-pulse"
       ],
-      "registeredAt": "2026-12-01T04:41:06.875Z"
+      "registeredAt": "2026-12-01T04:41:06.875Z",
+      "nodeId": "R_kgDOV_20Cg"
     },
     "agy-scratchpad": {
       "entrySlug": "cishengfu__agy-scratchpad",
@@ -683,7 +684,8 @@
       "claimedMcpServers": [
         "agy-pocket_agy-pocket"
       ],
-      "registeredAt": "2026-12-01T04:41:22.155Z"
+      "registeredAt": "2026-12-01T04:41:22.155Z",
+      "nodeId": "R_kgDOV_bDfA"
     },
     "farsight": {
       "entrySlug": "cishengfu__farsight",
@@ -1144,7 +1146,8 @@
       "claimedMcpServers": [
         "agy-porter_agy-porter"
       ],
-      "registeredAt": "2026-12-23T05:18:56.556Z"
+      "registeredAt": "2026-12-23T05:18:56.556Z",
+      "nodeId": "R_kgDOWVkKRg"
     },
     "antigravity-quickdoc": {
       "entrySlug": "hzltt9178__antigravity-quickdoc",
@@ -1157,7 +1160,8 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-23T05:19:11.491Z"
+      "registeredAt": "2026-12-23T05:19:11.491Z",
+      "nodeId": "R_kgDOWMlmLg"
     },
     "antigravity-studio": {
       "entrySlug": "weiplwei__ai-agent-studio",
@@ -1174,7 +1178,8 @@
       "claimedMcpServers": [
         "antigravity-studio_antigravity_studio"
       ],
-      "registeredAt": "2026-12-23T05:19:26.395Z"
+      "registeredAt": "2026-12-23T05:19:26.395Z",
+      "nodeId": "R_kgDOWWPaYQ"
     },
     "agent-team": {
       "entrySlug": "rein1t__agy-agent-team",
@@ -1194,7 +1199,8 @@
       "claimedMcpServers": [
         "agent-team_task-board"
       ],
-      "registeredAt": "2026-12-23T05:19:40.588Z"
+      "registeredAt": "2026-12-23T05:19:40.588Z",
+      "nodeId": "R_kgDOWV1ePQ"
     },
     "agy-stickers": {
       "entrySlug": "vort3x-k__agy-stickers",
@@ -1211,7 +1217,8 @@
       "claimedMcpServers": [
         "agy-stickers_agy_stickers"
       ],
-      "registeredAt": "2026-12-23T05:19:53.767Z"
+      "registeredAt": "2026-12-23T05:19:53.767Z",
+      "nodeId": "R_kgDOWWcgAg"
     },
     "agy-thought-zh": {
       "entrySlug": "bzdhyp__agy-thought-zh",
@@ -1226,7 +1233,8 @@
       ],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-23T05:20:06.609Z"
+      "registeredAt": "2026-12-23T05:20:06.609Z",
+      "nodeId": "R_kgDOWajavw"
     },
     "ssh-vault": {
       "entrySlug": "iilloo__antigravity-ssh-vault",
@@ -1243,7 +1251,8 @@
       "claimedMcpServers": [
         "ssh-vault_ssh-vault"
       ],
-      "registeredAt": "2026-12-23T05:20:18.446Z"
+      "registeredAt": "2026-12-23T05:20:18.446Z",
+      "nodeId": "R_kgDOWdYDmg"
     }
   }
 }
