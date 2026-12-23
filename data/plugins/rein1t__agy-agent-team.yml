@@ -1,0 +1,9 @@
+url: https://github.com/rein1t/agy-agent-team
+pluginRoot: .
+category: agents-reasoning
+releaseAsset: agent-team.tar.gz
+preservePaths:
+  - .agent-team
+description:
+  zh: 在 Google Antigravity 里组建一支 AI 开发团队。把编码、测试和复核分给不同成员，在同一块看板上查看任务进度、依赖关系和代码改动。支持原生成员，也可接入第三方模型。
+  en: Build an AI development team in Google Antigravity. Assign coding, testing, and review tasks to native agents or optional third-party models. A shared board shows who’s working on what, which tasks are blocked, and what changed in the code.
