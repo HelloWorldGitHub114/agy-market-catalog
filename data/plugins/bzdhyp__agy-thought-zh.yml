@@ -1,0 +1,6 @@
+url: https://github.com/Bzdhyp/agy-thought-zh
+pluginRoot: .
+category: ui-themes
+description:
+  zh: Google Antigravity 思考摘要与步骤清单原位中文化插件：Rust/Node 双引擎伴生进程、5 套 M3 Expressive 零抖动动效、可选 OpenAI 兼容 LLM 翻译（Google 兜底）及思考区展开高度调节。
+  en: In-place Chinese translator for Google Antigravity thinking blocks, step checklists, and status labels, featuring a Rust/Node dual-engine sidecar, 5 M3 Expressive reveal animations, optional OpenAI-compatible LLM with Google fallback, and configurable thinking height.
