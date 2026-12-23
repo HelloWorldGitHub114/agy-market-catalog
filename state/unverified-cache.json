@@ -513,7 +513,7 @@
         "ownerId": 11802492,
         "stars": 8,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-16T09:34:51Z"
+        "pushedAt": "2026-12-23T09:34:27Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/2fa0/agy-vitals/releases/download/v0.6.1/agy-desktop-status-plugin.tar.gz",
@@ -1683,7 +1683,7 @@
         "ownerId": 362227106,
         "stars": 7,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-21T08:36:02Z"
+        "pushedAt": "2026-12-23T08:00:15Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/agy-plugins/APT/archive/2b0c366cd3814207788d5d621b4d2b8ba9a63706.tar.gz",
@@ -7674,6 +7674,7 @@
       },
       "discoverySources": [
         "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified",
         "snowball:author"
       ],
       "updatedAt": "2026-12-01T15:51:43Z"
@@ -8575,7 +8576,7 @@
         "ownerId": 287228339,
         "stars": 0,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-16T19:14:24Z"
+        "pushedAt": "2026-12-23T02:24:27Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/asimokat/imzala-musavir-eklenti/archive/03282a466de466012e61d7f2390afc7d2cd048c7.tar.gz",
@@ -10823,6 +10824,7 @@
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q1-topic-plural",
         "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified",
         "search:Q2-topic-google-antigravity-qualified",
         "snowball:author"
       ],
@@ -14907,7 +14909,7 @@
         "url": "https://github.com/Dgkncn/antigravity-breakarmor",
         "repositoryId": 1493426783,
         "ownerId": 86799516,
-        "stars": 622,
+        "stars": 630,
         "pluginRoot": "materials/plugin",
         "pushedAt": "2026-12-12T02:53:03Z",
         "createdAt": "2026-12-12T02:50:44Z"
@@ -15817,7 +15819,7 @@
         "url": "https://github.com/Domush/antigravity-plugin-context-mode",
         "repositoryId": 1458117406,
         "ownerId": 1557976,
-        "stars": 240,
+        "stars": 241,
         "pluginRoot": ".",
         "pushedAt": "2026-12-06T15:38:05Z",
         "createdAt": "2026-11-14T19:48:07Z"
@@ -17245,7 +17247,7 @@
         "url": "https://github.com/Emily2040/gravitas",
         "repositoryId": 1414768356,
         "ownerId": 191656017,
-        "stars": 31,
+        "stars": 32,
         "pluginRoot": "locales/ja",
         "pushedAt": "2026-11-13T03:30:46Z"
       },
@@ -17303,7 +17305,7 @@
         "url": "https://github.com/Emily2040/gravitas",
         "repositoryId": 1414768356,
         "ownerId": 191656017,
-        "stars": 31,
+        "stars": 32,
         "pluginRoot": "locales/ko",
         "pushedAt": "2026-11-13T03:30:46Z"
       },
@@ -17361,7 +17363,7 @@
         "url": "https://github.com/Emily2040/gravitas",
         "repositoryId": 1414768356,
         "ownerId": 191656017,
-        "stars": 31,
+        "stars": 32,
         "pluginRoot": "locales/zh-CN",
         "pushedAt": "2026-11-13T03:30:46Z"
       },
@@ -17419,7 +17421,7 @@
         "url": "https://github.com/Emily2040/gravitas",
         "repositoryId": 1414768356,
         "ownerId": 191656017,
-        "stars": 31,
+        "stars": 32,
         "pluginRoot": "plugin",
         "pushedAt": "2026-11-13T03:30:46Z"
       },
@@ -26004,7 +26006,8 @@
       },
       "discoverySources": [
         "cli-repo",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-11-29T03:32:27Z"
     },
@@ -26738,6 +26741,7 @@
         "hasCiTests": false
       },
       "discoverySources": [
+        "search:Q2-topic-antigravity-qualified",
         "snowball:author"
       ],
       "updatedAt": "2026-12-01T14:10:55Z"
@@ -27602,7 +27606,7 @@
         "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
         "repositoryId": 1477442113,
         "ownerId": 3236682,
-        "stars": 218,
+        "stars": 219,
         "pluginRoot": ".",
         "pushedAt": "2026-11-30T13:27:21Z",
         "createdAt": "2026-11-30T06:12:21Z"
@@ -27664,7 +27668,8 @@
       "discoverySources": [
         "aggregator:wllzhang__awesome-antigravity-tools",
         "search:Q-auto-topic:mcp-app",
-        "search:Q1-topic-singular"
+        "search:Q1-topic-singular",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-11-30T13:27:22Z"
     },
@@ -41933,9 +41938,9 @@
         "url": "https://github.com/postmanlabs/postman-plugin",
         "repositoryId": 1365789470,
         "ownerId": 10251060,
-        "stars": 55,
+        "stars": 56,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-18T13:04:38Z"
+        "pushedAt": "2026-12-23T09:55:34Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/postmanlabs/postman-plugin/archive/b5e99a6e4d480f04ae07aefdf2515b64c9813770.tar.gz",
@@ -45037,6 +45042,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45122,6 +45129,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45207,6 +45216,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45293,6 +45304,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45384,6 +45397,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45469,6 +45484,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45556,6 +45573,8 @@
       "discoverySources": [
         "aggregator:realuu__antigravity-plugins",
         "code:C2-sidecar",
+        "search:Q-auto-topic:notion",
+        "search:Q-auto-topic:wsl",
         "search:Q1-topic-plural",
         "search:Q2-name-plural",
         "search:Q2-name-singular"
@@ -45627,93 +45646,6 @@
       "discoverySources": [
         "search:Q2-name-singular"
       ]
-    },
-    {
-      "id": "rein1t__agy-agent-team",
-      "canonicalName": "agent-team",
-      "scopedName": "rein1t--agent-team",
-      "forceScopedInstall": true,
-      "displayName": "Agent Team",
-      "description": {
-        "zh": "在 Google Antigravity 里组建一支分工明确的 AI 开发团队。 给 API 客户端加重试时，成员分头写实现和回归测试，验证通过后再更新文档。",
-        "en": "Plan approvals, a persistent task board with worker handoffs and advisory write-scope hooks, and a live pixel topology for native and third-party Antigravity teammates."
-      },
-      "version": "1.0.1",
-      "gitTag": "v1.0.1",
-      "commitSha": "d889f8ad59ad9370039f5478351501ca08c40f01",
-      "repository": {
-        "url": "https://github.com/rein1t/agy-agent-team",
-        "repositoryId": 1499291197,
-        "ownerId": 369872505,
-        "stars": 0,
-        "pluginRoot": ".",
-        "pushedAt": "2026-12-18T21:02:03Z"
-      },
-      "distribution": {
-        "tarballUrl": "https://github.com/rein1t/agy-agent-team/releases/download/v1.0.1/agent-team.tar.gz",
-        "sha256": "1395b586ccc2c3cb91f1457d2d32fbe06b2e76717a05b2a2bfe360c20d11e41c",
-        "sizeBytes": 5547046,
-        "npmMirrorPkg": null,
-        "preservePaths": []
-      },
-      "media": {
-        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/rein1t__agy-agent-team.png",
-        "screenshots": []
-      },
-      "taxonomy": {
-        "categories": [
-          "agents-reasoning"
-        ],
-        "tags": [
-          "swarm",
-          "subagent",
-          "devtools",
-          "agent-orchestration",
-          "agent-team"
-        ],
-        "platforms": [
-          "win32",
-          "darwin",
-          "linux"
-        ],
-        "taxonomyVersion": 2
-      },
-      "capabilities": {
-        "badges": [
-          "sidecar-ui",
-          "mcp-stdio",
-          "lifecycle-hooks"
-        ],
-        "rulesEstimatedTokens": 0,
-        "mcpServers": [
-          "agent-team_task-board"
-        ],
-        "mcpRemoteDomains": [],
-        "hookEvents": [
-          "PostToolUse",
-          "PreInvocation",
-          "PreToolUse",
-          "SessionStart",
-          "Stop"
-        ],
-        "hostEnhancementKind": []
-      },
-      "authenticity": {
-        "score": 1,
-        "compatTier": "native",
-        "scorerVersion": 1
-      },
-      "structuralMeta": {
-        "strictManifest": true,
-        "hasLicense": true,
-        "hasSuggestedPrompts": true,
-        "hasCompanion": false,
-        "hasCiTests": false
-      },
-      "discoverySources": [
-        "cli-repo"
-      ],
-      "updatedAt": "2026-12-18T21:07:55Z"
     },
     {
       "id": "remilya__gemini-omni-mcp",
@@ -46070,7 +46002,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-12-03T17:14:28Z"
     },
@@ -48246,7 +48179,8 @@
         "repositoryId": 1370182601,
         "ownerId": 173345639,
         "stars": 2,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-09-14T16:09:27Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/ShahilRoy/idea-to-reality/archive/f9ff070a38fa3bbc78858f5f43b58c7a60014761.tar.gz",
@@ -48367,6 +48301,7 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q-auto-topic:context-window",
         "search:Q-auto-topic:mcp-app",
         "search:Q-auto-topic:statusline"
       ],
@@ -59118,7 +59053,7 @@
         "url": "https://github.com/vacuityv/codex-plugin-antigravity",
         "repositoryId": 1293393372,
         "ownerId": 13598237,
-        "stars": 45,
+        "stars": 44,
         "pluginRoot": "plugins/codex",
         "pushedAt": "2026-07-09T01:01:43Z"
       },
@@ -71824,12 +71759,6 @@
       "zhBytes": 0,
       "enBytes": 3312,
       "isBilingual": false
-    },
-    "rein1t__agy-agent-team": {
-      "defaultBytes": 31385,
-      "zhBytes": 31385,
-      "enBytes": 37381,
-      "isBilingual": true
     },
     "remilya__gemini-omni-mcp": {
       "defaultBytes": 14351,
