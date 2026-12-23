@@ -1212,6 +1212,21 @@
         "agy-stickers_agy_stickers"
       ],
       "registeredAt": "2026-12-23T05:19:53.767Z"
+    },
+    "agy-thought-zh": {
+      "entrySlug": "bzdhyp__agy-thought-zh",
+      "canonicalName": "agy-thought-zh",
+      "repositoryId": 1504238271,
+      "ownerId": 106419984,
+      "repoFullName": "Bzdhyp/agy-thought-zh",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "thought-zh"
+      ],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-23T05:20:06.609Z"
     }
   }
 }
