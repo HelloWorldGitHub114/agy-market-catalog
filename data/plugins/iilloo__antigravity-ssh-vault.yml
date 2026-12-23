@@ -1,0 +1,7 @@
+url: https://github.com/iilloo/antigravity-ssh-vault
+pluginRoot: .
+category: cloud-devops
+releaseAsset: antigravity-ssh-vault.tar.gz
+description:
+  zh: "跨平台（Windows / macOS / Linux）SSH 主机凭据保险箱与自动登录插件。AES-256-GCM 加密保存主机名、别名、IP、端口、账号、密码/私钥与跳板机，内置侧边栏可视化管理面板、MCP 服务与 CLI。"
+  en: "Cross-platform (Windows / macOS / Linux) AES-256-GCM encrypted SSH host vault, MCP server, CLI, and Sidebar UI plugin for automatic SSH/SFTP login without repeating credentials."
