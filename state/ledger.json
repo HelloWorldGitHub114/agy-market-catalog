@@ -1145,6 +1145,19 @@
         "agy-porter_agy-porter"
       ],
       "registeredAt": "2026-12-23T05:18:56.556Z"
+    },
+    "antigravity-quickdoc": {
+      "entrySlug": "hzltt9178__antigravity-quickdoc",
+      "canonicalName": "antigravity-quickdoc",
+      "repositoryId": 1489593902,
+      "ownerId": 346995886,
+      "repoFullName": "hzltt9178/antigravity-quickdoc",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [],
+      "registeredAt": "2026-12-23T05:19:11.491Z"
     }
   }
 }
