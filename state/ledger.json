@@ -634,8 +634,7 @@
       "claimedMcpServers": [
         "agy-pulse_agy-pulse"
       ],
-      "registeredAt": "2026-12-01T04:41:06.875Z",
-      "nodeId": "R_kgDOV_20Cg"
+      "registeredAt": "2026-12-01T04:41:06.875Z"
     },
     "agy-scratchpad": {
       "entrySlug": "cishengfu__agy-scratchpad",
@@ -684,8 +683,7 @@
       "claimedMcpServers": [
         "agy-pocket_agy-pocket"
       ],
-      "registeredAt": "2026-12-01T04:41:22.155Z",
-      "nodeId": "R_kgDOV_bDfA"
+      "registeredAt": "2026-12-01T04:41:22.155Z"
     },
     "farsight": {
       "entrySlug": "cishengfu__farsight",
@@ -1132,6 +1130,21 @@
         },
         "detectedAt": "2026-12-22T03:48:34.022Z"
       }
+    },
+    "agy-porter": {
+      "entrySlug": "cishengfu__agy-porter",
+      "canonicalName": "agy-porter",
+      "repositoryId": 1499007558,
+      "ownerId": 79788644,
+      "repoFullName": "cishengfu/agy-porter",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [],
+      "claimedAgents": [],
+      "claimedMcpServers": [
+        "agy-porter_agy-porter"
+      ],
+      "registeredAt": "2026-12-23T05:18:56.556Z"
     }
   }
 }
