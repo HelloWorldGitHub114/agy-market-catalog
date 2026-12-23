@@ -1175,6 +1175,26 @@
         "antigravity-studio_antigravity_studio"
       ],
       "registeredAt": "2026-12-23T05:19:26.395Z"
+    },
+    "agent-team": {
+      "entrySlug": "rein1t__agy-agent-team",
+      "canonicalName": "agent-team",
+      "repositoryId": 1499291197,
+      "ownerId": 369872505,
+      "repoFullName": "rein1t/agy-agent-team",
+      "pluginRoot": ".",
+      "status": "active",
+      "claimedSkills": [
+        "agent-team"
+      ],
+      "claimedAgents": [
+        "team-reviewer",
+        "team-worker"
+      ],
+      "claimedMcpServers": [
+        "agent-team_task-board"
+      ],
+      "registeredAt": "2026-12-23T05:19:40.588Z"
     }
   }
 }
