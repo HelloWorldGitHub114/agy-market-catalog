@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="YouTube Hooks">
+  <rect width="256" height="256" rx="56" fill="#17191e"/>
+  <path d="M61 57v141" fill="none" stroke="#ffb954" stroke-width="21" stroke-linecap="round"/>
+  <path d="M105 62l101 66-101 66z" fill="#ffb954" stroke="#ffb954" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M105 113h26v30h-26" fill="#17191e" stroke="#17191e" stroke-width="6" stroke-linejoin="round"/>
+</svg>

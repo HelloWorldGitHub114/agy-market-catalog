@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#111827"/>
+  <rect x="9.5" y="9.5" width="109" height="109" rx="26.5" stroke="#334155" stroke-width="3"/>
+  <!-- Outer desktop viewport frame -->
+  <rect x="24" y="28" width="80" height="58" rx="10" stroke="#60A5FA" stroke-width="5"/>
+  <!-- Inner mobile viewport frame -->
+  <rect x="46" y="42" width="36" height="58" rx="8" fill="#111827" stroke="#F8FAFC" stroke-width="5"/>
+  <line x1="58" y1="90" x2="70" y2="90" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Diagonal resize arrows -->
+  <path d="M32 36L40 44M32 36H39M32 36V43" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 78L88 70M96 78H89M96 78V71" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

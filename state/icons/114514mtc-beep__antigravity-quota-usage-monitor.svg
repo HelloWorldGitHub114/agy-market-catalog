@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="24" x2="228" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="56" y1="64" x2="204" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="64" y1="138" x2="192" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#bg)"/>
+  <rect x="24" y="24" width="208" height="208" rx="48" stroke="#334155" stroke-width="4"/>
+  <!-- Gauge track -->
+  <path d="M 68 176 A 76 76 0 1 1 188 176" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+  <!-- Active remaining arc (~76%) -->
+  <path d="M 68 176 A 76 76 0 1 1 196 106" stroke="url(#arc)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Pulse heartbeat line -->
+  <path d="M 66 138 H 96 L 111 106 L 131 164 L 149 124 L 160 138 H 190" stroke="url(#pulse)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Indicator dot -->
+  <circle cx="196" cy="106" r="8" fill="#4ADE80"/>
+</svg>
